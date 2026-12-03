@@ -43,11 +43,7 @@ Viết tắt nguồn: **EV** = [evaluation](reference/competition-pages/evaluati
 
 | ID | Nguyên tắc & Mức độ áp dụng | Nguồn |
 |---|---|---|
-| INT-01 | Tránh chủ động tìm kiếm hidden test labels hoặc tự dựng answer key cho tập test; tập trung đánh giá dựa trên dữ liệu được cấp. | RU §7 |
-| INT-02 | Hạn chế việc dò ngược xem mẫu nào thuộc tập Public hay Private để tránh tối ưu lệch (overfit) theo bảng xếp hạng. | RU §7 |
-| INT-03 | Không nên khai thác feedback từ leaderboard để dò nhãn từng bài (như nộp các file chỉ khác nhau ở một mẫu); ưu tiên tinh chỉnh dựa trên kết quả validation nội bộ. | RU §7 |
 | INT-04 | Thoải mái thảo luận ý tưởng và phương pháp chung với các nhóm khác, nhưng hạn chế trao đổi trực tiếp implementation, file submission hoặc lời giải hoàn chỉnh. | RU §7, Kaggle foundational rules §5d, §6a |
-| INT-05 | Ưu tiên để mô hình tự dự đoán trên tập test, tránh việc gán nhãn hay dự đoán thủ công (hand labeling). | Kaggle foundational rules §4b |
 | INT-06 | Mỗi thành viên nên dùng **một** tài khoản Kaggle cố định và tham gia **một** nhóm duy nhất để dễ quản lý và đảm bảo công bằng. | Kaggle foundational rules §5; RU §1 |
 | INT-07 | Tự do chia sẻ code và data trong nội bộ nhóm 5 người (đã được giảng viên cho phép tại Q-14) hoặc chia sẻ công khai trên forum/notebook chung; chỉ tránh gửi riêng tư cho cá nhân ngoài nhóm. | Kaggle foundational rules §5d, §6a–b |
 

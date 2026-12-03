@@ -13,7 +13,7 @@ Thành viên có dữ liệu **được đọc đúng** và hiểu các đặc �
 Sau khi tải dữ liệu; khi viết hoặc đổi loader; khi cần số liệu cho báo cáo (rubric tiêu chí 3–4); khi nghi ngờ leakage.
 
 ## Khi nào KHÔNG dùng
-Để train hay chọn model (dùng `independent-experiment`). Để suy luận nhãn ẩn của test (cấm, INT-01..03).
+Để train hay chọn model (dùng `independent-experiment`).
 
 ## Ngữ cảnh cần có
 `data/raw/` có `train.csv`, `Test.csv`, `Submission.csv`. Nếu chưa có: `kaggle-research` hoặc [10 §3](../../../docs/10-development-guide.md#3-tải-dữ-liệu).

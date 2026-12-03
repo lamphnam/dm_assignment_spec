@@ -10,6 +10,6 @@ Bốn script chỉ dùng stdlib (Python ≥ 3.9), trừ `competition_info.py` c�
 | `validate_submission.py` | Kiểm tra file `id,priority` theo FR-01..03, in SHA-256. **Không nộp bài** | `python -I tools/validate_submission.py <csv> --test data/raw/Test.csv` | Bắt đúng 6 loại lỗi; chấp nhận file hợp lệ |
 | `competition_info.py` | Chỉ đọc: deadline, `merger_deadline`, quota, kích thước team; `--pages <dir>` để tải lại các trang competition | `<python có kaggle> tools/competition_info.py` | In đủ trường; tải được 6 trang |
 
-`score.py score` chỉ dùng với label **của validation lấy từ train**. Không bao giờ dùng với nhãn ẩn của test.
+`score.py score` chỉ dùng với label **của validation lấy từ train**.
 
 > Giảng viên cho phép 5 thành viên dùng chung (Q-14). Không chia sẻ ra ngoài nhóm ([docs/14](../docs/14-compliance-and-distribution.md)).

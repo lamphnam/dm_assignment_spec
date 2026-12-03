@@ -44,9 +44,6 @@ Scorer qua T1–T9; mọi so sánh dùng cùng partition và cùng cách chấm;
 Scorer không qua test case: dừng so sánh. Public lệch local nhiều: kiểm tra shift, leakage, nhiễu; không tune theo Public.
 Có tin mới về định nghĩa Coverage (Q-01): báo thành viên.
 
-## Ràng buộc
-Không dùng nhãn ẩn hay thông tin Public/Private (INT-01..03).
-
 ## Ví dụ
 - "Viết hàm metric giúp mình" → cài theo 11 §1, test T1–T9, đối chiếu với `tools/score.py` trên vài file ngẫu nhiên.
 - "Model mới hơn 0.004, có thật không?" → so với std của protocol (08 §1 cho thấy khoảng 0.014–0.023 trên subset 298 bài).

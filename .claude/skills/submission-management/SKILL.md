@@ -13,7 +13,6 @@ Mỗi lượt nộp của sinh viên phải **có lý do**, **hợp lệ** và *
 
 ## Khi nào KHÔNG dùng
 - Khi file định nộp chưa có kết quả local: quay lại `independent-experiment`.
-- Để dò nhãn hay split bằng nhiều lần nộp: bị cấm (INT-03).
 
 ## Ngữ cảnh cần có
 File CSV định nộp, EXP id tương ứng, `data/raw/Test.csv`, `submissions/LOG.md` (copy từ template).

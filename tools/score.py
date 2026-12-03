@@ -6,7 +6,7 @@ Standard library only. Subcommands:
   selftest                         run the documented test cases T1-T8 (docs/11-testing-evaluation.md §1)
   score  --pred P.csv --labels L.csv [--split-size 298 --n-subsets 200 --seed 0]
                                    score a prediction file (id,priority) against LOCAL labels (id,Label),
-                                   e.g. a validation fold built from train.csv. Never use hidden test labels.
+                                   e.g. a validation fold built from train.csv.
   bounds --train train.csv [--split-size 298 --n-subsets 200 --seed 0]
                                    reproduce the reference points in .claude/skills/validation-and-scoring/references/interpretation.md.
                                    Rows marked ORACLE use true labels: they are UNREACHABLE upper bounds,

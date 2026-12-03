@@ -311,7 +311,7 @@ Thứ tự hiện tại đã lấy ~74% đòn bẩy thứ tự; nút thắt là 
 
 ## Hướng mới sau khi Q-10 được duyệt (2026-12-02) — Q-10 Proceedings Structure + Context-Aware Ordinal Fine-Tuning
 
-- **Quy tắc:** Ngày 2026-11-25 giảng viên duyệt Q-10 và cho phép tự do đặc trưng/mô hình hợp lệ (vẫn tuân thủ integrity INT-01..07 và công khai NFR-05/06).
+- **Quy tắc:** Ngày 2026-11-25 giảng viên duyệt Q-10 và cho phép tự do đặc trưng/mô hình hợp lệ (vẫn tuân thủ INT-04, INT-06, INT-07 và công khai NFR-05/06).
 - **Phát hiện cấu trúc dữ liệu (`id` + `doi`):** Mỗi khối `(venue, year)` là chuỗi sub-conference / workshop / volume kỷ yếu liên tiếp theo `id` (ví dụ `kr 2019` = workshop KR4HC y học `Label 3–5` rồi đến Krypto-Tag mật mã `Label 1`; `cav 2020` = CAV LNCS rồi đến IEEE CAVS `Label 4–5`). 91.4% bài test có bài train kề ở `|Δid| = 1` (99.0% ở `|Δid| ≤ 2`). Tự tương quan phần dư thứ tự EXP-004 tại `lag=1` là `r = +0.1194`.
 
 ### Giai đoạn 1: Q-10 + Graph + Clustering (CPU, 15 fold — `src/features_q10.py`, `research/exp005_tabular_cv.py`)
@@ -401,6 +401,7 @@ Xác nhận 15 fold (seeds 0, 1, 2):
   - **Run_exp `0.6361 ± 0.0081`** (`Q=0.5233, R=0.8124`, `t=0.55`, `+0.0059` vs EXP-004 `0.6302`; `+0.0006` vs EXP-005 `0.6355`).
 - **Test (`596` bài):** chọn **`356/596`** (`kr 120, cav 114, lics 86, lpnmr 36`), mean pb `0.6118`. So với `exp005_v1`: trùng `347`, bỏ `6`, thêm `9` (`lics +3`), Spearman priority **`0.9850`** (`0.9821` trong phần chung).
 - **File:** `submissions/exp006_v1.csv`, SHA-256 `8e8fdd675d2439b57435721ffeb3b7f33a0ff2fec65a498f8c31b0991af2018a`, validator `VALID`. `outputs/exp006_v1/report.json`.
+- **Có nộp không?** Có, lượt #5 (sinh viên tự nộp, 2026-12-03 ~01:09 UTC). **Public 0.67286** (EXP-005: 0.67214; **+0.00072**), **hạng 5 lúc nộp** (vượt #6 RTX5090 0.67252, sau #4 Data Hiding 0.67353). CV lệch LB +0.0368.
 
 ### Ghi chú hướng sau EXP-006 (dự phòng `EXP-007` hướng Top 1 `0.680+`) — chờ kết quả Public LB của `exp006_v1` rồi tính tiếp
 1. **Lấy `abstract` (+ citation/reference/fields) qua `doi` có sẵn (Crossref / OpenAlex / Semantic Scholar API):** vì giảng viên đã mở rộng không giới hạn (2026-11-25), bổ sung ngữ nghĩa đầy đủ thay vì chỉ tiêu đề (~12 từ).

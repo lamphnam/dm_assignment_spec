@@ -34,4 +34,4 @@ mới cập nhật, kèm nguồn và ngày.
 ## 5. An toàn và integrity
 - Credentials: [integrations §3](../integrations/kaggle-mcp-setup.md#3-credentials).
 - Nộp Kaggle, ghi hay xoá dữ liệu trên Kaggle, đổi team: **sinh viên tự làm.**
-- Tuân thủ INT-01..07 ([02 §3](../02-requirements.md#3-integrity-bắt-buộc)) và [14](../14-compliance-and-distribution.md).
+- Tuân thủ INT-04, INT-06, INT-07 ([02 §3](../02-requirements.md)) và [14](../14-compliance-and-distribution.md).

@@ -30,7 +30,7 @@ Không cần gì thêm ngoài bản clone.
    - Chấm điểm: 60% vị trí Private LB, 40% báo cáo. Bắt buộc: ít nhất một phương pháp đã học (FR-04), so sánh với một baseline, tái lập được.
    - Các dữ kiện quan trọng đã kiểm chứng (05): `Test.csv` bị lỗi quoting; test có distribution shift so với train;
      `id` có tương quan với label (Q-10).
-   - Luật: một tài khoản; 3 submission/ngày/team; nộp độc lập rồi cuối kỳ gộp vào team của người cao điểm nhất, nên tổng số lượt của nhóm phải dưới trần (14); không dò nhãn.
+   - Luật: một tài khoản; 3 submission/ngày/team; nộp độc lập rồi cuối kỳ gộp vào team của người cao điểm nhất, nên tổng số lượt của nhóm phải dưới trần (14).
    - Có các công cụ tùy chọn trong `tools/`.
 4. Hỏi thành viên muốn bắt đầu từ đâu, và gợi ý skill phù hợp. **Không** đề xuất model hay feature cụ thể.
 

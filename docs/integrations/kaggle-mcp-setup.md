@@ -103,7 +103,7 @@ Danh sách tool lấy từ `list_tools` của server. Cột "Đã thử" chỉ �
 |---|---|---|---|
 | Competitions (chỉ đọc) | `competition_get` | Xem deadline, metric, quota | ✅ |
 | | `competition_files`, `competition_data_summary` | Kiểm tra file dữ liệu có thay đổi không | ✅ |
-| | `competition_leaderboard` (top 20), `competition_leaderboard_download` | Theo dõi LB. **Không dùng để dò nhãn (INT-03)** | ✅ / ❌ |
+| | `competition_leaderboard` (top 20), `competition_leaderboard_download` | Theo dõi LB | ✅ / ❌ |
 | | `competition_submissions`, `competition_get_submission` | Kiểm tra lịch sử và trạng thái submission | ✅ / ❌ |
 | | `competitions_list` | Tìm competition | ✅ |
 | | `competition_download` | Lấy download URL | ❌ (dùng CLI ở mục 7) |

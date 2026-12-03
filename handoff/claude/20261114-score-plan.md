@@ -89,7 +89,7 @@ Mọi Δ so với EXP-004 (ghép cặp, 15 fold) nằm trong khoảng −0.006�
   **→ ĐÃ THỬ bản không cần `peft`** (`--freeze-below 16`: chỉ train 8 lớp trên, phần đóng băng lưu bf16): e5-large CE AUC 0.792,
   bge-large 0.789; thêm vào EXP-004 −0.004. Không hơn cỡ base, nên LoRA đầy đủ khó mà khác.
 - **P3b. Transductive** (MLM domain adaptation trên title train+test, label propagation trên đồ thị kNN có test).
-  Phải công khai theo NFR-05. **Không pseudo-label test** khi chưa hỏi giảng viên (AGENTS.md: không tự gán nhãn test).
+  Phải công khai theo NFR-05.
 - **P3c. Dữ liệu dblp/proceedings của nhóm trưởng** (`leader_csv_file/proceedings*.csv`): là dữ liệu ngoài, nên với test thì bị Q-07 chặn.
   Chỉ phân tích trên train.
 

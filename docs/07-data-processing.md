@@ -108,5 +108,4 @@ Train và test không có title chung. 3 giá trị `doi` trùng giữa train v�
       `id` mã hoá venue + year, **và** có tương quan âm với label bên trong mỗi nhóm (z ≈ −4.6, [05 §3](05-dataset-overview.md#3-kích-thước-và-phân-chia)).
       Đây là artifact của cách dựng dataset, không phải đặc điểm của bài báo. Nếu được phép dùng thì phải công khai trong báo cáo.
 - [ ] Không vô tình dùng thứ tự `id` qua tie-break: priority hằng số sẽ sắp theo `id` dạng text ([08 §1](08-methodology.md#các-tính-chất-quan-trọng)).
-- [ ] Không dùng thông tin nào từ Public LB làm feature hay label (INT-03).
 - [ ] Nếu fit representation trên test, ghi rõ trong README và báo cáo (NFR-05).

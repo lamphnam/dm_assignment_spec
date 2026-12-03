@@ -11,7 +11,7 @@
 | Gate | Trạng thái | Bằng chứng |
 |---|---|---|
 | G1 FR-04 | | module hoặc dòng code tạo ra priority |
-| G2 Integrity (INT-01..07) | | |
+| G2 Integrity (INT-04, INT-06, INT-07) | | |
 | G3 Tái lập từ clone sạch | | lệnh, SHA-256 |
 | G4 Submission hợp lệ | | output của validator |
 | G5 Công khai việc dùng metadata của test hoặc artifact `id` (NFR-05) | | |

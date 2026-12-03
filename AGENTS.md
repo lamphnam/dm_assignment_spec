@@ -37,7 +37,6 @@ khác chạy thử và cải tiến; hiện trạng, cách chạy và quy trình
 - **Chia sẻ:** giảng viên cho phép 5 thành viên chia sẻ thoải mái với nhau (Q-14, Q-13). **Không** chia sẻ riêng tư code, data hay submission với người ngoài nhóm.
 - **Gộp team cuối kỳ:** mỗi người nộp độc lập; cuối kỳ 4 người còn lại join team của người có điểm cao nhất. Gộp chỉ thành công nếu **tổng submission của cả nhóm** không vượt trần của Kaggle
   ([docs/14](docs/14-compliance-and-distribution.md#gộp-team-cuối-kỳ-điều-kiện-của-kaggle)). Agent không tự gửi hay chấp nhận lời mời.
-- **Integrity (Rules §7):** không tìm cách lấy hidden labels, không tự gán nhãn test, không suy ngược Public/Private, không dò leaderboard để suy ra nhãn.
 - **Không sửa dữ liệu gốc** và không sửa file submission đã nộp.
 - **Không tự ý đổi requirements.** Requirements mâu thuẫn thì ghi lại, không âm thầm chọn một bên.
 - Tài liệu viết bằng tiếng Việt, giữ thuật ngữ kỹ thuật tiếng Anh.

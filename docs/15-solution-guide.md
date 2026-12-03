@@ -130,8 +130,8 @@ Kỳ vọng: SHA-256 CSV `a89e78ee4b4f…` trên máy gốc. GPU/driver khác c�
 ## 6. Quy trình thử ý tưởng (để so sánh được với nhau)
 
 1. **Giữ nguyên protocol** `src/validation.py` (15 fold, chấm bài không thuộc `iclp`) và scorer `src/metric.py`. Không đổi, vì mọi số trong EXPERIMENTS.md dựa trên đó.
-2. **Fine-tune hay fit mọi thứ chỉ trong train của fold** (fold validation đóng vai test). Không dùng `id` làm feature (Q-10 chưa trả lời), không dùng nhãn test,
-   không pseudo-label. Dữ liệu ngoài phải công khai nguồn (NFR-06); dữ liệu ngoài cho test cần Q-07.
+2. **Fine-tune hay fit mọi thứ chỉ trong train của fold** (fold validation đóng vai test). Không dùng `id` làm feature (Q-10 chưa trả lời).
+   Dữ liệu ngoài phải công khai nguồn (NFR-06); dữ liệu ngoài cho test cần Q-07.
 3. **So ghép cặp với EXP-004** từng fold (`research/ens_compare.py` làm sẵn): báo Δ, SE và số fold tốt hơn. Sàng lọc trên seed 0 rồi **xác nhận trên seed 1–2** với cấu hình chốt trước;
    chọn theo nhiễu là bẫy chính ở bài này.
 4. Ghi mục mới vào [experiments/EXPERIMENTS.md](../experiments/EXPERIMENTS.md) (kể cả kết quả âm).

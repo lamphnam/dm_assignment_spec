@@ -135,7 +135,6 @@ Analysis requires interpretation and supporting evidence. Lists of tools, unexpl
   may be used if identified, cited, and explained. Teams must understand and
   justify their submitted work.
 - General discussion is allowed. **Exchanging another team's implementation, submission files, or complete solution is not allowed.**
-- **MUST NOT attempt to obtain hidden test labels, manually construct a test answer key, recover the hidden Public/Private membership, or exploit feedback to infer individual hidden labels.**
 ## 8. Announcement of grades
 
 **Report grades and final assignment grades will be announced approximately

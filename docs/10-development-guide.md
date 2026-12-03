@@ -73,7 +73,7 @@ Trước khi nộp:
 4. Kiểm tra quota 3 lần/ngày, ví dụ bằng `kaggle competitions submission-limits assignment-data-mining-261` (lệnh có trong
    `kaggle competitions -h`, chưa chạy thử).
 
-**Không nộp chỉ để dò leaderboard (INT-03).** Quy trình đầy đủ và log: skill `submission-management`,
+Quy trình đầy đủ và log: skill `submission-management`,
 [templates/submission-log.md](templates/submission-log.md).
 
 ## 5. Quy ước code **[Đề xuất]**

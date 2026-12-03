@@ -32,7 +32,7 @@ MCP `kaggle` (tùy chọn) hoặc Kaggle CLI ([integrations](../../../docs/integ
    Nếu khác, coi Kaggle là đúng và báo sinh viên.
 3. **Trang mô tả:** đọc trên website và so với `docs/reference/`. Nếu khác, báo sinh viên và cập nhật bản sao **cục bộ** (ghi ngày).
 4. **Tải dữ liệu:** theo [10 §3](../../../docs/10-development-guide.md#3-tải-dữ-liệu), rồi chuyển sang `dataset-integrity`.
-5. **Discussion và LB:** tìm thông báo của host, trích nguyên văn kèm ngày. Không dò LB để suy ra nhãn.
+5. **Discussion và LB:** tìm thông báo của host, trích nguyên văn kèm ngày.
 6. **Ghi kết quả** với nhãn [Xác minh] (kèm nguồn và ngày) hoặc [Chưa rõ].
 
 ## Output

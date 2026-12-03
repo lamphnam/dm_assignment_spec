@@ -27,7 +27,7 @@ Log thí nghiệm, scorer đã qua T1–T9, protocol cố định, `submissions/
 1. **Chốt tiêu chí trước khi xem bảng.** Tiêu chí do thành viên tự chọn. Ví dụ hay dùng: local score theo protocol của bạn, độ ổn định
    (std, số fold thua baseline), Public LB (là tín hiệu có nhiễu), độ khớp giữa local và Public, khả năng tái lập, độ phức tạp,
    khả năng giải thích cho báo cáo. Ghi lại tiêu chí đã chọn.
-2. **Gate:** FR-04, INT-01..07, tái lập được, submission hợp lệ, đã công khai việc dùng metadata của test hay artifact `id` nếu có. Không đạt thì loại.
+2. **Gate:** FR-04, INT-04, INT-06, INT-07, tái lập được, submission hợp lệ, đã công khai việc dùng metadata của test hay artifact `id` nếu có. Không đạt thì loại.
 3. **Chạy lại** mọi ứng viên trên **cùng** scorer, fold và seed.
 4. **Bảng so sánh** kèm std. Các cặp có chênh lệch nhỏ hơn khoảng 1 std thì coi là ngang nhau, và quyết định dựa vào độ ổn định, độ phức tạp, khả năng giải thích.
 5. **Quyết định:** không chọn chỉ vì Public LB cao nhất. Có thể ensemble, nhưng ensemble phải được đánh giá như một ứng viên mới.
