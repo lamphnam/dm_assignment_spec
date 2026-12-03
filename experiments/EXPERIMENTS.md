@@ -407,3 +407,63 @@ Xác nhận 15 fold (seeds 0, 1, 2):
 1. **Lấy `abstract` (+ citation/reference/fields) qua `doi` có sẵn (Crossref / OpenAlex / Semantic Scholar API):** vì giảng viên đã mở rộng không giới hạn (2026-11-25), bổ sung ngữ nghĩa đầy đủ thay vì chỉ tiêu đề (~12 từ).
    - *Lưu ý đối chứng lịch sử:* ở P2c & S2 phía trên, ghép thẳng `title + abstract` cho `MiniLM` từng làm tụt AUC (`0.788 → 0.745`) và `citationCount` đơn lẻ chưa cải thiện trên seed 0 → nếu triển khai ở `EXP-007`, cần tách nhánh/embedding riêng hoặc khai thác `fields`/`references`/tóm tắt và kiểm chứng chặt trên 15-fold CV trước khi giữ.
 2. **2nd-stage Meta-Stacker trên toàn bộ vector `(q2, q3, q4, q5)` của cả 7 backbone** (`specter2`, `roberta_base`, `deberta_v3_base`, `roberta_large`, `deberta_v3_large`, `scincl`, `mpnet`) **+ tối ưu phân bổ ngưỡng theo từng `venue` (`cav`, `lics`, `kr`, `lpnmr`).**
+
+---
+
+## EXP-007 — OpenAlex Abstract+Topics+Graph + Prior-Scaled StackQ-v2 (`exp007_v1`)
+
+- **Ngày:** 2026-12-03   **Model:** `exp007_v1` (`PriorStackQ_v2_Abs3 + P3_plugin_g1`, tạo bởi `scripts/blend_exp007_local.py`)
+- **Mục tiêu:** Sửa 3 điểm yếu của `exp006_v1` (AUC kẹt vì chỉ có title ~12 từ, đặc biệt `lics`; có 2 điểm hòa tại `10.0000`; chưa tối ưu plug-in Bayes cho $H(Q, R)$), đồng thời bổ sung thông tin `abstract`, `topics`, mạng trích dẫn `referenced_works`, đồng tác giả OpenAlex trên cùng 1 nguồn đồng nhất cho cả Train và Test.
+
+### Bước 1 — Dữ liệu ngoài hợp nhất OpenAlex + Crossref DOI (`scripts/fetch_openalex.py` → `data/external/openalex_all.jsonl`)
+- Tra cứu đồng nhất cho toàn bộ `3,090` bài (`2,494` train + `596` test, **không** trộn nguồn riêng train `s2_train.jsonl` để tránh bất đối xứng Train/Test):
+  - **Coverage Test (`596`):** `84.06%` khớp OpenAlex (`69.97%` có abstract, `83.89%` có refs với trung vị `28` refs/bài, `84.06%` có topics); `lics` đạt `97.9%`, `cav` đạt `91.4%`.
+  - **Coverage Train non-`iclp` (`2,038`):** `84.94%` khớp OpenAlex (`73.36%` có abstract, `84.54%` có refs với trung vị `29` refs/bài); `lics` đạt `95.0%`, `cav` đạt `90.4%`.
+  - **Đồ thị nội bộ:** `2,867` cạnh trích dẫn trực tiếp trong corpus, `13,006` `referenced_works` dùng chung (`min_df >= 2`), `1,454` OpenAlex Author IDs lặp lại, `144` primary topics.
+
+### Bước 2 & 3A — Mô hình Graph/Taxonomy & Frozen Abstract Embeddings (CPU, 15 fold — `research/exp007_graph_cv.py`, `research/exp007_abstract_cv.py`)
+- Mọi đặc trưng từ nhãn dùng 5-fold inner OOF (`StratifiedGroupKFold` theo `title_key`) để chống nghịch đảo LOO. Mốc so sánh EXP-004 (`AUC 0.8101`, `honest 0.6307`).
+
+| Mô hình nhánh (15 fold) | AUC all | cav | kr | lics | lpnmr | honest CV |
+|---|---:|---:|---:|---:|---:|---:|
+| `exp007_oa_ref_knn` (cosine kNN trên `referenced_works` + bib-coupling) | 0.6781 | 0.6563 | 0.6011 | 0.6076 | 0.7230 | 0.5609 |
+| `exp007_oa_sparse_linear` (TF-IDF + sparse refs/topics/authors LogReg) | 0.6870 | 0.6926 | 0.6200 | 0.5898 | 0.7855 | 0.5631 |
+| `exp007_oa_gbdt_noq10` (GBDT trên graph/topics/authors, bỏ Q-10) | 0.6815 | 0.6868 | 0.5955 | 0.5896 | 0.7312 | 0.5632 |
+| `exp007_oa_gbdt` (GBDT graph/topics/authors + Q-10) | 0.7877 | 0.7705 | 0.7701 | 0.7173 | 0.8825 | 0.6149 |
+| `exp007_abs_emb` (frozen FP16 embeddings `specter2`+`scincl`+`bge_large`, `max_len=384`) | 0.7413 | 0.7359 | — | 0.6392 | — | — |
+
+### Bước 3B — Fine-tuning 3 Encoder Pure-Semantic `Title + Topics + Abstract` trên Kaggle `GPU T4 x2` (`scripts/kaggle_train_abs_ordinal.py`)
+- Kernel Private `namphmhong1/co3029-exp007-abstract-t4x2` (Version #3 Turbo, `GPU T4 x2`). Đầu vào thuần ngữ nghĩa (`title + primary_topic/topics + abstract`), **0% Q-10/id**.
+- **Tối ưu GPU T4:** khắc phục bẫy `bf16` giả lập phần mềm trên Tesla T4 (`cc=7.5`) bằng guard `cc >= 8` (ép dùng native Tensor Core `torch.float16` + `GradScaler`), cộng thêm pre-tokenization + length-bucketed batching (`pad_to_multiple_of=8`) giúp tăng tốc ~8× (`521s` cho 15 fold `specter2`). `roberta_large` chạy với `bs=16, accum=2, grad_ckpt=True`.
+
+| Mô hình Kaggle (15 fold, thuần semantic) | AUC all | cav | kr | lics | lpnmr | honest CV | Thời gian |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `exp007_abs_specter2` (`allenai/specter2_base`) | **0.7962** | 0.7756 | 0.7948 | **0.7327** | 0.9104 | 0.6189 | 521.2s |
+| `exp007_abs_scincl` (`malteos/scincl`) | 0.7787 | 0.7606 | 0.7774 | 0.7010 | 0.8850 | 0.6094 | 514.8s |
+| `exp007_abs_roberta_large` (`FacebookAI/roberta-large`) | 0.7694 | 0.7443 | 0.7707 | 0.6929 | 0.8371 | 0.6010 | 7520.5s |
+
+### Bước 4 — Stage-2 Meta-Stacker (`PriorStackQ_v2_Abs3`) & Chính sách `P3_plugin_g1` (`scripts/blend_exp007_local.py`)
+- **Phát hiện kiến trúc:** chuẩn hóa phẳng (`StackQ_v2_AbsOnly` / `StackQ_v2_All`, `std=1` cho cả 16–22 cột mới tương quan yếu hơn) làm loãng ngân sách L2 của 33 cột mạnh EXP-006 (`AUC 0.8294 → 0.8272`). Thay vào đó, **Bayesian Feature-Group Prior Scaling (`PriorStackQ_v2_Abs3`)** giữ nguyên 33 cột EXP-006 ở scale `1.0` và nối các block 5 cột `[logit(q2..q5), eg]` của 3 encoder `Title+Topics+Abstract` theo tỷ lệ `(0.20, 0.08, 0.05)` tương ứng với OOF AUC (`C=0.05, alpha=200.0`), kết hợp chính sách **Bayes plug-in không siêu tham số `P3_plugin_g1` (`gamma=1.0`)** tối đa trực tiếp $H(Q, R)$ kỳ vọng và hàm scale chống tie `to_priority_notie`.
+
+| Biến thể Stage-2 + Policy (15 fold nested CV) | AUC | honest CV | Δ vs `EXP006_HybQ+P0` | Δ vs `EXP006_StackQ+P3_g1` | Q | R | Chọn | Quyết định |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| `EXP006_HybQ + P0_baseline` (gần `exp006_v1`) | 0.8288 | 0.63528 | 0.00000 | −0.00135 (7/15) | 0.5328 | 0.7925 | 0.603 | Mốc cũ |
+| `EXP006_StackQ + P3_plugin_g1` | 0.8294 | 0.63663 | +0.00135 (8/15) | 0.00000 | 0.5273 | 0.8044 | 0.616 | Mốc P3 |
+| `StackQ_v2_AbsOnly(C=0.05) + P3_plugin_g1` | 0.8272 | 0.63647 | +0.00120 | −0.00015 (7/15) | 0.5282 | 0.8020 | 0.614 | **BỎ** (loãng L2) |
+| `StackQ_v2_All(C=0.02) + P3_plugin_g1` | 0.8265 | 0.63594 | +0.00066 | −0.00069 (6/15) | 0.5279 | 0.8013 | 0.614 | **BỎ** (loãng L2) |
+| `SemGraph_NoQ10(C=0.05) + P3_plugin_g1` (hedge) | 0.8108 | 0.62729 | −0.00799 | −0.00934 (1/15) | 0.5203 | 0.7923 | 0.621 | Tham khảo No-Q10 |
+| `PriorStackQ_v2_SpOnly + P3_plugin_g1` | 0.8295 | 0.63755 | +0.00227 | +0.00092 (12/15) | 0.5279 | 0.8060 | 0.616 | Dự phòng |
+| `PriorStackQ_v2_Abs3Gr + P3_plugin_g1` | 0.8295 | 0.63747 | +0.00220 | +0.00085 (12/15) | 0.5278 | 0.8060 | 0.616 | Dự phòng |
+| **`PriorStackQ_v2_Abs3 + P3_plugin_g1`** | **0.8295** | **0.63760** | **+0.00232 (9/15)** | **+0.00097 (12/15)** | **0.5278** | **0.8063** | **0.617** | **CHỌN (`exp007_v1`)** |
+
+- **Kiểm chứng chéo của `PriorStackQ_v2_Abs3 + P3_plugin_g1`:**
+  - So với `EXP006_HybQ + P0_baseline` (`0.63528`): **`+0.00232`**, **3/3 seed dương** (`{0: +0.00101, 1: +0.00517, 2: +0.00078}`). So với `exp006_v1` đúng ngưỡng cố định `t=0.55` (`0.63607`): **`+0.00153`** (3/3 seed dương `{0: +0.00022, 1: +0.00343, 2: +0.00095}`), thắng **`65.7%`** trên 600 mẫu phụ cỡ Kaggle `298` bài (`Δ=+0.00150`).
+  - So với `EXP006_StackQ + P3_plugin_g1` (`0.63663`): **`+0.00097`**, thắng **`12/15` fold**, **3/3 seed dương** (`{0: +0.00103, 1: +0.00078, 2: +0.00111}`), thắng **`76.8%`** trên mẫu phụ `298` bài (`Δ=+0.00100`).
+  - **AUC theo venue:** `all=0.8295`, `cav=0.8159`, `kr=0.8270`, `lics=0.7753`, `lpnmr=0.9318` (Recall: `cav=0.7500`, `kr=0.9232`, `lics=0.6431`, `lpnmr=0.9722`).
+- **Lệnh:** `.venv-gpu\Scripts\python.exe -m scripts.blend_exp007_local --name exp007_v1 --cand PriorStackQ_v2_Abs3 --policy P3_plugin_g1`
+- **Test (`596` bài) & Kiểm toán (`tools/submission_audit.py`):**
+  - Chọn **`350/596`** (`kr 118, cav 112, lics 84, lpnmr 36`), `mean_pb = 0.6008`, **`0` giá trị `priority > 0` trùng nhau** (`min 1.0000, max 10.0000`; `#1 id=1343 prio=10.000000`, `#2 id=979 prio=9.999998`).
+  - So với `submissions/exp006_v1.csv` (`356` bài): chung `344`, bỏ `12`, thêm `6`, tổng khác `18` (`Jaccard 0.950`), Spearman `0.987`, Kendall tau-b `0.907`, `Top-25 overlap = 0.96`.
+  - Lỗi định dạng ID ở NPZ Kaggle: file `test_pred_exp007_abs_*.npz` lưu `id` tăng dần thay vì theo thứ tự `Test.csv`; hàm `_align_test_npz` trong `scripts/blend_exp007_local.py` đã căn khớp theo `id` (kèm `assert np.array_equal`).
+- **File:** `submissions/exp007_v1.csv`, SHA-256 `ea3ae2aa4f38ee6b8a2d4ce5a44389262b3462a832df2a4a037eb2742e5f42d1`, validator `VALID`. `outputs/exp007_v1/report.json`.
+- **Có nộp không?** Chưa nộp — đã sẵn sàng để sinh viên tự nộp thủ công trên Kaggle.

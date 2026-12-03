@@ -186,7 +186,8 @@ def train_and_predict(
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     if device == "cuda" and precision == "auto_fp16":
-        amp_dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+        major, _ = torch.cuda.get_device_capability(0)
+        amp_dtype = torch.bfloat16 if (major >= 8 and torch.cuda.is_bf16_supported()) else torch.float16
         use_amp = True
         use_scaler = amp_dtype == torch.float16
     else:

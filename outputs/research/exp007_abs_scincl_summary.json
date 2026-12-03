@@ -1,0 +1,29 @@
+{
+  "run_name": "exp007_abs_scincl",
+  "preset": {
+    "model_name": "malteos/scincl",
+    "text_col": "sci_text",
+    "precision": "auto_fp16",
+    "grad_ckpt": false,
+    "bs": 32,
+    "accum": 1,
+    "max_len": 320,
+    "lr": 2e-05,
+    "epochs": 4
+  },
+  "n_folds": 15,
+  "n_oof_rows": 6114,
+  "aucs": {
+    "all": 0.7786780619484933,
+    "cav": 0.7605695611577965,
+    "kr": 0.7774444496324312,
+    "lics": 0.7009664596030629,
+    "lpnmr": 0.885045948203843
+  },
+  "test_seeds": [
+    0,
+    1,
+    2
+  ],
+  "elapsed_sec": 514.8
+}

@@ -1,0 +1,29 @@
+{
+  "run_name": "exp007_abs_specter2",
+  "preset": {
+    "model_name": "allenai/specter2_base",
+    "text_col": "sci_text",
+    "precision": "auto_fp16",
+    "grad_ckpt": false,
+    "bs": 32,
+    "accum": 1,
+    "max_len": 320,
+    "lr": 2e-05,
+    "epochs": 4
+  },
+  "n_folds": 15,
+  "n_oof_rows": 6114,
+  "aucs": {
+    "all": 0.7961971052705268,
+    "cav": 0.7755643738977072,
+    "kr": 0.7948034531239463,
+    "lics": 0.7327255723550554,
+    "lpnmr": 0.9104427736006684
+  },
+  "test_seeds": [
+    0,
+    1,
+    2
+  ],
+  "elapsed_sec": 521.2
+}
