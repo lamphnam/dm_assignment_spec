@@ -1,0 +1,121 @@
+{
+  "name": "exp005_v1",
+  "model": "exp005_v1",
+  "model_desc": "0.5*ft_ens_v1 + 0.5*ctx_ordinal(specter2,roberta_base) + compact_q10(0.35*z,0.40*g)",
+  "created_utc": "2026-12-02T10:28:08+00:00",
+  "protocol": {
+    "n_splits": 5,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "scored": "non-iclp papers of each fold",
+    "groups": "normalised title",
+    "q10_approved": "2026-11-25",
+    "unsupervised_test_meta_disclosed_nfr05": true
+  },
+  "threshold": 0.55,
+  "cv_paired_comparison": {
+    "auc": 0.8232549154036607,
+    "auc_base": 0.8101271496846212,
+    "honest": 0.6356118030654975,
+    "honest_base": 0.6306999260248719,
+    "delta": 0.004911877040625634,
+    "delta_se": 0.0016971985144378714,
+    "folds_better": 12,
+    "n_folds": 15,
+    "delta_by_seed": {
+      "0": 0.00404,
+      "1": 0.0032,
+      "2": 0.0075
+    },
+    "mean_pb": 0.6480319579684858,
+    "run_exp": 0.635534489817892,
+    "run_exp_std": 0.007687780522204865,
+    "run_exp_t": 0.55,
+    "run_exp_Q": 0.5177553014292328,
+    "run_exp_R": 0.8241170222538461,
+    "run_exp_base": 0.6301702865148332,
+    "run_exp_delta": 0.005364203303058757
+  },
+  "cv_at_threshold": {
+    "score_mean": 0.635534489817892,
+    "score_std": 0.007687780522204865,
+    "Q_mean": 0.5177553014292328,
+    "R_mean": 0.8241170222538461,
+    "n_folds": 15,
+    "fold_scores": [
+      0.63334,
+      0.64168,
+      0.63912,
+      0.63811,
+      0.62753,
+      0.62978,
+      0.62918,
+      0.63003,
+      0.65771,
+      0.63512,
+      0.64098,
+      0.63342,
+      0.63005,
+      0.63753,
+      0.62943
+    ]
+  },
+  "exp004_same_procedure": {
+    "threshold": 0.6,
+    "score_mean": 0.6301702865148332,
+    "score_std": 0.009064614378583642,
+    "Q_mean": 0.5225585946345567,
+    "R_mean": 0.7954745747355872,
+    "n_folds": 15,
+    "fold_scores": [
+      0.62823,
+      0.63688,
+      0.64065,
+      0.62858,
+      0.62168,
+      0.6253,
+      0.62881,
+      0.61598,
+      0.6443,
+      0.64334,
+      0.63453,
+      0.6169,
+      0.62068,
+      0.63578,
+      0.6309
+    ]
+  },
+  "parity_check": {
+    "prod_auc": 0.8355204256516512,
+    "research_auc": 0.8384621287698566,
+    "prod_score_t": 0.635609915690641,
+    "research_score_t": 0.6333386677423307,
+    "pb_corr": 0.9990619766637542,
+    "eg_corr": 0.9994203861143113
+  },
+  "test": {
+    "n_selected": 353,
+    "n_total": 596,
+    "mean_pb": 0.6172927014585525,
+    "selected_by_venue": {
+      "kr": 120,
+      "cav": 114,
+      "lics": 83,
+      "lpnmr": 36
+    }
+  },
+  "submission": {
+    "path": "submissions/exp005_v1.csv",
+    "sha256": "a2f2394899702151e1e054bc1cc59fb5b2705fecaf1a969898e63e091279b730"
+  },
+  "env": {
+    "python": "3.14.5",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0+cu132",
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  }
+}

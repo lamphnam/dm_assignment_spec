@@ -46,3 +46,6 @@ checkpoints/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# --- Thư mục đóng gói upload lên Google Drive / Colab ---
+co3029/

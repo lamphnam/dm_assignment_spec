@@ -1,0 +1,1130 @@
+7.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.0s 3 0.00s - to python to disable frozen modules.
+7.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.6s 7 0.00s - to python to disable frozen modules.
+7.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+15.0s 9 0, Tesla T4, 15360 MiB, 14912 MiB
+15.0s 10 1, Tesla T4, 15360 MiB, 14912 MiB
+15.2s 11 0, Tesla T4, 15360 MiB, 14912 MiB
+15.2s 12 1, Tesla T4, 15360 MiB, 14912 MiB
+15.5s 13 CUDA available: True | GPU count: 2
+15.5s 14 GPU 0: Tesla T4 (14.6 GB)
+15.5s 15 GPU 1: Tesla T4 (14.6 GB)
+15.7s 16 bf16 supported: True
+20.0s 17 Found code_root: /kaggle/input/datasets/namphmhong1/dataset
+25.5s 18 Working dir: /kaggle/working/co3029
+25.5s 19 Preloaded from /kaggle/input -> OOFs: ['ft_ord_ctx_mpnet_oof.pkl', 'ft_ord_ctx_scincl_oof.pkl'], folds: 0, test_npz: []
+38.2s 20 All required packages already available.
+38.2s 21 Python=3.13.16 | transformers=5.20.2
+38.5s 22 train (2494, 7), test (596, 6); checksums OK
+38.5s 23 train labels: {1: 903, 2: 514, 3: 438, 4: 367, 5: 272}
+38.5s 24 test venues : {'cav': 221, 'lics': 187, 'kr': 151, 'lpnmr': 37}
+38.5s 25 empty authors train/test: 192 41
+38.7s 26 train (2494, 7), test (596, 6); checksums OK
+38.7s 27 train labels: {1: 903, 2: 514, 3: 438, 4: 367, 5: 272}
+38.7s 28 test venues : {'cav': 221, 'lics': 187, 'kr': 151, 'lpnmr': 37}
+38.7s 29 empty authors train/test: 192 41
+38.7s 30 PASS T1: score=1.000000 Q=1.000000 R=1.000000
+38.7s 31 PASS T2: score=0.000000 Q=0.000000 R=0.000000
+38.7s 32 PASS T3: score=0.550823 Q=0.613147 R=0.500000
+38.7s 33 PASS T4: score=0.436209 Q=0.386853 R=0.500000
+38.7s 34 PASS T5: score=0.612403 Q=0.441340 R=1.000000
+38.7s 35 PASS T6: score=0.000000 Q=0.000000 R=0.000000
+38.7s 36 PASS T7: harmonic mean(0.80, 0.60) = 0.685714
+38.7s 37 PASS T8: tie-break order ['10', '1000', '713', '9']
+38.7s 38 PASS T9: negative priority rejected
+38.7s 39 ALL PASS
+38.7s 40 PASS T1: score=1.000000 Q=1.000000 R=1.000000
+38.7s 41 PASS T2: score=0.000000 Q=0.000000 R=0.000000
+38.7s 42 PASS T3: score=0.550823 Q=0.613147 R=0.500000
+38.7s 43 PASS T4: score=0.436209 Q=0.386853 R=0.500000
+38.7s 44 PASS T5: score=0.612403 Q=0.441340 R=1.000000
+38.7s 45 PASS T6: score=0.000000 Q=0.000000 R=0.000000
+38.7s 46 PASS T7: harmonic mean(0.80, 0.60) = 0.685714
+38.7s 47 PASS T8: tie-break order ['10', '1000', '713', '9']
+38.7s 48 PASS T9: negative priority rejected
+38.7s 49 ALL PASS
+38.7s 50 Launching 2 worker(s) across 2 GPU(s) for 5 models...
+38.7s 51 [GPU0|deberta_v3_base] START (seeds=[0, 1, 2])
+38.7s 52 [GPU1|roberta_large] START (seeds=[0, 1, 2])
+42.4s 53 [GPU1|roberta_large] [ft_ord_ctx_roberta_large] device=Tesla T4 bf16_supported=True preset={'model_name': 'FacebookAI/roberta-large', 'precision': 'auto_fp16', 'grad_ckpt': True, 'bs': 8, 'accum': 4, 'max_len': 160, 'lr': 1.2e-05, 'epochs': 4} use_dblp=False
+42.4s 54 [GPU0|deberta_v3_base] [ft_ord_ctx_deberta_v3_base] device=Tesla T4 bf16_supported=True preset={'model_name': 'microsoft/deberta-v3-base', 'precision': 'fp32', 'grad_ckpt': False, 'bs': 16, 'accum': 2, 'max_len': 160, 'lr': 2e-05, 'epochs': 4} use_dblp=False
+53.0s 55 [GPU0|deberta_v3_base] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+53.0s 56 [GPU1|roberta_large] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+67.8s 57 [GPU0|deberta_v3_base]
+67.8s 58 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+67.8s 59 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 12345.36it/s]
+67.8s 60 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+67.8s 61 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+67.8s 62 [GPU1|roberta_large]
+67.8s 63 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+67.8s 64 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+67.8s 65 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+67.8s 66 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+67.8s 67 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+67.8s 68 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+67.8s 69 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+67.8s 70 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+67.8s 71 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+67.9s 72 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+67.9s 73 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+67.9s 74 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+67.9s 75 [GPU0|deberta_v3_base]
+67.9s 76 [GPU0|deberta_v3_base] Notes:
+67.9s 77 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+67.9s 78 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+67.9s 79 [GPU1|roberta_large] Loading weights:  52%|█████▏    | 202/389 [00:00<00:00, 2017.86it/s]
+67.9s 80 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 3323.23it/s]
+68.0s 81 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+68.0s 82 [GPU1|roberta_large] Key                       | Status     |
+68.0s 83 [GPU1|roberta_large] --------------------------+------------+-
+68.0s 84 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+68.0s 85 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+68.0s 86 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+68.0s 87 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+68.0s 88 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+68.0s 89 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+68.0s 90 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+68.0s 91 [GPU1|roberta_large]
+68.0s 92 [GPU1|roberta_large] Notes:
+68.0s 93 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+68.0s 94 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+68.5s 95 [GPU1|roberta_large] [transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+249.8s 96 [GPU0|deberta_v3_base]   [DONE] seed 0 fold 0 in 206.2s  AUC=0.7980 -> ft_ord_ctx_deberta_v3_base_s0_f0.pkl
+250.7s 97 [GPU0|deberta_v3_base]
+250.7s 98 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+250.7s 99 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 13766.86it/s]
+250.7s 100 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+250.7s 101 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+250.7s 102 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+250.7s 103 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+250.7s 104 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+250.7s 105 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+250.7s 106 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+250.7s 107 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+250.7s 108 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+250.7s 109 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+250.7s 110 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+250.7s 111 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+250.7s 112 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+250.7s 113 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+250.7s 114 [GPU0|deberta_v3_base]
+250.7s 115 [GPU0|deberta_v3_base] Notes:
+250.7s 116 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+433.0s 117 [GPU0|deberta_v3_base]   [DONE] seed 0 fold 1 in 183.2s  AUC=0.8080 -> ft_ord_ctx_deberta_v3_base_s0_f1.pkl
+433.8s 118 [GPU0|deberta_v3_base]
+433.9s 119 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+433.9s 120 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 10238.33it/s]
+433.9s 121 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+433.9s 122 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+433.9s 123 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+433.9s 124 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+433.9s 125 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+433.9s 126 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+433.9s 127 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+433.9s 128 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+433.9s 129 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+433.9s 130 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+433.9s 131 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+433.9s 132 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+433.9s 133 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+433.9s 134 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+433.9s 135 [GPU0|deberta_v3_base]
+433.9s 136 [GPU0|deberta_v3_base] Notes:
+433.9s 137 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+612.5s 138 [GPU0|deberta_v3_base]   [DONE] seed 0 fold 2 in 179.5s  AUC=0.7867 -> ft_ord_ctx_deberta_v3_base_s0_f2.pkl
+613.4s 139 [GPU0|deberta_v3_base]
+613.4s 140 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+613.4s 141 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 8697.68it/s]
+613.4s 142 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+613.4s 143 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+613.4s 144 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+613.4s 145 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+613.4s 146 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+613.4s 147 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+613.4s 148 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+613.4s 149 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+613.4s 150 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+613.4s 151 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+613.4s 152 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+613.4s 153 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+613.4s 154 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+613.4s 155 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+613.4s 156 [GPU0|deberta_v3_base]
+613.4s 157 [GPU0|deberta_v3_base] Notes:
+613.4s 158 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+752.0s 159 [GPU1|roberta_large]   [DONE] seed 0 fold 0 in 708.5s  AUC=0.7879 -> ft_ord_ctx_roberta_large_s0_f0.pkl
+752.7s 160 [GPU1|roberta_large]
+752.8s 161 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+752.9s 162 [GPU1|roberta_large] Loading weights:  65%|██████▍   | 252/389 [00:00<00:00, 2508.94it/s]
+752.9s 163 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2503.42it/s]
+752.9s 164 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+752.9s 165 [GPU1|roberta_large] Key                       | Status     |
+752.9s 166 [GPU1|roberta_large] --------------------------+------------+-
+752.9s 167 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+752.9s 168 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+752.9s 169 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+752.9s 170 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+752.9s 171 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+752.9s 172 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+752.9s 173 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+752.9s 174 [GPU1|roberta_large]
+752.9s 175 [GPU1|roberta_large] Notes:
+752.9s 176 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+752.9s 177 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+791.6s 178 [GPU0|deberta_v3_base]   [DONE] seed 0 fold 3 in 179.0s  AUC=0.7387 -> ft_ord_ctx_deberta_v3_base_s0_f3.pkl
+792.4s 179 [GPU0|deberta_v3_base]
+792.5s 180 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+792.5s 181 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 8125.71it/s]
+792.5s 182 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+792.5s 183 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+792.5s 184 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+792.5s 185 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+792.5s 186 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+792.5s 187 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+792.5s 188 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+792.5s 189 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+792.5s 190 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+792.5s 191 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+792.5s 192 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+792.5s 193 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+792.5s 194 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+792.5s 195 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+792.5s 196 [GPU0|deberta_v3_base]
+792.5s 197 [GPU0|deberta_v3_base] Notes:
+792.5s 198 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+972.9s 199 [GPU0|deberta_v3_base]   [DONE] seed 0 fold 4 in 181.4s  AUC=0.7835 -> ft_ord_ctx_deberta_v3_base_s0_f4.pkl
+974.5s 200 [GPU0|deberta_v3_base]
+974.5s 201 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+974.5s 202 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 8088.67it/s]
+974.5s 203 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+974.5s 204 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+974.5s 205 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+974.5s 206 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+974.5s 207 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+974.5s 208 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+974.5s 209 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+974.5s 210 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+974.5s 211 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+974.5s 212 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+974.5s 213 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+974.5s 214 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+974.5s 215 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+974.5s 216 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+974.5s 217 [GPU0|deberta_v3_base]
+974.5s 218 [GPU0|deberta_v3_base] Notes:
+974.5s 219 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1155.5s 220 [GPU0|deberta_v3_base]   [DONE] seed 1 fold 0 in 181.9s  AUC=0.7550 -> ft_ord_ctx_deberta_v3_base_s1_f0.pkl
+1156.4s 221 [GPU0|deberta_v3_base]
+1156.4s 222 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+1156.4s 223 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 8684.13it/s]
+1156.4s 224 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+1156.4s 225 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+1156.4s 226 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+1156.4s 227 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+1156.4s 228 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+1156.4s 229 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+1156.4s 230 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+1156.4s 231 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+1156.4s 232 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+1156.4s 233 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+1156.4s 234 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+1156.4s 235 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+1156.4s 236 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+1156.4s 237 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+1156.4s 238 [GPU0|deberta_v3_base]
+1156.4s 239 [GPU0|deberta_v3_base] Notes:
+1156.4s 240 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1336.5s 241 [GPU0|deberta_v3_base]   [DONE] seed 1 fold 1 in 181.0s  AUC=0.7406 -> ft_ord_ctx_deberta_v3_base_s1_f1.pkl
+1337.4s 242 [GPU0|deberta_v3_base]
+1337.4s 243 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+1337.4s 244 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 9386.94it/s]
+1337.4s 245 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+1337.4s 246 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+1337.4s 247 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+1337.4s 248 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+1337.4s 249 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+1337.4s 250 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+1337.4s 251 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+1337.4s 252 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+1337.5s 253 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+1337.5s 254 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+1337.5s 255 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+1337.5s 256 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+1337.5s 257 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+1337.5s 258 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+1337.5s 259 [GPU0|deberta_v3_base]
+1337.5s 260 [GPU0|deberta_v3_base] Notes:
+1337.5s 261 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1440.1s 262 [GPU1|roberta_large]   [DONE] seed 0 fold 1 in 688.1s  AUC=0.8098 -> ft_ord_ctx_roberta_large_s0_f1.pkl
+1440.8s 263 [GPU1|roberta_large]
+1440.9s 264 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+1440.9s 265 [GPU1|roberta_large] Loading weights:  63%|██████▎   | 244/389 [00:00<00:00, 2434.22it/s]
+1440.9s 266 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 3502.04it/s]
+1441.0s 267 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+1441.0s 268 [GPU1|roberta_large] Key                       | Status     |
+1441.0s 269 [GPU1|roberta_large] --------------------------+------------+-
+1441.0s 270 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+1441.0s 271 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+1441.0s 272 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+1441.0s 273 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+1441.0s 274 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+1441.0s 275 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+1441.0s 276 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+1441.0s 277 [GPU1|roberta_large]
+1441.0s 278 [GPU1|roberta_large] Notes:
+1441.0s 279 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1441.0s 280 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+1518.2s 281 [GPU0|deberta_v3_base]   [DONE] seed 1 fold 2 in 181.7s  AUC=0.7366 -> ft_ord_ctx_deberta_v3_base_s1_f2.pkl
+1519.1s 282 [GPU0|deberta_v3_base]
+1519.1s 283 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+1519.1s 284 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 7557.24it/s]
+1519.1s 285 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+1519.1s 286 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+1519.1s 287 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+1519.1s 288 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+1519.1s 289 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+1519.1s 290 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+1519.1s 291 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+1519.1s 292 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+1519.1s 293 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+1519.1s 294 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+1519.1s 295 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+1519.1s 296 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+1519.1s 297 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+1519.1s 298 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+1519.1s 299 [GPU0|deberta_v3_base]
+1519.1s 300 [GPU0|deberta_v3_base] Notes:
+1519.1s 301 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1698.2s 302 [GPU0|deberta_v3_base]   [DONE] seed 1 fold 3 in 180.0s  AUC=0.7796 -> ft_ord_ctx_deberta_v3_base_s1_f3.pkl
+1699.1s 303 [GPU0|deberta_v3_base]
+1699.1s 304 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+1699.1s 305 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 8208.03it/s]
+1699.1s 306 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+1699.1s 307 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+1699.1s 308 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+1699.1s 309 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+1699.1s 310 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+1699.1s 311 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+1699.1s 312 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+1699.1s 313 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+1699.1s 314 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+1699.1s 315 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+1699.1s 316 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+1699.1s 317 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+1699.1s 318 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+1699.1s 319 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+1699.1s 320 [GPU0|deberta_v3_base]
+1699.1s 321 [GPU0|deberta_v3_base] Notes:
+1699.1s 322 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1879.8s 323 [GPU0|deberta_v3_base]   [DONE] seed 1 fold 4 in 181.6s  AUC=0.7489 -> ft_ord_ctx_deberta_v3_base_s1_f4.pkl
+1881.4s 324 [GPU0|deberta_v3_base]
+1881.4s 325 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+1881.4s 326 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 10326.17it/s]
+1881.5s 327 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+1881.5s 328 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+1881.5s 329 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+1881.5s 330 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+1881.5s 331 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+1881.5s 332 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+1881.5s 333 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+1881.5s 334 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+1881.5s 335 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+1881.5s 336 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+1881.5s 337 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+1881.5s 338 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+1881.5s 339 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+1881.5s 340 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+1881.5s 341 [GPU0|deberta_v3_base]
+1881.5s 342 [GPU0|deberta_v3_base] Notes:
+1881.5s 343 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2059.7s 344 [GPU0|deberta_v3_base]   [DONE] seed 2 fold 0 in 179.2s  AUC=0.7507 -> ft_ord_ctx_deberta_v3_base_s2_f0.pkl
+2060.6s 345 [GPU0|deberta_v3_base]
+2060.6s 346 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+2060.6s 347 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 7215.98it/s]
+2060.6s 348 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+2060.6s 349 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+2060.6s 350 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+2060.6s 351 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+2060.6s 352 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+2060.6s 353 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+2060.6s 354 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+2060.6s 355 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+2060.6s 356 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+2060.6s 357 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+2060.6s 358 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+2060.6s 359 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+2060.6s 360 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+2060.6s 361 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+2060.6s 362 [GPU0|deberta_v3_base]
+2060.6s 363 [GPU0|deberta_v3_base] Notes:
+2060.6s 364 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2121.0s 365 [GPU1|roberta_large]   [DONE] seed 0 fold 2 in 680.9s  AUC=0.7765 -> ft_ord_ctx_roberta_large_s0_f2.pkl
+2121.7s 366 [GPU1|roberta_large]
+2121.8s 367 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+2121.9s 368 [GPU1|roberta_large] Loading weights:  63%|██████▎   | 245/389 [00:00<00:00, 2449.88it/s]
+2121.9s 369 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2624.50it/s]
+2121.9s 370 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+2121.9s 371 [GPU1|roberta_large] Key                       | Status     |
+2121.9s 372 [GPU1|roberta_large] --------------------------+------------+-
+2121.9s 373 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+2121.9s 374 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+2121.9s 375 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+2121.9s 376 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+2121.9s 377 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+2121.9s 378 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+2121.9s 379 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+2121.9s 380 [GPU1|roberta_large]
+2121.9s 381 [GPU1|roberta_large] Notes:
+2121.9s 382 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2121.9s 383 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2239.6s 384 [GPU0|deberta_v3_base]   [DONE] seed 2 fold 1 in 179.9s  AUC=0.7380 -> ft_ord_ctx_deberta_v3_base_s2_f1.pkl
+2240.4s 385 [GPU0|deberta_v3_base]
+2240.5s 386 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+2240.5s 387 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 8017.15it/s]
+2240.5s 388 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+2240.5s 389 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+2240.5s 390 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+2240.5s 391 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+2240.5s 392 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+2240.5s 393 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+2240.5s 394 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+2240.5s 395 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+2240.5s 396 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+2240.5s 397 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+2240.5s 398 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+2240.5s 399 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+2240.5s 400 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+2240.5s 401 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+2240.5s 402 [GPU0|deberta_v3_base]
+2240.5s 403 [GPU0|deberta_v3_base] Notes:
+2240.5s 404 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2421.1s 405 [GPU0|deberta_v3_base]   [DONE] seed 2 fold 2 in 181.5s  AUC=0.7494 -> ft_ord_ctx_deberta_v3_base_s2_f2.pkl
+2422.0s 406 [GPU0|deberta_v3_base]
+2422.0s 407 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+2422.0s 408 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 9275.39it/s]
+2422.0s 409 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+2422.0s 410 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+2422.0s 411 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+2422.0s 412 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+2422.0s 413 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+2422.0s 414 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+2422.0s 415 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+2422.0s 416 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+2422.0s 417 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+2422.0s 418 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+2422.0s 419 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+2422.0s 420 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+2422.0s 421 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+2422.0s 422 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+2422.0s 423 [GPU0|deberta_v3_base]
+2422.0s 424 [GPU0|deberta_v3_base] Notes:
+2422.0s 425 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2601.2s 426 [GPU0|deberta_v3_base]   [DONE] seed 2 fold 3 in 180.1s  AUC=0.7810 -> ft_ord_ctx_deberta_v3_base_s2_f3.pkl
+2602.1s 427 [GPU0|deberta_v3_base]
+2602.1s 428 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+2602.1s 429 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 10171.62it/s]
+2602.1s 430 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+2602.1s 431 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+2602.1s 432 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+2602.1s 433 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+2602.1s 434 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+2602.1s 435 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+2602.1s 436 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+2602.1s 437 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+2602.1s 438 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+2602.1s 439 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+2602.1s 440 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+2602.1s 441 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+2602.1s 442 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+2602.1s 443 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+2602.1s 444 [GPU0|deberta_v3_base]
+2602.1s 445 [GPU0|deberta_v3_base] Notes:
+2602.2s 446 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2781.5s 447 [GPU0|deberta_v3_base]   [DONE] seed 2 fold 4 in 180.3s  AUC=0.7461 -> ft_ord_ctx_deberta_v3_base_s2_f4.pkl
+2781.5s 448 [GPU0|deberta_v3_base] [ft_ord_ctx_deberta_v3_base] merged 15 folds (6114 rows), OOF AUC=0.7601 -> /kaggle/working/co3029/outputs/research/ft_ord_ctx_deberta_v3_base_oof.pkl
+2782.3s 449 [GPU0|deberta_v3_base]
+2782.3s 450 [GPU0|deberta_v3_base] Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]
+2782.3s 451 [GPU0|deberta_v3_base] Loading weights: 100%|██████████| 198/198 [00:00<00:00, 10118.82it/s]
+2782.3s 452 [GPU0|deberta_v3_base] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-base
+2782.4s 453 [GPU0|deberta_v3_base] Key                                     | Status     |  |
+2782.4s 454 [GPU0|deberta_v3_base] ----------------------------------------+------------+--+-
+2782.4s 455 [GPU0|deberta_v3_base] mask_predictions.classifier.weight      | UNEXPECTED |  |
+2782.4s 456 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+2782.4s 457 [GPU0|deberta_v3_base] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+2782.4s 458 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+2782.4s 459 [GPU0|deberta_v3_base] mask_predictions.dense.weight           | UNEXPECTED |  |
+2782.4s 460 [GPU0|deberta_v3_base] mask_predictions.classifier.bias        | UNEXPECTED |  |
+2782.4s 461 [GPU0|deberta_v3_base] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+2782.4s 462 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+2782.4s 463 [GPU0|deberta_v3_base] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+2782.4s 464 [GPU0|deberta_v3_base] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+2782.4s 465 [GPU0|deberta_v3_base] mask_predictions.dense.bias             | UNEXPECTED |  |
+2782.4s 466 [GPU0|deberta_v3_base]
+2782.4s 467 [GPU0|deberta_v3_base] Notes:
+2782.4s 468 [GPU0|deberta_v3_base] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2804.0s 469 [GPU1|roberta_large]   [DONE] seed 0 fold 3 in 683.0s  AUC=0.7878 -> ft_ord_ctx_roberta_large_s0_f3.pkl
+2804.7s 470 [GPU1|roberta_large]
+2804.8s 471 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+2804.9s 472 [GPU1|roberta_large] Loading weights:  68%|██████▊   | 265/389 [00:00<00:00, 2646.41it/s]
+2804.9s 473 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2663.78it/s]
+2804.9s 474 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+2804.9s 475 [GPU1|roberta_large] Key                       | Status     |
+2804.9s 476 [GPU1|roberta_large] --------------------------+------------+-
+2804.9s 477 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+2804.9s 478 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+2804.9s 479 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+2804.9s 480 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+2804.9s 481 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+2804.9s 482 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+2804.9s 483 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+2804.9s 484 [GPU1|roberta_large]
+2804.9s 485 [GPU1|roberta_large] Notes:
+2804.9s 486 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2804.9s 487 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+3007.1s 488 [GPU0|deberta_v3_base]   [TEST DONE] test_pred_ft_ord_ctx_deberta_v3_base.npz in 225.6s (mean pb=0.611)
+3010.3s 489 [GPU0|deberta_v3_base] OK in 49.5 min
+3010.3s 490 [GPU0|deberta_v3_large] START (seeds=[0, 1, 2])
+3013.4s 491 [GPU0|deberta_v3_large] [ft_ord_ctx_deberta_v3_large] device=Tesla T4 bf16_supported=True preset={'model_name': 'microsoft/deberta-v3-large', 'precision': 'fp32', 'grad_ckpt': True, 'bs': 8, 'accum': 4, 'max_len': 160, 'lr': 1.2e-05, 'epochs': 4} use_dblp=False
+3019.3s 492 [GPU0|deberta_v3_large] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3029.4s 493 [GPU0|deberta_v3_large]
+3029.4s 494 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+3029.4s 495 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 11913.73it/s]
+3029.4s 496 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+3029.4s 497 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+3029.4s 498 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+3029.4s 499 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+3029.4s 500 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+3029.4s 501 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+3029.4s 502 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+3029.4s 503 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+3029.5s 504 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+3029.5s 505 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+3029.5s 506 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+3029.5s 507 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+3029.5s 508 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+3029.5s 509 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+3029.5s 510 [GPU0|deberta_v3_large]
+3029.5s 511 [GPU0|deberta_v3_large] Notes:
+3029.5s 512 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+3491.0s 513 [GPU1|roberta_large]   [DONE] seed 0 fold 4 in 687.0s  AUC=0.8247 -> ft_ord_ctx_roberta_large_s0_f4.pkl
+3492.5s 514 [GPU1|roberta_large]
+3492.6s 515 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+3492.7s 516 [GPU1|roberta_large] Loading weights:  63%|██████▎   | 245/389 [00:00<00:00, 2449.17it/s]
+3492.7s 517 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2525.05it/s]
+3492.7s 518 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+3492.7s 519 [GPU1|roberta_large] Key                       | Status     |
+3492.7s 520 [GPU1|roberta_large] --------------------------+------------+-
+3492.7s 521 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+3492.7s 522 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+3492.7s 523 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+3492.7s 524 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+3492.7s 525 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+3492.7s 526 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+3492.7s 527 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+3492.7s 528 [GPU1|roberta_large]
+3492.7s 529 [GPU1|roberta_large] Notes:
+3492.7s 530 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+3492.7s 531 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+3744.8s 532 [GPU0|deberta_v3_large]   [DONE] seed 0 fold 0 in 730.4s  AUC=0.7958 -> ft_ord_ctx_deberta_v3_large_s0_f0.pkl
+3745.8s 533 [GPU0|deberta_v3_large]
+3745.8s 534 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+3745.8s 535 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 18125.77it/s]
+3745.9s 536 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+3745.9s 537 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+3745.9s 538 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+3745.9s 539 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+3745.9s 540 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+3745.9s 541 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+3745.9s 542 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+3745.9s 543 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+3745.9s 544 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+3745.9s 545 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+3745.9s 546 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+3745.9s 547 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+3745.9s 548 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+3745.9s 549 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+3745.9s 550 [GPU0|deberta_v3_large]
+3745.9s 551 [GPU0|deberta_v3_large] Notes:
+3745.9s 552 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+4176.1s 553 [GPU1|roberta_large]   [DONE] seed 1 fold 0 in 684.2s  AUC=0.8041 -> ft_ord_ctx_roberta_large_s1_f0.pkl
+4176.8s 554 [GPU1|roberta_large]
+4176.9s 555 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+4176.9s 556 [GPU1|roberta_large] Loading weights:  67%|██████▋   | 261/389 [00:00<00:00, 2607.82it/s]
+4176.9s 557 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2861.96it/s]
+4176.9s 558 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+4176.9s 559 [GPU1|roberta_large] Key                       | Status     |
+4176.9s 560 [GPU1|roberta_large] --------------------------+------------+-
+4176.9s 561 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+4176.9s 562 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+4176.9s 563 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+4176.9s 564 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+4176.9s 565 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+4176.9s 566 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+4176.9s 567 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+4177.0s 568 [GPU1|roberta_large]
+4177.0s 569 [GPU1|roberta_large] Notes:
+4177.0s 570 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+4177.0s 571 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+4464.3s 572 [GPU0|deberta_v3_large]   [DONE] seed 0 fold 1 in 719.5s  AUC=0.7703 -> ft_ord_ctx_deberta_v3_large_s0_f1.pkl
+4465.3s 573 [GPU0|deberta_v3_large]
+4465.3s 574 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+4465.3s 575 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 18316.76it/s]
+4465.3s 576 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+4465.3s 577 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+4465.3s 578 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+4465.3s 579 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+4465.3s 580 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+4465.3s 581 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+4465.3s 582 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+4465.3s 583 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+4465.3s 584 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+4465.3s 585 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+4465.3s 586 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+4465.3s 587 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+4465.4s 588 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+4465.4s 589 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+4465.4s 590 [GPU0|deberta_v3_large]
+4465.4s 591 [GPU0|deberta_v3_large] Notes:
+4465.4s 592 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+4862.4s 593 [GPU1|roberta_large]   [DONE] seed 1 fold 1 in 686.3s  AUC=0.7858 -> ft_ord_ctx_roberta_large_s1_f1.pkl
+4863.1s 594 [GPU1|roberta_large]
+4863.2s 595 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+4863.3s 596 [GPU1|roberta_large] Loading weights:  62%|██████▏   | 240/389 [00:00<00:00, 2393.40it/s]
+4863.3s 597 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2410.98it/s]
+4863.3s 598 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+4863.3s 599 [GPU1|roberta_large] Key                       | Status     |
+4863.3s 600 [GPU1|roberta_large] --------------------------+------------+-
+4863.3s 601 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+4863.3s 602 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+4863.3s 603 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+4863.3s 604 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+4863.3s 605 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+4863.3s 606 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+4863.3s 607 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+4863.3s 608 [GPU1|roberta_large]
+4863.3s 609 [GPU1|roberta_large] Notes:
+4863.3s 610 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+4863.3s 611 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+5174.9s 612 [GPU0|deberta_v3_large]   [DONE] seed 0 fold 2 in 710.6s  AUC=0.7334 -> ft_ord_ctx_deberta_v3_large_s0_f2.pkl
+5175.9s 613 [GPU0|deberta_v3_large]
+5175.9s 614 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+5175.9s 615 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 14719.90it/s]
+5175.9s 616 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+5175.9s 617 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+5176.0s 618 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+5176.0s 619 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+5176.0s 620 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+5176.0s 621 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+5176.0s 622 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+5176.0s 623 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+5176.0s 624 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+5176.0s 625 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+5176.0s 626 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+5176.0s 627 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+5176.0s 628 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+5176.0s 629 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+5176.0s 630 [GPU0|deberta_v3_large]
+5176.0s 631 [GPU0|deberta_v3_large] Notes:
+5176.0s 632 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+5549.8s 633 [GPU1|roberta_large]   [DONE] seed 1 fold 2 in 687.4s  AUC=0.7862 -> ft_ord_ctx_roberta_large_s1_f2.pkl
+5550.5s 634 [GPU1|roberta_large]
+5550.6s 635 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+5550.7s 636 [GPU1|roberta_large] Loading weights:  62%|██████▏   | 242/389 [00:00<00:00, 2412.43it/s]
+5550.7s 637 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2454.76it/s]
+5550.7s 638 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+5550.7s 639 [GPU1|roberta_large] Key                       | Status     |
+5550.7s 640 [GPU1|roberta_large] --------------------------+------------+-
+5550.7s 641 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+5550.7s 642 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+5550.7s 643 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+5550.7s 644 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+5550.7s 645 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+5550.7s 646 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+5550.7s 647 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+5550.7s 648 [GPU1|roberta_large]
+5550.7s 649 [GPU1|roberta_large] Notes:
+5550.7s 650 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+5550.7s 651 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+5887.5s 652 [GPU0|deberta_v3_large]   [DONE] seed 0 fold 3 in 712.5s  AUC=0.7367 -> ft_ord_ctx_deberta_v3_large_s0_f3.pkl
+5888.4s 653 [GPU0|deberta_v3_large]
+5888.4s 654 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+5888.4s 655 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 9556.51it/s]
+5888.5s 656 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+5888.5s 657 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+5888.5s 658 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+5888.5s 659 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+5888.5s 660 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+5888.5s 661 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+5888.5s 662 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+5888.5s 663 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+5888.5s 664 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+5888.5s 665 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+5888.5s 666 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+5888.5s 667 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+5888.5s 668 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+5888.5s 669 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+5888.5s 670 [GPU0|deberta_v3_large]
+5888.5s 671 [GPU0|deberta_v3_large] Notes:
+5888.5s 672 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+6232.5s 673 [GPU1|roberta_large]   [DONE] seed 1 fold 3 in 682.7s  AUC=0.7759 -> ft_ord_ctx_roberta_large_s1_f3.pkl
+6233.3s 674 [GPU1|roberta_large]
+6233.4s 675 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+6233.4s 676 [GPU1|roberta_large] Loading weights:  61%|██████    | 238/389 [00:00<00:00, 2372.27it/s]
+6233.4s 677 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2402.14it/s]
+6233.4s 678 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+6233.4s 679 [GPU1|roberta_large] Key                       | Status     |
+6233.4s 680 [GPU1|roberta_large] --------------------------+------------+-
+6233.4s 681 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+6233.4s 682 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+6233.4s 683 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+6233.4s 684 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+6233.4s 685 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+6233.5s 686 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+6233.5s 687 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+6233.5s 688 [GPU1|roberta_large]
+6233.5s 689 [GPU1|roberta_large] Notes:
+6233.5s 690 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+6233.5s 691 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+6602.5s 692 [GPU0|deberta_v3_large]   [DONE] seed 0 fold 4 in 715.0s  AUC=0.8052 -> ft_ord_ctx_deberta_v3_large_s0_f4.pkl
+6604.2s 693 [GPU0|deberta_v3_large]
+6604.2s 694 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+6604.2s 695 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 12139.27it/s]
+6604.3s 696 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+6604.3s 697 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+6604.3s 698 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+6604.3s 699 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+6604.3s 700 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+6604.3s 701 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+6604.3s 702 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+6604.3s 703 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+6604.3s 704 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+6604.3s 705 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+6604.3s 706 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+6604.3s 707 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+6604.3s 708 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+6604.3s 709 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+6604.3s 710 [GPU0|deberta_v3_large]
+6604.3s 711 [GPU0|deberta_v3_large] Notes:
+6604.3s 712 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+6917.7s 713 [GPU1|roberta_large]   [DONE] seed 1 fold 4 in 685.1s  AUC=0.8010 -> ft_ord_ctx_roberta_large_s1_f4.pkl
+6919.1s 714 [GPU1|roberta_large]
+6919.2s 715 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+6919.3s 716 [GPU1|roberta_large] Loading weights:  60%|██████    | 234/389 [00:00<00:00, 2339.46it/s]
+6919.3s 717 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2368.88it/s]
+6919.3s 718 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+6919.3s 719 [GPU1|roberta_large] Key                       | Status     |
+6919.3s 720 [GPU1|roberta_large] --------------------------+------------+-
+6919.3s 721 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+6919.3s 722 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+6919.3s 723 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+6919.3s 724 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+6919.3s 725 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+6919.3s 726 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+6919.3s 727 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+6919.3s 728 [GPU1|roberta_large]
+6919.3s 729 [GPU1|roberta_large] Notes:
+6919.3s 730 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+6919.3s 731 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+7319.0s 732 [GPU0|deberta_v3_large]   [DONE] seed 1 fold 0 in 715.8s  AUC=0.7524 -> ft_ord_ctx_deberta_v3_large_s1_f0.pkl
+7320.0s 733 [GPU0|deberta_v3_large]
+7320.0s 734 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+7320.0s 735 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 8281.50it/s]
+7320.0s 736 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+7320.0s 737 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+7320.0s 738 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+7320.0s 739 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+7320.0s 740 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+7320.0s 741 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+7320.0s 742 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+7320.0s 743 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+7320.0s 744 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+7320.0s 745 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+7320.0s 746 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+7320.0s 747 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+7320.1s 748 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+7320.1s 749 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+7320.1s 750 [GPU0|deberta_v3_large]
+7320.1s 751 [GPU0|deberta_v3_large] Notes:
+7320.1s 752 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+7602.7s 753 [GPU1|roberta_large]   [DONE] seed 2 fold 0 in 684.3s  AUC=0.7532 -> ft_ord_ctx_roberta_large_s2_f0.pkl
+7603.4s 754 [GPU1|roberta_large]
+7603.5s 755 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+7603.6s 756 [GPU1|roberta_large] Loading weights:  64%|██████▍   | 249/389 [00:00<00:00, 2485.62it/s]
+7603.6s 757 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2575.17it/s]
+7603.6s 758 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+7603.6s 759 [GPU1|roberta_large] Key                       | Status     |
+7603.6s 760 [GPU1|roberta_large] --------------------------+------------+-
+7603.6s 761 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+7603.6s 762 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+7603.6s 763 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+7603.6s 764 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+7603.6s 765 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+7603.6s 766 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+7603.6s 767 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+7603.6s 768 [GPU1|roberta_large]
+7603.6s 769 [GPU1|roberta_large] Notes:
+7603.6s 770 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+7603.6s 771 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+8035.1s 772 [GPU0|deberta_v3_large]   [DONE] seed 1 fold 1 in 716.1s  AUC=0.7395 -> ft_ord_ctx_deberta_v3_large_s1_f1.pkl
+8036.1s 773 [GPU0|deberta_v3_large]
+8036.1s 774 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+8036.2s 775 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 8878.57it/s]
+8036.2s 776 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+8036.2s 777 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+8036.2s 778 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+8036.2s 779 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+8036.2s 780 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+8036.2s 781 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+8036.2s 782 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+8036.2s 783 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+8036.2s 784 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+8036.2s 785 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+8036.2s 786 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+8036.2s 787 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+8036.2s 788 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+8036.2s 789 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+8036.2s 790 [GPU0|deberta_v3_large]
+8036.2s 791 [GPU0|deberta_v3_large] Notes:
+8036.2s 792 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+8287.1s 793 [GPU1|roberta_large]   [DONE] seed 2 fold 1 in 684.4s  AUC=0.8111 -> ft_ord_ctx_roberta_large_s2_f1.pkl
+8287.9s 794 [GPU1|roberta_large]
+8288.0s 795 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+8288.0s 796 [GPU1|roberta_large] Loading weights:  61%|██████    | 236/389 [00:00<00:00, 2358.62it/s]
+8288.0s 797 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2395.50it/s]
+8288.0s 798 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+8288.0s 799 [GPU1|roberta_large] Key                       | Status     |
+8288.0s 800 [GPU1|roberta_large] --------------------------+------------+-
+8288.0s 801 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+8288.0s 802 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+8288.1s 803 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+8288.1s 804 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+8288.1s 805 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+8288.1s 806 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+8288.1s 807 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+8288.1s 808 [GPU1|roberta_large]
+8288.1s 809 [GPU1|roberta_large] Notes:
+8288.1s 810 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+8288.1s 811 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+8751.2s 812 [GPU0|deberta_v3_large]   [DONE] seed 1 fold 2 in 716.0s  AUC=0.7214 -> ft_ord_ctx_deberta_v3_large_s1_f2.pkl
+8752.1s 813 [GPU0|deberta_v3_large]
+8752.2s 814 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+8752.2s 815 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 10723.96it/s]
+8752.2s 816 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+8752.2s 817 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+8752.2s 818 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+8752.2s 819 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+8752.2s 820 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+8752.2s 821 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+8752.2s 822 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+8752.2s 823 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+8752.2s 824 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+8752.2s 825 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+8752.2s 826 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+8752.2s 827 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+8752.2s 828 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+8752.2s 829 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+8752.2s 830 [GPU0|deberta_v3_large]
+8752.2s 831 [GPU0|deberta_v3_large] Notes:
+8752.2s 832 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+8972.3s 833 [GPU1|roberta_large]   [DONE] seed 2 fold 2 in 685.2s  AUC=0.8159 -> ft_ord_ctx_roberta_large_s2_f2.pkl
+8973.0s 834 [GPU1|roberta_large]
+8973.1s 835 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+8973.2s 836 [GPU1|roberta_large] Loading weights:  65%|██████▍   | 252/389 [00:00<00:00, 2518.66it/s]
+8973.2s 837 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2539.18it/s]
+8973.2s 838 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+8973.2s 839 [GPU1|roberta_large] Key                       | Status     |
+8973.2s 840 [GPU1|roberta_large] --------------------------+------------+-
+8973.2s 841 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+8973.2s 842 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+8973.2s 843 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+8973.2s 844 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+8973.2s 845 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+8973.2s 846 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+8973.2s 847 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+8973.2s 848 [GPU1|roberta_large]
+8973.2s 849 [GPU1|roberta_large] Notes:
+8973.2s 850 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+8973.2s 851 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+9461.9s 852 [GPU0|deberta_v3_large]   [DONE] seed 1 fold 3 in 710.8s  AUC=0.7712 -> ft_ord_ctx_deberta_v3_large_s1_f3.pkl
+9462.9s 853 [GPU0|deberta_v3_large]
+9462.9s 854 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+9462.9s 855 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 15396.43it/s]
+9462.9s 856 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+9462.9s 857 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+9462.9s 858 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+9462.9s 859 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+9462.9s 860 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+9462.9s 861 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+9462.9s 862 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+9462.9s 863 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+9463.0s 864 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+9463.0s 865 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+9463.0s 866 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+9463.0s 867 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+9463.0s 868 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+9463.0s 869 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+9463.0s 870 [GPU0|deberta_v3_large]
+9463.0s 871 [GPU0|deberta_v3_large] Notes:
+9463.0s 872 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+9655.2s 873 [GPU1|roberta_large]   [DONE] seed 2 fold 3 in 682.9s  AUC=0.7960 -> ft_ord_ctx_roberta_large_s2_f3.pkl
+9655.9s 874 [GPU1|roberta_large]
+9656.0s 875 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+9656.1s 876 [GPU1|roberta_large] Loading weights:  61%|██████    | 238/389 [00:00<00:00, 2357.36it/s]
+9656.1s 877 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2402.96it/s]
+9656.1s 878 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+9656.1s 879 [GPU1|roberta_large] Key                       | Status     |
+9656.1s 880 [GPU1|roberta_large] --------------------------+------------+-
+9656.1s 881 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+9656.1s 882 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+9656.1s 883 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+9656.1s 884 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+9656.1s 885 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+9656.1s 886 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+9656.1s 887 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+9656.1s 888 [GPU1|roberta_large]
+9656.1s 889 [GPU1|roberta_large] Notes:
+9656.1s 890 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+9656.1s 891 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+10177.3s 892 [GPU0|deberta_v3_large]   [DONE] seed 1 fold 4 in 715.4s  AUC=0.7252 -> ft_ord_ctx_deberta_v3_large_s1_f4.pkl
+10179.0s 893 [GPU0|deberta_v3_large]
+10179.0s 894 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+10179.0s 895 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 11920.50it/s]
+10179.0s 896 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+10179.0s 897 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+10179.0s 898 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+10179.1s 899 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+10179.1s 900 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+10179.1s 901 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+10179.1s 902 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+10179.1s 903 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+10179.1s 904 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+10179.1s 905 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+10179.1s 906 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+10179.1s 907 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+10179.1s 908 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+10179.1s 909 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+10179.1s 910 [GPU0|deberta_v3_large]
+10179.1s 911 [GPU0|deberta_v3_large] Notes:
+10179.1s 912 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+10338.0s 913 [GPU1|roberta_large]   [DONE] seed 2 fold 4 in 682.8s  AUC=0.8072 -> ft_ord_ctx_roberta_large_s2_f4.pkl
+10338.0s 914 [GPU1|roberta_large] [ft_ord_ctx_roberta_large] merged 15 folds (6114 rows), OOF AUC=0.7937 -> /kaggle/working/co3029/outputs/research/ft_ord_ctx_roberta_large_oof.pkl
+10338.8s 915 [GPU1|roberta_large]
+10338.9s 916 [GPU1|roberta_large] Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+10338.9s 917 [GPU1|roberta_large] Loading weights:  59%|█████▉    | 231/389 [00:00<00:00, 2302.18it/s]
+10338.9s 918 [GPU1|roberta_large] Loading weights: 100%|██████████| 389/389 [00:00<00:00, 2447.90it/s]
+10338.9s 919 [GPU1|roberta_large] [transformers] [1mRobertaModel LOAD REPORT[0m from: FacebookAI/roberta-large
+10338.9s 920 [GPU1|roberta_large] Key                       | Status     |
+10338.9s 921 [GPU1|roberta_large] --------------------------+------------+-
+10338.9s 922 [GPU1|roberta_large] lm_head.layer_norm.weight | UNEXPECTED |
+10338.9s 923 [GPU1|roberta_large] lm_head.dense.bias        | UNEXPECTED |
+10338.9s 924 [GPU1|roberta_large] lm_head.bias              | UNEXPECTED |
+10338.9s 925 [GPU1|roberta_large] lm_head.dense.weight      | UNEXPECTED |
+10338.9s 926 [GPU1|roberta_large] lm_head.layer_norm.bias   | UNEXPECTED |
+10338.9s 927 [GPU1|roberta_large] pooler.dense.bias         | MISSING    |
+10339.0s 928 [GPU1|roberta_large] pooler.dense.weight       | MISSING    |
+10339.0s 929 [GPU1|roberta_large]
+10339.0s 930 [GPU1|roberta_large] Notes:
+10339.0s 931 [GPU1|roberta_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+10339.0s 932 [GPU1|roberta_large] - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+10889.4s 933 [GPU0|deberta_v3_large]   [DONE] seed 2 fold 0 in 711.4s  AUC=0.7175 -> ft_ord_ctx_deberta_v3_large_s2_f0.pkl
+10890.3s 934 [GPU0|deberta_v3_large]
+10890.4s 935 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+10890.4s 936 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 11210.64it/s]
+10890.4s 937 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+10890.4s 938 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+10890.4s 939 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+10890.4s 940 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+10890.4s 941 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+10890.4s 942 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+10890.4s 943 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+10890.4s 944 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+10890.4s 945 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+10890.4s 946 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+10890.4s 947 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+10890.4s 948 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+10890.4s 949 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+10890.4s 950 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+10890.4s 951 [GPU0|deberta_v3_large]
+10890.4s 952 [GPU0|deberta_v3_large] Notes:
+10890.4s 953 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+11194.1s 954 [GPU1|roberta_large]   [TEST DONE] test_pred_ft_ord_ctx_roberta_large.npz in 856.0s (mean pb=0.619)
+11195.2s 955 [GPU1|roberta_large] OK in 185.9 min
+11195.2s 956 [GPU1|scincl] START (seeds=[0, 1, 2])
+11198.2s 957 [GPU1|scincl] [ft_ord_ctx_scincl] device=Tesla T4 bf16_supported=True preset={'model_name': 'malteos/scincl', 'precision': 'auto_fp16', 'grad_ckpt': False, 'bs': 32, 'accum': 1, 'max_len': 160, 'lr': 2e-05, 'epochs': 4} use_dblp=False
+11198.6s 958 [GPU1|scincl] Traceback (most recent call last):
+11198.6s 959 [GPU1|scincl]   File "<frozen runpy>", line 203, in _run_module_as_main
+11198.6s 960 [GPU1|scincl]   File "<frozen runpy>", line 88, in _run_code
+11198.6s 961 [GPU1|scincl]   File "/kaggle/working/co3029/scripts/colab_train_ordinal.py", line 438, in <module>
+11198.6s 962 [GPU1|scincl]     raise SystemExit(main())
+11198.6s 963 [GPU1|scincl]                      ~~~~^^
+11198.6s 964 [GPU1|scincl]   File "/kaggle/working/co3029/scripts/colab_train_ordinal.py", line 333, in main
+11198.6s 965 [GPU1|scincl]     old = pd.read_pickle(merged_path).reset_index()
+11198.6s 966 [GPU1|scincl]           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+11198.6s 967 [GPU1|scincl]   File "/usr/local/lib/python3.13/dist-packages/pandas/io/pickle.py", line 202, in read_pickle
+11198.6s 968 [GPU1|scincl]     return pickle.load(handles.handle)
+11198.6s 969 [GPU1|scincl]            ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+11198.6s 970 [GPU1|scincl]   File "pandas/_libs/arrays.pyx", line 85, in pandas._libs.arrays.NDArrayBacked.__setstate__
+11198.6s 971 [GPU1|scincl]   File "pandas/_libs/arrays.pyx", line 103, in pandas._libs.arrays.NDArrayBacked.__setstate__
+11198.6s 972 [GPU1|scincl] NotImplementedError: (<StringDtype(storage='python', na_value=nan)>, array(['kr', 'kr', 'kr', ..., 'lics', 'lics', 'lics'], dtype=object))
+11199.2s 973 [GPU1|scincl] WARN(rc=1) in 0.1 min
+11199.2s 974 [GPU1|mpnet] START (seeds=[0, 1, 2])
+11202.2s 975 [GPU1|mpnet] [ft_ord_ctx_mpnet] device=Tesla T4 bf16_supported=True preset={'model_name': 'sentence-transformers/all-mpnet-base-v2', 'precision': 'auto_fp16', 'grad_ckpt': False, 'bs': 32, 'accum': 1, 'max_len': 160, 'lr': 2e-05, 'epochs': 4} use_dblp=False
+11202.6s 976 [GPU1|mpnet] Traceback (most recent call last):
+11202.6s 977 [GPU1|mpnet]   File "<frozen runpy>", line 203, in _run_module_as_main
+11202.6s 978 [GPU1|mpnet]   File "<frozen runpy>", line 88, in _run_code
+11202.6s 979 [GPU1|mpnet]   File "/kaggle/working/co3029/scripts/colab_train_ordinal.py", line 438, in <module>
+11202.6s 980 [GPU1|mpnet]     raise SystemExit(main())
+11202.6s 981 [GPU1|mpnet]                      ~~~~^^
+11202.6s 982 [GPU1|mpnet]   File "/kaggle/working/co3029/scripts/colab_train_ordinal.py", line 333, in main
+11202.6s 983 [GPU1|mpnet]     old = pd.read_pickle(merged_path).reset_index()
+11202.6s 984 [GPU1|mpnet]           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+11202.6s 985 [GPU1|mpnet]   File "/usr/local/lib/python3.13/dist-packages/pandas/io/pickle.py", line 202, in read_pickle
+11202.6s 986 [GPU1|mpnet]     return pickle.load(handles.handle)
+11202.6s 987 [GPU1|mpnet]            ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+11202.6s 988 [GPU1|mpnet]   File "pandas/_libs/arrays.pyx", line 85, in pandas._libs.arrays.NDArrayBacked.__setstate__
+11202.6s 989 [GPU1|mpnet]   File "pandas/_libs/arrays.pyx", line 103, in pandas._libs.arrays.NDArrayBacked.__setstate__
+11202.6s 990 [GPU1|mpnet] NotImplementedError: (<StringDtype(storage='python', na_value=nan)>, array(['kr', 'kr', 'kr', ..., 'lics', 'lics', 'lics'], dtype=object))
+11203.3s 991 [GPU1|mpnet] WARN(rc=1) in 0.1 min
+11602.7s 992 [GPU0|deberta_v3_large]   [DONE] seed 2 fold 1 in 713.3s  AUC=0.7424 -> ft_ord_ctx_deberta_v3_large_s2_f1.pkl
+11603.7s 993 [GPU0|deberta_v3_large]
+11603.7s 994 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+11603.7s 995 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 15715.64it/s]
+11603.7s 996 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+11603.7s 997 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+11603.7s 998 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+11603.7s 999 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+11603.7s 1000 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+11603.7s 1001 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+11603.7s 1002 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+11603.7s 1003 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+11603.7s 1004 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+11603.7s 1005 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+11603.7s 1006 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+11603.7s 1007 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+11603.7s 1008 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+11603.7s 1009 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+11603.7s 1010 [GPU0|deberta_v3_large]
+11603.7s 1011 [GPU0|deberta_v3_large] Notes:
+11603.7s 1012 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+12318.4s 1013 [GPU0|deberta_v3_large]   [DONE] seed 2 fold 2 in 715.6s  AUC=0.7043 -> ft_ord_ctx_deberta_v3_large_s2_f2.pkl
+12319.3s 1014 [GPU0|deberta_v3_large]
+12319.4s 1015 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+12319.4s 1016 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 13550.30it/s]
+12319.4s 1017 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+12319.4s 1018 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+12319.4s 1019 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+12319.4s 1020 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+12319.4s 1021 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+12319.4s 1022 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+12319.4s 1023 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+12319.4s 1024 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+12319.4s 1025 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+12319.4s 1026 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+12319.4s 1027 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+12319.4s 1028 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+12319.4s 1029 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+12319.4s 1030 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+12319.4s 1031 [GPU0|deberta_v3_large]
+12319.4s 1032 [GPU0|deberta_v3_large] Notes:
+12319.4s 1033 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+13030.4s 1034 [GPU0|deberta_v3_large]   [DONE] seed 2 fold 3 in 712.0s  AUC=0.7376 -> ft_ord_ctx_deberta_v3_large_s2_f3.pkl
+13031.3s 1035 [GPU0|deberta_v3_large]
+13031.4s 1036 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+13031.4s 1037 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 12578.65it/s]
+13031.4s 1038 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+13031.4s 1039 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+13031.4s 1040 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+13031.4s 1041 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+13031.4s 1042 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+13031.4s 1043 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+13031.4s 1044 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+13031.4s 1045 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+13031.4s 1046 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+13031.4s 1047 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+13031.4s 1048 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+13031.4s 1049 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+13031.4s 1050 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+13031.4s 1051 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+13031.4s 1052 [GPU0|deberta_v3_large]
+13031.4s 1053 [GPU0|deberta_v3_large] Notes:
+13031.4s 1054 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+13746.5s 1055 [GPU0|deberta_v3_large]   [DONE] seed 2 fold 4 in 716.1s  AUC=0.7380 -> ft_ord_ctx_deberta_v3_large_s2_f4.pkl
+13746.5s 1056 [GPU0|deberta_v3_large] [ft_ord_ctx_deberta_v3_large] merged 15 folds (6114 rows), OOF AUC=0.7451 -> /kaggle/working/co3029/outputs/research/ft_ord_ctx_deberta_v3_large_oof.pkl
+13747.4s 1057 [GPU0|deberta_v3_large]
+13747.5s 1058 [GPU0|deberta_v3_large] Loading weights:   0%|          | 0/390 [00:00<?, ?it/s]
+13747.5s 1059 [GPU0|deberta_v3_large] Loading weights: 100%|██████████| 390/390 [00:00<00:00, 13113.82it/s]
+13747.5s 1060 [GPU0|deberta_v3_large] [transformers] [1mDebertaV2Model LOAD REPORT[0m from: microsoft/deberta-v3-large
+13747.5s 1061 [GPU0|deberta_v3_large] Key                                     | Status     |  |
+13747.5s 1062 [GPU0|deberta_v3_large] ----------------------------------------+------------+--+-
+13747.5s 1063 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |  |
+13747.5s 1064 [GPU0|deberta_v3_large] lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |  |
+13747.5s 1065 [GPU0|deberta_v3_large] mask_predictions.classifier.weight      | UNEXPECTED |  |
+13747.5s 1066 [GPU0|deberta_v3_large] mask_predictions.dense.bias             | UNEXPECTED |  |
+13747.5s 1067 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.weight     | UNEXPECTED |  |
+13747.5s 1068 [GPU0|deberta_v3_large] mask_predictions.classifier.bias        | UNEXPECTED |  |
+13747.5s 1069 [GPU0|deberta_v3_large] lm_predictions.lm_head.dense.bias       | UNEXPECTED |  |
+13747.5s 1070 [GPU0|deberta_v3_large] mask_predictions.dense.weight           | UNEXPECTED |  |
+13747.5s 1071 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.weight       | UNEXPECTED |  |
+13747.5s 1072 [GPU0|deberta_v3_large] lm_predictions.lm_head.bias             | UNEXPECTED |  |
+13747.5s 1073 [GPU0|deberta_v3_large] mask_predictions.LayerNorm.bias         | UNEXPECTED |  |
+13747.5s 1074 [GPU0|deberta_v3_large]
+13747.5s 1075 [GPU0|deberta_v3_large] Notes:
+13747.5s 1076 [GPU0|deberta_v3_large] - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+14639.4s 1077 [GPU0|deberta_v3_large]   [TEST DONE] test_pred_ft_ord_ctx_deberta_v3_large.npz in 892.9s (mean pb=0.657)
+14640.5s 1078 [GPU0|deberta_v3_large] OK in 193.8 min
+14640.5s 1079 
+14640.5s 1080 === SUMMARY BY MODEL ===
+14640.5s 1081 deberta_v3_base    | rc=0 | 49.5 min
+14640.5s 1082 roberta_large      | rc=0 | 185.9 min
+14640.5s 1083 deberta_v3_large   | rc=0 | 193.8 min
+14640.5s 1084 scincl             | rc=1 | 0.1 min
+14640.5s 1085 mpnet              | rc=1 | 0.1 min
+14640.7s 1086 === TỔNG HỢP FILE ĐÃ LƯU TRÊN KAGGLE ===
+14640.7s 1087 ft_ord_ctx_deberta_v3_base_oof.pkl     | folds=15 | OOF AUC=0.7601 | test_npz=True
+14640.7s 1088 ft_ord_ctx_deberta_v3_large_oof.pkl    | folds=15 | OOF AUC=0.7451 | test_npz=True
+14642.0s 1089 Traceback (most recent call last):
+14642.0s 1090 File "<string>", line 1, in <module>
+14642.0s 1091 import sys;import papermill as pm;pm.execute_notebook("__notebook__.ipynb","__notebook__.ipynb",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)
+14642.0s 1092 ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+14642.0s 1093 File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 131, in execute_notebook
+14642.0s 1094 raise_for_execution_errors(nb, output_path)
+14642.0s 1095 ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+14642.0s 1096 File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+14642.0s 1097 raise error
+14642.0s 1098 papermill.exceptions.PapermillExecutionError:
+14642.0s 1099 ---------------------------------------------------------------------------
+14642.0s 1100 Exception encountered at "In [5]":
+14642.0s 1101 ---------------------------------------------------------------------------
+14642.0s 1102 NotImplementedError                       Traceback (most recent call last)
+14642.0s 1103 /tmp/ipykernel_23/467484151.py in <cell line: 0>()
+14642.0s 1104 13 files_to_pack = []
+14642.0s 1105 14 for p in sorted(out_root.glob("ft_ord_ctx_*_oof.pkl")):
+14642.0s 1106 ---> 15     df = pd.read_pickle(p)
+14642.0s 1107 16     n_f = df.reset_index()[["seed", "fold"]].drop_duplicates().shape[0]
+14642.0s 1108 17     auc = roc_auc_score(df["label"] > 1, df["pb"])
+14642.0s 1109 
+14642.0s 1110 /usr/local/lib/python3.13/dist-packages/pandas/io/pickle.py in read_pickle(filepath_or_buffer, compression, storage_options)
+14642.0s 1111 200                     # We want to silence any warnings about, e.g. moved modules.
+14642.0s 1112 201                     warnings.simplefilter("ignore", Warning)
+14642.0s 1113 --> 202                     return pickle.load(handles.handle)
+14642.0s 1114 203             except excs_to_catch:
+14642.0s 1115 204                 # e.g.
+14642.0s 1116 
+14642.0s 1117 pandas/_libs/arrays.pyx in pandas._libs.arrays.NDArrayBacked.__setstate__()
+14642.0s 1118 
+14642.0s 1119 pandas/_libs/arrays.pyx in pandas._libs.arrays.NDArrayBacked.__setstate__()
+14642.0s 1120 
+14642.0s 1121 NotImplementedError: (<StringDtype(storage='python', na_value=nan)>, array(['kr', 'kr', 'kr', ..., 'lics', 'lics', 'lics'], dtype=object))
+14642.0s 1122 
+14644.2s 1123 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+14644.2s 1124 cells[i][c] = re.sub('\\\\\|', '|', cell)
+14644.3s 1125 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+14644.3s 1126 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+14645.1s 1127 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+14645.2s 1128 [NbConvertApp] Writing 117091 bytes to __notebook__.ipynb
+14647.7s 1129 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+14648.2s 1130 [NbConvertApp] Writing 417486 bytes to __results__.html

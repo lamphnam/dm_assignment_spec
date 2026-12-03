@@ -231,5 +231,170 @@ def _ft_ens_v1_bag2(seed: int = 0):
     return FineTuneEnsemble(use_a=True, n_bag=2, seed=seed)
 
 
+def _compact_q10_meta(all_meta: pd.DataFrame) -> pd.DataFrame:
+    from src.features_q10 import parse_doi
+
+    m = all_meta[["id", "venue", "year", "doi", "title"]].sort_values("id").reset_index(drop=True).copy()
+    m["pos"] = m.groupby(["venue", "year"]).cumcount()
+    m["cnt"] = m.groupby(["venue", "year"])["id"].transform("count")
+    m["rel_pos"] = m["pos"] / np.maximum(m["cnt"] - 1, 1)
+    m["dist_from_end"] = m["cnt"] - 1 - m["pos"]
+    m["doi_vol"] = [parse_doi(d)[0] for d in m["doi"]]
+    return m.set_index("id")
+
+
+def _compact_q10_matrix(id_meta: pd.DataFrame, ref_df: pd.DataFrame, q_df: pd.DataFrame) -> np.ndarray:
+    """Compute the 14 compact Q-10 features for `q_df` using only `ref_df` labels."""
+    f_ids = ref_df["id"].to_numpy()
+    f_v = ref_df["venue"].to_numpy()
+    f_vy = (ref_df["venue"] + "_" + ref_df["year"].astype(str)).to_numpy()
+    f_yb = (ref_df["label"] > 1).to_numpy(float)
+    f_g = (ref_df["label"].to_numpy() - 1) / 4.0
+    f_vol = id_meta.loc[f_ids, "doi_vol"].to_numpy()
+
+    v_b = {v: float(f_yb[f_v == v].mean()) for v in set(f_v)}
+    v_g = {v: float(f_g[f_v == v].mean()) for v in set(f_v)}
+    gb, gg = float(f_yb.mean()), float(f_g.mean())
+
+    vy_map: dict[str, list] = {}
+    for i_id, vy, yb, g in zip(f_ids, f_vy, f_yb, f_g):
+        vy_map.setdefault(vy, []).append((i_id, yb, g))
+    vy_arr = {
+        vy: (np.array([x[0] for x in v]), np.array([x[1] for x in v]), np.array([x[2] for x in v]))
+        for vy, v in vy_map.items()
+    }
+    vol_sb, vol_sg, vol_n = {}, {}, {}
+    for vol, yb, g in zip(f_vol, f_yb, f_g):
+        vol_sb[vol] = vol_sb.get(vol, 0.0) + yb
+        vol_sg[vol] = vol_sg.get(vol, 0.0) + g
+        vol_n[vol] = vol_n.get(vol, 0) + 1
+
+    out = np.zeros((len(q_df), 14), dtype=float)
+    for i, r in enumerate(q_df.itertuples()):
+        pid = int(r.id)
+        vy = f"{r.venue}_{r.year}"
+        m = id_meta.loc[pid]
+        vb0, vg0 = v_b.get(r.venue, gb), v_g.get(r.venue, gg)
+        if vy in vy_arr:
+            ti, tb, tg = vy_arr[vy]
+            vyb = (tb.sum() + 5.0 * vb0) / (len(tb) + 5.0)
+            vyg = (tg.sum() + 5.0 * vg0) / (len(tg) + 5.0)
+            d = np.abs(ti - pid)
+            w1, w4, w10 = np.exp(-d / 1.5), np.exp(-d / 4.0), np.exp(-d / 10.0)
+            nb_b_15 = (w1 @ tb + vyb) / (w1.sum() + 1.0)
+            nb_g_15 = (w1 @ tg + vyg) / (w1.sum() + 1.0)
+            nb_b_4 = (w4 @ tb + vyb) / (w4.sum() + 1.0)
+            nb_g_4 = (w4 @ tg + vyg) / (w4.sum() + 1.0)
+            nb_b_10 = (w10 @ tb + vyb) / (w10.sum() + 1.0)
+            nb_g_10 = (w10 @ tg + vyg) / (w10.sum() + 1.0)
+            j = int(np.argmin(d))
+            nb1_b, nb1_g = float(tb[j]), float(tg[j])
+        else:
+            vyb, vyg = vb0, vg0
+            nb_b_15 = nb_b_4 = nb_b_10 = nb1_b = vb0
+            nb_g_15 = nb_g_4 = nb_g_10 = nb1_g = vg0
+        vol = m["doi_vol"]
+        vn = vol_n.get(vol, 0)
+        out[i] = [
+            float(m["rel_pos"]), float(m["dist_from_end"]), vyb, vyg,
+            (vol_sb.get(vol, 0.0) + 3.0 * vyb) / (vn + 3.0),
+            (vol_sg.get(vol, 0.0) + 3.0 * vyg) / (vn + 3.0),
+            float(nb_b_15), float(nb_g_15), float(nb_b_4), float(nb_g_4),
+            float(nb_b_10), float(nb_g_10), nb1_b, nb1_g,
+        ]
+    return out
+
+
+class CompactQ10Residual:
+    """Regularized LR/Ridge on 14 compact Q-10 features, trained on 5-fold inner OOF to prevent LOO overfit."""
+
+    def __init__(self, all_meta: pd.DataFrame, C: float = 0.05, alpha: float = 100.0):
+        self.id_meta = _compact_q10_meta(all_meta)
+        self.C = C
+        self.alpha = alpha
+
+    def fit(self, train_df: pd.DataFrame) -> "CompactQ10Residual":
+        from sklearn.linear_model import Ridge
+        from sklearn.model_selection import StratifiedGroupKFold
+        from src.data import title_key
+
+        groups = train_df["title"].map(title_key).to_numpy()
+        skf = StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)
+        X_oof = np.zeros((len(train_df), 14), dtype=float)
+        for ia, iv in skf.split(np.zeros(len(train_df)), train_df["label"].to_numpy(), groups):
+            X_oof[iv] = _compact_q10_matrix(self.id_meta, train_df.iloc[ia], train_df.iloc[iv])
+
+        self.mu_ = X_oof.mean(0)
+        self.sd_ = X_oof.std(0) + 1e-9
+        Xs = (X_oof - self.mu_) / self.sd_
+        yb = (train_df["label"] > 1).to_numpy(int)
+        yg = (train_df["label"].to_numpy() - 1) / 4.0
+
+        self.clf_ = LogisticRegression(C=self.C, max_iter=1000).fit(Xs, yb)
+        self.reg_ = Ridge(alpha=self.alpha).fit(Xs, yg)
+        self.mean_logit_ = float(_logit(yb.mean()))
+        self.mean_g_ = float(yg.mean())
+        self.ref_df_ = train_df
+        return self
+
+    def predict(self, df: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
+        X = _compact_q10_matrix(self.id_meta, self.ref_df_, df)
+        Xs = (X - self.mu_) / self.sd_
+        pb = np.clip(self.clf_.predict_proba(Xs)[:, 1], 1e-6, 1.0 - 1e-6)
+        eg = self.reg_.predict(Xs)
+        return eg - self.mean_g_, _logit(pb) - self.mean_logit_
+
+
+class EXP005Ensemble:
+    """EXP-005 (FR-04 Classification + Ordinal + Q-10 proceedings structure).
+
+    Combines:
+      - EXP-004 (`FineTuneEnsemble`: exp003 + 4 CE + 2 CE5)
+      - 2 Context-Aware Ordinal fine-tuned encoders (`specter2`, `roberta_base`) with Q-10 neighbor titles
+      - Compact Q-10 orthogonal residual boost (14 id-neighborhood + DOI volume + rel_pos features)
+    """
+
+    name = "exp005_v1"
+
+    def __init__(self, ctx_encs=("specter2", "roberta_base"), w_q10_b: float = 0.35, w_q10_g: float = 0.40, seed: int = 0):
+        self.ctx_encs = tuple(ctx_encs)
+        self.w_q10_b = w_q10_b
+        self.w_q10_g = w_q10_g
+        self.seed = seed
+
+    def fit(self, df: pd.DataFrame, all_meta: pd.DataFrame | None = None) -> "EXP005Ensemble":
+        from src.data import load_all
+        from src.embeddings import PREFIX
+        from src.finetune_ordinal import ContextOrdinalEncoder, build_context_texts
+
+        if all_meta is None:
+            tr_all, te_all = load_all(check=False)
+            all_meta = pd.concat(
+                [tr_all[["id", "venue", "year", "doi", "title"]], te_all[["id", "venue", "year", "doi", "title"]]],
+                ignore_index=True,
+            )
+        self.all_meta_ = all_meta
+        self.e4_ = FineTuneEnsemble(use_a=True, n_bag=1, seed=self.seed).fit(df)
+        self.ctx_ = []
+        self.text_maps_ = {}
+        for k in self.ctx_encs:
+            self.text_maps_[k] = build_context_texts(all_meta, enc_prefix=PREFIX.get(k, ""))
+            self.ctx_.append(ContextOrdinalEncoder(k, seed=self.seed).fit(df, self.text_maps_[k]))
+        self.q10_ = CompactQ10Residual(all_meta).fit(df)
+        return self
+
+    def predict(self, df: pd.DataFrame):
+        eg_e4, pb_e4 = self.e4_.predict(df)
+        ctx_preds = [m.predict(df, self.text_maps_[k]) for k, m in zip(self.ctx_encs, self.ctx_)]
+        eg_ctx = np.mean([p[0] for p in ctx_preds], axis=0)
+        z_ctx = np.mean([_logit(p[1]) for p in ctx_preds], axis=0)
+        g_q10, z_q10 = self.q10_.predict(df)
+
+        z = 0.5 * _logit(pb_e4) + 0.5 * z_ctx + self.w_q10_b * z_q10
+        pb = 1.0 / (1.0 + np.exp(-np.clip(z, -20.0, 20.0)))
+        eg = 0.5 * eg_e4 + 0.5 * eg_ctx + self.w_q10_g * g_q10
+        return eg, pb
+
+
 MODELS = {"venue_mean": VenueMean, "logreg_text": LogRegText, "embed_v1": _embed_v1,
-          "ft_ens_v1": _ft_ens_v1, "ft_ens_v1_bag2": _ft_ens_v1_bag2}
+          "ft_ens_v1": _ft_ens_v1, "ft_ens_v1_bag2": _ft_ens_v1_bag2, "exp005_v1": EXP005Ensemble}

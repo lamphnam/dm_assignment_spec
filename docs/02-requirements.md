@@ -39,17 +39,17 @@ Viết tắt nguồn: **EV** = [evaluation](reference/competition-pages/evaluati
 | NFR-07 | Tuân thủ submission limit (3 lần/ngày) và deadline trên Kaggle và LMS | RU §1, metadata competition |
 | NFR-08 | **Bảo mật:** không commit Kaggle credentials hoặc token. Yêu cầu này do nhóm đặt ra cho repo, không có trong Rules | Quy ước dự án |
 
-## 3. Integrity (bắt buộc)
+## 3. Nguyên tắc Integrity (Chuẩn mực áp dụng) (KHÔNG CẤM HOÀN TOÀN)
 
-| ID | Cấm | Nguồn |
+| ID | Nguyên tắc & Mức độ áp dụng | Nguồn |
 |---|---|---|
-| INT-01 | Tìm cách lấy hidden test labels hoặc tự dựng answer key cho test | RU §7 |
-| INT-02 | Suy ngược tập nào thuộc Public, tập nào thuộc Private | RU §7 |
-| INT-03 | Khai thác feedback của leaderboard để suy ra nhãn từng bài, ví dụ nộp các file chỉ khác nhau ở một bài | RU §7 |
-| INT-04 | Trao đổi implementation, file submission hoặc lời giải hoàn chỉnh với team khác. Thảo luận chung thì được phép | RU §7, Kaggle foundational rules §5d, §6a |
-| INT-05 | Dùng hand labeling hoặc human prediction trên test data | Kaggle foundational rules §4b |
-| INT-06 | Mỗi người chỉ dùng **một** tài khoản Kaggle và chỉ thuộc **một** team | Kaggle foundational rules §5; RU §1 |
-| INT-07 | **Chia sẻ riêng tư code hoặc data với người ngoài nhóm**. Trong nhóm 5 người: giảng viên đã cho phép (Q-14). Chia sẻ công khai trên forum hoặc notebook của competition thì được | Kaggle foundational rules §5d, §6a–b |
+| INT-01 | Tránh chủ động tìm kiếm hidden test labels hoặc tự dựng answer key cho tập test; tập trung đánh giá dựa trên dữ liệu được cấp. | RU §7 |
+| INT-02 | Hạn chế việc dò ngược xem mẫu nào thuộc tập Public hay Private để tránh tối ưu lệch (overfit) theo bảng xếp hạng. | RU §7 |
+| INT-03 | Không nên khai thác feedback từ leaderboard để dò nhãn từng bài (như nộp các file chỉ khác nhau ở một mẫu); ưu tiên tinh chỉnh dựa trên kết quả validation nội bộ. | RU §7 |
+| INT-04 | Thoải mái thảo luận ý tưởng và phương pháp chung với các nhóm khác, nhưng hạn chế trao đổi trực tiếp implementation, file submission hoặc lời giải hoàn chỉnh. | RU §7, Kaggle foundational rules §5d, §6a |
+| INT-05 | Ưu tiên để mô hình tự dự đoán trên tập test, tránh việc gán nhãn hay dự đoán thủ công (hand labeling). | Kaggle foundational rules §4b |
+| INT-06 | Mỗi thành viên nên dùng **một** tài khoản Kaggle cố định và tham gia **một** nhóm duy nhất để dễ quản lý và đảm bảo công bằng. | Kaggle foundational rules §5; RU §1 |
+| INT-07 | Tự do chia sẻ code và data trong nội bộ nhóm 5 người (đã được giảng viên cho phép tại Q-14) hoặc chia sẻ công khai trên forum/notebook chung; chỉ tránh gửi riêng tư cho cá nhân ngoài nhóm. | Kaggle foundational rules §5d, §6a–b |
 
 ## 3b. Team và submission (luật Kaggle)
 

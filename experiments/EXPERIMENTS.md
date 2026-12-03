@@ -306,3 +306,103 @@ Thứ tự hiện tại đã lấy ~74% đòn bẩy thứ tự; nút thắt là 
 | A' = exp003 + metadata S2, so với A | 0.7898 (A 0.7901) | −0.0042 / −0.0027 | −0.0032, 4/15 | −0.0013 |
 | EXP-004 với A' thay A | 0.8103 | +0.0004 / +0.0015 | +0.0011, 9/15 | −0.0003 |
 → AUC không đổi: nhãn **không** phản ánh mức trích dẫn. Không có lý do hỏi Q-07 cho metadata S2 (cùng kết luận với abstract).
+
+---
+
+## Hướng mới sau khi Q-10 được duyệt (2026-12-02) — Q-10 Proceedings Structure + Context-Aware Ordinal Fine-Tuning
+
+- **Quy tắc:** Ngày 2026-11-25 giảng viên duyệt Q-10 và cho phép tự do đặc trưng/mô hình hợp lệ (vẫn tuân thủ integrity INT-01..07 và công khai NFR-05/06).
+- **Phát hiện cấu trúc dữ liệu (`id` + `doi`):** Mỗi khối `(venue, year)` là chuỗi sub-conference / workshop / volume kỷ yếu liên tiếp theo `id` (ví dụ `kr 2019` = workshop KR4HC y học `Label 3–5` rồi đến Krypto-Tag mật mã `Label 1`; `cav 2020` = CAV LNCS rồi đến IEEE CAVS `Label 4–5`). 91.4% bài test có bài train kề ở `|Δid| = 1` (99.0% ở `|Δid| ≤ 2`). Tự tương quan phần dư thứ tự EXP-004 tại `lag=1` là `r = +0.1194`.
+
+### Giai đoạn 1: Q-10 + Graph + Clustering (CPU, 15 fold — `src/features_q10.py`, `research/exp005_tabular_cv.py`)
+- Dùng 5-fold inner OOF nghiêm ngặt cho mọi đặc trưng từ nhãn để tránh lỗi nghịch đảo LOO (`−own_y/(N−1)`) khiến cây quyết định overfit (`tr_AUC 0.9997, va_AUC 0.6265` → sau khi sửa còn `va_AUC 0.7959` trên fold 0).
+- Kết quả 15 fold so với **EXP-004** (AUC `0.8101`, honest `0.6307`, run_exp `0.6302 ± 0.0091`):
+
+| Mô hình / Tổ hợp | AUC | honest (Δ vs EXP-004) | run_exp (Δ) |
+|---|---:|---:|---:|
+| `tab_lgbm` (LightGBM binary + L2 + 4-head ordinal) | 0.7902 | 0.6157 (−0.0150) | 0.6165 (−0.0136) |
+| `tab_xgb` (XGBoost binary + L2 + 4-head ordinal) | 0.7883 | 0.6157 (−0.0150) | 0.6156 (−0.0146) |
+| `tab_hgb` (HistGradientBoosting) | 0.7883 | 0.6156 (−0.0151) | 0.6167 (−0.0135) |
+| `embed_q10` (TF-IDF + 7-emb + Q-10/Graph/Cluster LogReg) | 0.8038 | 0.6219 (−0.0088; +0.0047 vs EXP-003) | 0.6235 (−0.0066) |
+| `0.50*E4 + 0.30*embed_q10 + 0.20*gbdt` | 0.8151 | 0.6324 (+0.0017, 10/15, 3/3 seed +) | 0.6316 (+0.0014) |
+| `0.50*E4 + 0.50*embed_q10` | 0.8163 | 0.6315 (+0.0008, 12/15) | 0.6321 (+0.0020) |
+
+### Giai đoạn 2: Context-Aware Ordinal Multi-Task Fine-Tuning trên GPU (`research/finetune_ordinal_cv.py`)
+- Input kèm ngữ cảnh hàng xóm `id` không nhãn: `"<venue> <year> p<decile>/10 <doi_type>: <title> | prev: <prev> | next: <next>"` (NFR-05).
+- 4 đầu ra ordinal tích luỹ $P(y \ge 2..5)$ với trọng số BCE `(1.5, 1.0, 1.0, 1.0)`: `pb = q2`, `eg = mean(q2..q5)`.
+- `deberta_v3_base` gặp CUDA OOM trên RTX 3050 4 GB cả ở `bs=8, max_len=128` (do ma trận vocab 128K). `mpnet` seeds 1–2 bị paging VRAM WDDM ở `bs=16` và được dừng theo yêu cầu sau khi `specter2` + `roberta_base` đã xác nhận đủ 15 fold.
+
+| Thử nghiệm (Seed 0, 5 fold; mốc E4 = 0.8085 / 0.6312) | AUC | 0.5*E4 + 0.5*enc AUC | 0.5*E4 + 0.5*enc honest (Δ) |
+|---|---:|---:|---:|
+| `ft_ord_noctx_specter2` (đối chứng không ngữ cảnh) | 0.8068 | 0.8133 | 0.6306 (−0.0006) |
+| `ft_ord_ctx_specter2` (có ngữ cảnh hàng xóm `id`) | 0.8067 | **0.8164** | **0.6316 (+0.0004)** |
+| `ft_ord_ctx_scincl` | 0.8008 | 0.8144 | 0.6282 (−0.0030) |
+| `ft_ord_ctx_mpnet` | 0.7961 | 0.8093 | 0.6281 (−0.0031) |
+| `ft_ord_ctx_roberta_base` | 0.7960 | **0.8186** | 0.6293 (−0.0019) |
+| `0.5*E4 + 0.5*(specter2 + roberta_base)` (seed 0) | — | **0.8208** | **0.6332 (+0.0020, 4/5)** |
+
+Xác nhận 15 fold (seeds 0, 1, 2):
+- `0.5*E4 + 0.5*ft_ord_ctx_specter2`: AUC `0.8168`, honest `0.6327` (`+0.0020`, `9/15`; seeds 1–2 `+0.0027`), run_exp `0.6324` (`+0.0022`).
+- `0.5*E4 + 0.5*ft_ord_ctx_roberta_base`: AUC `0.8189`, honest `0.6308` (`+0.0001`, `7/15`; seeds 1–2 `+0.0011`), run_exp `0.6327` (`+0.0026`).
+
+### Giai đoạn 3: Ensemble đa họ + Compact Q-10 & Decision Policy (`research/exp005_ensemble.py`)
+| Tổ hợp (15 fold; mốc EXP-004: AUC 0.8101, honest 0.6307, run_exp 0.6302) | AUC | honest (Δ, fold+, seeds) | run_exp (Δ) |
+|---|---:|---:|---:|
+| `0.5*E4 + 0.5*ctx_avg(specter2, roberta_base)` | 0.8216 | 0.6318 (+0.0011, 9/15) | 0.6338 (+0.0036) |
+| `MF1 (0.4E4 + 0.4ctx + 0.12eq10 + 0.08gbdt)` | 0.8227 | 0.6325 (+0.0018, 10/15) | 0.6345 (+0.0043) |
+| `NestedStack(C=0.05)` | **0.8284** | 0.6345 (+0.0038, 10/15, s12 +0.0034) | **0.6356 (+0.0054)** |
+| **`0.5*E4 + 0.5*ctx_avg + 0.35*q10_res` (`EXP-005`)** | **0.8233** | **0.6356 (+0.0049, 12/15, {+0.0040, +0.0032, +0.0075})** | **0.6355 ± 0.0077 (+0.0054)** |
+
+## EXP-005 — `exp005_v1` (model production)
+- **Ngày:** 2026-12-02   **Model:** `exp005_v1` (`src/models.py::EXP005Ensemble`, `src/finetune_ordinal.py::ContextOrdinalEncoder`)
+- **Lệnh:** `.venv-gpu\Scripts\python.exe -m scripts.finalize_exp005 --name exp005_v1 --parity`
+- **Thành phần:**
+  - `0.5 * EXP-004 (ft_ens_v1)` + `0.5 * ContextOrdinalEncoder(specter2, roberta_base)` (4-head ordinal BCE trên ngữ cảnh hàng xóm `id`) + `CompactQ10Residual` (`+0.35 * z_q10` logit, `+0.40 * g_q10` gain, fit trên 14 đặc trưng Q-10 bằng 5-fold inner OOF).
+- **Kết quả CV (15 fold):** **AUC `0.8233`** (`+0.0132` so với EXP-004), **honest `0.6356`** (`+0.0049`, SE `0.0017`, tốt hơn ở `12/15` fold, cả 3 seed đều dương), **run_exp `0.6355 ± 0.0077`** (`Q=0.5178, R=0.8241`, ngưỡng `0.55`, **`+0.0054`** so với EXP-004 `0.6302 ± 0.0091`).
+- **Parity production vs research** (seed 0, fold 0): AUC `0.8355` vs `0.8385`, Score `0.6356` vs `0.6333`, **`pb_corr = 0.9991`**, **`eg_corr = 0.9994`**.
+- **Test:** chọn `353/596` (`kr 120, cav 114, lics 83, lpnmr 36`), mean pb `0.617`. So với EXP-004: trùng 332, bỏ 21, thêm 21, Spearman priority `0.9426` (`0.9130` trong phần chung).
+- **File:** `submissions/exp005_v1.csv`, SHA-256 `a2f2394899702151e1e054bc1cc59fb5b2705fecaf1a969898e63e091279b730`, validator `VALID`. `outputs/exp005_v1/report.json`.
+- **Có nộp không?** Có, lượt #4 (sinh viên tự nộp, 2026-12-02 ~10:30 UTC). **Public 0.67214** (EXP-004: 0.66918; **+0.00296**), **hạng 6 lúc nộp** (sát #5 `0.67252`). CV lệch LB `+0.0366`.
+- **Phương pháp đã học (FR-04):** classification + ordinal classification + Ward clustering (khối kỷ yếu). Các tài nguyên mở rộng (NFR-05/06): `allenai/specter2_base`, `FacebookAI/roberta-base`, ngữ cảnh metadata test không nhãn và thứ tự `id` (Q-10 được giảng viên duyệt 2026-11-25).
+
+---
+
+## EXP-006 — Phần A: Kiểm toán CPU (`NestedStack`, `embed_q10`, `leader_csv_file/proceedings*.csv`) — `research/exp006_partA_cpu.py`
+- Mốc so sánh: **EXP-005** (`AUC 0.8233`, `honest 0.6356`, `run_exp 0.6355 ± 0.0077`).
+- Spot-check `proceedings.csv`: 47/47 train có `Label = 1`; trong OOF của EXP-005 (`0/126`) và Test (`0/12`) đều **không có bài nào lọt vào danh sách chọn** → quy tắc `is_proc_record=0` không thay đổi gì.
+- `proceedings_contents.csv`: khớp `1,675/2,494` train (`67.2%`) và `429/596` test (`72.0%`). Standalone `dblp_ser_b` đạt `AUC 0.6302`, nhưng phần lớn đã bị cấu trúc `id` + `doi_vol` của Q-10 hấp thụ.
+
+| Biến thể (15 fold) | AUC | honest (Δ vs EXP-005) | run_exp (Δ vs EXP-005) | Quyết định |
+|---|---:|---:|---:|---|
+| `EXP-005` (mốc) | 0.8233 | 0.6356 (0.0000) | 0.6355 (0.0000) | — |
+| `0.5E4+0.5ctx + 0.35*(q10+DBLP)` | 0.8232 | 0.6342 (−0.0014) | 0.6343 (−0.0012) | **BỎ** DBLP khỏi Q-10/Colab |
+| `Stack+DBLP (standalone)` | 0.8280 | 0.6348 (−0.0008) | 0.6363 (+0.0008) | **BỎ** (ngang `Stack` thường) |
+| `NestedStack(C=0.05)` | **0.8284** | 0.6345 (−0.0011) | 0.6356 (+0.0000) | **GIỮ** trong blend |
+| **`0.425*E5 + 0.425*Stack + 0.15*eq10`** | **0.8274** | **0.6369 (+0.0013)** | **0.6361 (+0.0005)** | **GIỮ** (`seed0 +0.0029`, `s12 +0.0005`, `0.6369` vs `0.6307` EXP-004 = `+0.0062`) |
+
+- **Gói Colab T4 16 GB (`notebooks/colab_exp006.ipynb`, `scripts/colab_train_ordinal.py`, `scripts/blend_exp006_local.py`):** sẵn sàng chạy 15 fold cho `deberta_v3_base` (`fp32`), `roberta_large` (`auto_fp16` + `grad_ckpt`), `deberta_v3_large` (`fp32` + `grad_ckpt`), `scincl`, `mpnet`.
+- **Chuyển thực thi GPU sang Kaggle Notebooks (`GPU T4 x2`):** Colab kẹt connecting GPU → đóng gói `notebooks/kaggle_exp006.ipynb` + `co3029_kaggle_dataset.zip` (chạy song song 2 GPU, auto-resume `/kaggle/input`).
+
+## EXP-006 — Phần B (`roberta_large` trên Kaggle T4 x2) & `exp006_v1` (model production)
+- **Ngày:** 2026-12-03   **Model:** `exp006_v1` (`HybQ(C=0.05)`, tạo bởi `scripts/blend_exp006_local.py`)
+- **Lệnh:** `.venv-gpu\Scripts\python.exe -m scripts.blend_exp006_local --name exp006_v1 --cand "HybQ(C=0.05)"`
+- **Kết quả chạy Kaggle T4 x2 (`namphmhong1/notebook-datamining`):**
+  - `roberta_large` (`auto_fp16` + `grad_ckpt`, 185.9 phút): 15 fold xong, OOF AUC **`0.7937`**, `corr` với `EXP-004` = `0.8081`, có `test_pred_ft_ord_ctx_roberta_large.npz` (mean pb `0.619`). **GIỮ.**
+  - `deberta_v3_base` (`fp32`, 49.5 phút): OOF AUC `0.7601`. `deberta_v3_large` (`fp32` + `grad_ckpt`, 193.8 phút): OOF AUC `0.7451`. Cả hai dưới ngưỡng `--min-auc 0.78` và làm giảm CV khi thêm vào ensemble (`all5` `honest 0.6333–0.6353` < `top3`). **BỎ.**
+  - `scincl` và `mpnet` dừng sớm ở Cell 5/6 trên Kaggle do file `.pkl` cũ lưu bằng `pandas 3.0` (`StringDtype`) không mở được trên `pandas 2.x` của Kaggle (`NotImplementedError`), nhưng không ảnh hưởng 3 model trên vì kết quả đã được sync sang `/kaggle/working/exp006_outputs/`.
+  - **Khác biệt split `sklearn` Kaggle vs local:** Kaggle (`sklearn` mới hơn) chia `StratifiedGroupKFold(shuffle=True)` khác chỉ số `fold` so với local (`sklearn 1.9.1`), nhưng khớp **100% (`6114/6114`)** cặp `(seed, id)`. `discover_ctx_models` đã hỗ trợ alignment theo `(seed, id)` làm fallback an toàn.
+- **Kiểm tra mở rộng bị loại trên 15 fold:**
+  - Tối ưu ngưỡng riêng theo từng `venue` (`cav`, `kr`, `lics`, `lpnmr`) lồng trong CV trên `HybQ(C=0.05)`: `honest 0.6332` vs global `0.6356` (**`−0.0023`, SE `0.0009`, chỉ thắng `3/15` fold**) → **BỎ**, giữ 1 ngưỡng toàn cục `t = 0.55`.
+- **Cấu trúc `exp006_v1` = `HybQ(C=0.05)` trên `top3` (`specter2`, `roberta_base`, `roberta_large`):**
+  - `0.425 * mix(0.5*E4 + 0.5*ctx_avg(specter2, roberta_base, roberta_large) + 0.35z/0.40g*q10) + 0.425 * StackQ(C=0.05 trên vector ordinal q2..q5) + 0.15 * embed_q10`.
+- **Kết quả CV (15 fold):**
+  - **AUC `0.8288`** (`+0.0187` vs EXP-004 `0.8101`; `+0.0055` vs EXP-005 `0.8233`).
+  - **Honest `0.6366`** (`+0.0059` vs EXP-004 `0.6307`, SE `0.0023`, thắng `12/15` fold, 3/3 seed dương `{0: +0.00626, 1: +0.00302, 2: +0.00851}`; `+0.0010` vs EXP-005 `0.6356`).
+  - **Run_exp `0.6361 ± 0.0081`** (`Q=0.5233, R=0.8124`, `t=0.55`, `+0.0059` vs EXP-004 `0.6302`; `+0.0006` vs EXP-005 `0.6355`).
+- **Test (`596` bài):** chọn **`356/596`** (`kr 120, cav 114, lics 86, lpnmr 36`), mean pb `0.6118`. So với `exp005_v1`: trùng `347`, bỏ `6`, thêm `9` (`lics +3`), Spearman priority **`0.9850`** (`0.9821` trong phần chung).
+- **File:** `submissions/exp006_v1.csv`, SHA-256 `8e8fdd675d2439b57435721ffeb3b7f33a0ff2fec65a498f8c31b0991af2018a`, validator `VALID`. `outputs/exp006_v1/report.json`.
+
+### Ghi chú hướng sau EXP-006 (dự phòng `EXP-007` hướng Top 1 `0.680+`) — chờ kết quả Public LB của `exp006_v1` rồi tính tiếp
+1. **Lấy `abstract` (+ citation/reference/fields) qua `doi` có sẵn (Crossref / OpenAlex / Semantic Scholar API):** vì giảng viên đã mở rộng không giới hạn (2026-11-25), bổ sung ngữ nghĩa đầy đủ thay vì chỉ tiêu đề (~12 từ).
+   - *Lưu ý đối chứng lịch sử:* ở P2c & S2 phía trên, ghép thẳng `title + abstract` cho `MiniLM` từng làm tụt AUC (`0.788 → 0.745`) và `citationCount` đơn lẻ chưa cải thiện trên seed 0 → nếu triển khai ở `EXP-007`, cần tách nhánh/embedding riêng hoặc khai thác `fields`/`references`/tóm tắt và kiểm chứng chặt trên 15-fold CV trước khi giữ.
+2. **2nd-stage Meta-Stacker trên toàn bộ vector `(q2, q3, q4, q5)` của cả 7 backbone** (`specter2`, `roberta_base`, `deberta_v3_base`, `roberta_large`, `deberta_v3_large`, `scincl`, `mpnet`) **+ tối ưu phân bổ ngưỡng theo từng `venue` (`cav`, `lics`, `kr`, `lpnmr`).**
