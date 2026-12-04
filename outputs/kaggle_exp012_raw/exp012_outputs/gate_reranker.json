@@ -1,0 +1,8 @@
+{
+  "model": "exp012_qwen3_reranker",
+  "seed0_auc_diff": 0.64277,
+  "seed0_auc_pos": 0.61504,
+  "seed0_fixed_t55": 0.4257,
+  "min_auc": 0.75,
+  "passed": false
+}

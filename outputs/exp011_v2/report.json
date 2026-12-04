@@ -1,0 +1,120 @@
+{
+  "name": "exp011_v2",
+  "cand": "KeepCtx_E25_Sp5_J3_18_eq_iw_s2_03",
+  "policy": "FixedT55",
+  "created_utc": "2026-12-04T16:53:12+00:00",
+  "metrics": {
+    "cand": "KeepCtx_E25_Sp5_J3_18_eq_iw_s2_03",
+    "policy": "FixedT55",
+    "honest": 0.638,
+    "SmoothT": 0.63728,
+    "TestW_T55": 0.63334,
+    "delta_v2": 0.00033,
+    "wins_15": 8,
+    "seed_d": {
+      "0": 0.00033,
+      "1": -4e-05,
+      "2": 0.00069
+    },
+    "win_298": 0.5238,
+    "auc": 0.8262,
+    "auc_abs1": 0.7948,
+    "venues": {
+      "cav": 0.8156,
+      "kr": 0.8196,
+      "lics": 0.7684,
+      "lpnmr": 0.9365
+    },
+    "Q": 0.5192,
+    "R": 0.8284,
+    "share": 0.641
+  },
+  "test": {
+    "n_selected": 354,
+    "n_total": 596,
+    "mean_pb": 0.6229,
+    "selected_by_venue": {
+      "kr": 119,
+      "cav": 112,
+      "lics": 86,
+      "lpnmr": 37
+    },
+    "spearman_vs_exp007_v2": 0.99267,
+    "overlap_vs_exp007_v2": 349,
+    "added_count": 5,
+    "dropped_count": 5,
+    "added_vs_007_v2": [
+      {
+        "id": 1989,
+        "venue": "cav",
+        "year": 2019,
+        "title": "Inferring Inductive Invariants from Phase Structures."
+      },
+      {
+        "id": 828,
+        "venue": "kr",
+        "year": 2021,
+        "title": "Parallelisable Existential Rules: a Story of Pieces."
+      },
+      {
+        "id": 1368,
+        "venue": "lpnmr",
+        "year": 2019,
+        "title": "A Sequent-Type Calculus for Three-Valued Default Logic, Or: Tweety Meets Quartum Non Datur."
+      },
+      {
+        "id": 2357,
+        "venue": "lics",
+        "year": 2025,
+        "title": "Flipping and Forking."
+      },
+      {
+        "id": 2848,
+        "venue": "lics",
+        "year": 2018,
+        "title": "Regular Transducer Expressions for Regular Transformations."
+      }
+    ],
+    "dropped_vs_007_v2": [
+      {
+        "id": 983,
+        "venue": "kr",
+        "year": 2020,
+        "title": "Bipolar Abstract Argumentation with Dual Attacks and Supports."
+      },
+      {
+        "id": 2210,
+        "venue": "cav",
+        "year": 2017,
+        "title": "Symbolic vs. Bounded Synthesis for Petri Games."
+      },
+      {
+        "id": 1851,
+        "venue": "cav",
+        "year": 2020,
+        "title": "MetaVal: Witness Validation via Verification."
+      },
+      {
+        "id": 2292,
+        "venue": "cav",
+        "year": 2016,
+        "title": "Approaching Symbolic Parallelization by Synthesis of Recurrence Decompositions."
+      },
+      {
+        "id": 937,
+        "venue": "kr",
+        "year": 2020,
+        "title": "Lightweight Parallel Multi-Agent Epistemic Planning."
+      }
+    ]
+  },
+  "submission": {
+    "path": "submissions/exp011_v2.csv",
+    "sha256": "a04ef4e672ebfba046705fe71edda2828a5f2f8cb141ea81728a5835460bd742"
+  },
+  "env": {
+    "python": "3.14.5",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1"
+  }
+}

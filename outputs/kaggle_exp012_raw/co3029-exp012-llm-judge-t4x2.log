@@ -1,0 +1,1280 @@
+[{"stream_name":"stderr","time":8.262557202,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.262598734000001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.262602999,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.262605862000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.898942824,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.898975792,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.898981845,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.898986222,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.062039873,"data":"0, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":10.062068597,"data":"1, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":10.264390674,"data":"0, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":10.264420059,"data":"1, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":10.694710089,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":10.772513692,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":10.897354971,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":10.897377907,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":11.111976414,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":11.314583758,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":30.999128033,"data":"bitsandbytes=0.50.2 installed\n"}
+,{"stream_name":"stdout","time":41.181560274,"data":"Python=3.13.16 | torch=2.11.0+cu130 | transformers=5.20.2 | GPUs=2\n"}
+,{"stream_name":"stdout","time":41.18158932,"data":"  GPU 0: Tesla T4 (14.6 GB, cc=7.5)\n"}
+,{"stream_name":"stdout","time":41.181594137,"data":"  GPU 1: Tesla T4 (14.6 GB, cc=7.5)\n"}
+,{"stream_name":"stdout","time":41.181599529,"data":"[Disk] /tmp: 2512.9 GB free / 8156.9 GB total\n"}
+,{"stream_name":"stdout","time":41.18160404,"data":"[Disk] /kaggle/working: 19.5 GB free / 19.5 GB total\n"}
+,{"stream_name":"stdout","time":51.749794151,"data":"PASS T1: score=1.000000 Q=1.000000 R=1.000000\n"}
+,{"stream_name":"stdout","time":51.749824436,"data":"PASS T2: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":51.749880176,"data":"PASS T3: score=0.550823 Q=0.613147 R=0.500000\n"}
+,{"stream_name":"stdout","time":51.749885735,"data":"PASS T4: score=0.436209 Q=0.386853 R=0.500000\n"}
+,{"stream_name":"stdout","time":51.749890642,"data":"PASS T5: score=0.612403 Q=0.441340 R=1.000000\n"}
+,{"stream_name":"stdout","time":51.749895539,"data":"PASS T6: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":51.749900423,"data":"PASS T7: harmonic mean(0.80, 0.60) = 0.685714\n"}
+,{"stream_name":"stdout","time":51.749905756,"data":"PASS T8: tie-break order ['10', '1000', '713', '9']\n"}
+,{"stream_name":"stdout","time":51.749934825,"data":"PASS T9: negative priority rejected\n"}
+,{"stream_name":"stdout","time":51.749941809,"data":"ALL PASS\n"}
+,{"stream_name":"stdout","time":51.749947141,"data":"GPU OK: count=2 | torch=2.11.0+cu130 | transformers=5.20.2\n"}
+,{"stream_name":"stdout","time":51.749964756,"data":"EXP-012 SELF-TEST PASS\n"}
+,{"stream_name":"stdout","time":51.952309073,"data":"PASS T1: score=1.000000 Q=1.000000 R=1.000000\n"}
+,{"stream_name":"stdout","time":51.952343428,"data":"PASS T2: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":51.952348439,"data":"PASS T3: score=0.550823 Q=0.613147 R=0.500000\n"}
+,{"stream_name":"stdout","time":51.952352256,"data":"PASS T4: score=0.436209 Q=0.386853 R=0.500000\n"}
+,{"stream_name":"stdout","time":51.952356133,"data":"PASS T5: score=0.612403 Q=0.441340 R=1.000000\n"}
+,{"stream_name":"stdout","time":51.952359967,"data":"PASS T6: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":51.95236383,"data":"PASS T7: harmonic mean(0.80, 0.60) = 0.685714\n"}
+,{"stream_name":"stdout","time":51.95236739,"data":"PASS T8: tie-break order ['10', '1000', '713', '9']\n"}
+,{"stream_name":"stdout","time":51.952371257,"data":"PASS T9: negative priority rejected\n"}
+,{"stream_name":"stdout","time":51.952374877,"data":"ALL PASS\n"}
+,{"stream_name":"stdout","time":51.95237934,"data":"GPU OK: count=2 | torch=2.11.0+cu130 | transformers=5.20.2\n"}
+,{"stream_name":"stdout","time":51.952383064,"data":"EXP-012 SELF-TEST PASS\n"}
+,{"stream_name":"stdout","time":55.02824157,"data":"=== STAGE 1: Downloading Qwen/Qwen2.5-14B-Instruct ===\n"}
+,{"stream_name":"stderr","time":55.325252585,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":55.325280779,"data":"\n"}
+,{"stream_name":"stderr","time":55.325286579,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":190.955322703,"data":"\n"}
+,{"stream_name":"stdout","time":190.959618915,"data":"--- TAPE 8-Concept Logprobs (3,090 papers) ---\n"}
+,{"stream_name":"stdout","time":202.40728959,"data":"[GPU1|TAPE] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":202.420335061,"data":"[GPU0|TAPE] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":203.296518341,"data":"[GPU0|TAPE] [transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":203.29810414,"data":"[GPU1|TAPE] [transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":207.746197043,"data":"[GPU0|TAPE] \n"}
+,{"stream_name":"stdout","time":207.751547819,"data":"[GPU1|TAPE] \n"}
+,{"stream_name":"stdout","time":213.132642304,"data":"[GPU1|TAPE] Loading weights:   0%|          | 0/579 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":213.133736,"data":"[GPU0|TAPE] Loading weights:   0%|          | 0/579 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":219.997277738,"data":"[GPU0|TAPE] Loading weights:   0%|          | 1/579 [00:05\u003c51:53,  5.39s/it]\n"}
+,{"stream_name":"stdout","time":220.005761774,"data":"[GPU1|TAPE] Loading weights:   0%|          | 1/579 [00:05\u003c51:49,  5.38s/it]\n"}
+,{"stream_name":"stdout","time":220.826107037,"data":"[GPU1|TAPE] Loading weights:   0%|          | 2/579 [00:12\u003c1:00:10,  6.26s/it]\n"}
+,{"stream_name":"stdout","time":220.826155269,"data":"[GPU0|TAPE] Loading weights:   0%|          | 2/579 [00:12\u003c1:00:07,  6.25s/it]\n"}
+,{"stream_name":"stdout","time":221.332620758,"data":"[GPU0|TAPE] Loading weights:   1%|          | 4/579 [00:13\u003c24:51,  2.59s/it]  \n"}
+,{"stream_name":"stdout","time":221.332658883,"data":"[GPU1|TAPE] Loading weights:   1%|          | 4/579 [00:13\u003c24:50,  2.59s/it]  \n"}
+,{"stream_name":"stdout","time":221.892207231,"data":"[GPU1|TAPE] Loading weights:   1%|          | 5/579 [00:13\u003c18:37,  1.95s/it]\n"}
+,{"stream_name":"stdout","time":221.892236753,"data":"[GPU0|TAPE] Loading weights:   1%|          | 5/579 [00:13\u003c18:38,  1.95s/it]\n"}
+,{"stream_name":"stdout","time":222.13502122,"data":"[GPU1|TAPE] Loading weights:   1%|          | 6/579 [00:14\u003c14:31,  1.52s/it]\n"}
+,{"stream_name":"stdout","time":222.136166107,"data":"[GPU0|TAPE] Loading weights:   1%|          | 6/579 [00:14\u003c14:32,  1.52s/it]\n"}
+,{"stream_name":"stdout","time":222.336002272,"data":"[GPU1|TAPE] Loading weights:   2%|▏         | 10/579 [00:14\u003c05:36,  1.69it/s]\n"}
+,{"stream_name":"stdout","time":222.337094637,"data":"[GPU0|TAPE] Loading weights:   2%|▏         | 10/579 [00:14\u003c05:36,  1.69it/s]\n"}
+,{"stream_name":"stdout","time":222.934934432,"data":"[GPU0|TAPE] Loading weights:   2%|▏         | 12/579 [00:14\u003c04:08,  2.28it/s]\n"}
+,{"stream_name":"stdout","time":222.936070735,"data":"[GPU1|TAPE] Loading weights:   2%|▏         | 12/579 [00:14\u003c04:08,  2.28it/s]\n"}
+,{"stream_name":"stdout","time":223.529505342,"data":"[GPU1|TAPE] Loading weights:   3%|▎         | 16/579 [00:15\u003c02:50,  3.31it/s]\n"}
+,{"stream_name":"stdout","time":223.530879675,"data":"[GPU0|TAPE] Loading weights:   3%|▎         | 16/579 [00:15\u003c02:50,  3.31it/s]\n"}
+,{"stream_name":"stdout","time":224.089503114,"data":"[GPU0|TAPE] Loading weights:   3%|▎         | 17/579 [00:15\u003c03:13,  2.90it/s]\n"}
+,{"stream_name":"stdout","time":224.090361391,"data":"[GPU1|TAPE] Loading weights:   3%|▎         | 17/579 [00:15\u003c03:13,  2.90it/s]\n"}
+,{"stream_name":"stdout","time":224.314766014,"data":"[GPU0|TAPE] Loading weights:   3%|▎         | 18/579 [00:16\u003c03:33,  2.62it/s]\n"}
+,{"stream_name":"stdout","time":224.320779652,"data":"[GPU1|TAPE] Loading weights:   3%|▎         | 18/579 [00:16\u003c03:33,  2.62it/s]\n"}
+,{"stream_name":"stdout","time":224.511349879,"data":"[GPU0|TAPE] Loading weights:   4%|▍         | 22/579 [00:16\u003c02:02,  4.53it/s]\n"}
+,{"stream_name":"stdout","time":224.513372757,"data":"[GPU1|TAPE] Loading weights:   4%|▍         | 22/579 [00:16\u003c02:03,  4.52it/s]\n"}
+,{"stream_name":"stdout","time":224.827971319,"data":"[GPU0|TAPE] Loading weights:   4%|▍         | 24/579 [00:16\u003c01:44,  5.30it/s]\n"}
+,{"stream_name":"stdout","time":224.82800578,"data":"[GPU1|TAPE] Loading weights:   4%|▍         | 24/579 [00:16\u003c01:44,  5.30it/s]\n"}
+,{"stream_name":"stdout","time":225.779094849,"data":"[GPU1|TAPE] Loading weights:   5%|▍         | 28/579 [00:17\u003c01:18,  7.06it/s]\n"}
+,{"stream_name":"stdout","time":225.779703234,"data":"[GPU0|TAPE] Loading weights:   5%|▍         | 28/579 [00:17\u003c01:18,  7.05it/s]\n"}
+,{"stream_name":"stdout","time":226.044226462,"data":"[GPU1|TAPE] Loading weights:   5%|▌         | 30/579 [00:18\u003c02:00,  4.55it/s]\n"}
+,{"stream_name":"stdout","time":226.044260136,"data":"[GPU0|TAPE] Loading weights:   5%|▌         | 30/579 [00:18\u003c02:00,  4.54it/s]\n"}
+,{"stream_name":"stdout","time":226.22856384,"data":"[GPU0|TAPE] Loading weights:   6%|▌         | 34/579 [00:18\u003c01:26,  6.31it/s]\n"}
+,{"stream_name":"stdout","time":226.229679889,"data":"[GPU1|TAPE] Loading weights:   6%|▌         | 34/579 [00:18\u003c01:26,  6.31it/s]\n"}
+,{"stream_name":"stdout","time":226.821288543,"data":"[GPU1|TAPE] Loading weights:   6%|▌         | 36/579 [00:18\u003c01:18,  6.96it/s]\n"}
+,{"stream_name":"stdout","time":226.821332904,"data":"[GPU0|TAPE] Loading weights:   6%|▌         | 36/579 [00:18\u003c01:17,  6.96it/s]\n"}
+,{"stream_name":"stdout","time":227.427071203,"data":"[GPU0|TAPE] Loading weights:   7%|▋         | 40/579 [00:19\u003c01:18,  6.87it/s]\n"}
+,{"stream_name":"stdout","time":227.430632085,"data":"[GPU1|TAPE] Loading weights:   7%|▋         | 40/579 [00:19\u003c01:18,  6.88it/s]\n"}
+,{"stream_name":"stdout","time":227.785311359,"data":"[GPU0|TAPE] Loading weights:   7%|▋         | 41/579 [00:19\u003c01:48,  4.96it/s]\n"}
+,{"stream_name":"stdout","time":227.789152903,"data":"[GPU1|TAPE] Loading weights:   7%|▋         | 41/579 [00:19\u003c01:48,  4.95it/s]\n"}
+,{"stream_name":"stdout","time":227.943713305,"data":"[GPU1|TAPE] Loading weights:   7%|▋         | 42/579 [00:20\u003c02:00,  4.45it/s]\n"}
+,{"stream_name":"stdout","time":227.945145263,"data":"[GPU0|TAPE] Loading weights:   7%|▋         | 42/579 [00:20\u003c02:00,  4.45it/s]\n"}
+,{"stream_name":"stdout","time":228.498282859,"data":"[GPU1|TAPE] Loading weights:   8%|▊         | 48/579 [00:20\u003c01:00,  8.81it/s]\n"}
+,{"stream_name":"stdout","time":228.498317762,"data":"[GPU0|TAPE] Loading weights:   8%|▊         | 48/579 [00:20\u003c01:00,  8.80it/s]\n"}
+,{"stream_name":"stdout","time":229.624275757,"data":"[GPU0|TAPE] Loading weights:   9%|▉         | 52/579 [00:20\u003c01:04,  8.17it/s]\n"}
+,{"stream_name":"stdout","time":229.626822054,"data":"[GPU1|TAPE] Loading weights:   9%|▉         | 52/579 [00:20\u003c01:04,  8.17it/s]\n"}
+,{"stream_name":"stdout","time":229.782866649,"data":"[GPU0|TAPE] Loading weights:   9%|▉         | 54/579 [00:21\u003c01:50,  4.76it/s]\n"}
+,{"stream_name":"stdout","time":229.783925153,"data":"[GPU1|TAPE] Loading weights:   9%|▉         | 54/579 [00:21\u003c01:50,  4.76it/s]\n"}
+,{"stream_name":"stdout","time":230.239732991,"data":"[GPU1|TAPE] Loading weights:  10%|█         | 60/579 [00:22\u003c01:05,  7.97it/s]\n"}
+,{"stream_name":"stdout","time":230.241043384,"data":"[GPU0|TAPE] Loading weights:  10%|█         | 60/579 [00:22\u003c01:05,  7.98it/s]\n"}
+,{"stream_name":"stdout","time":231.333178995,"data":"[GPU0|TAPE] Loading weights:  11%|█         | 64/579 [00:22\u003c01:02,  8.17it/s]\n"}
+,{"stream_name":"stdout","time":231.334204065,"data":"[GPU1|TAPE] Loading weights:  11%|█         | 64/579 [00:22\u003c01:02,  8.19it/s]\n"}
+,{"stream_name":"stdout","time":231.593384568,"data":"[GPU0|TAPE] Loading weights:  11%|█▏        | 66/579 [00:23\u003c01:41,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":231.594827284,"data":"[GPU1|TAPE] Loading weights:  11%|█▏        | 66/579 [00:23\u003c01:41,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":231.844863862,"data":"[GPU0|TAPE] Loading weights:  12%|█▏        | 70/579 [00:23\u003c01:17,  6.54it/s]\n"}
+,{"stream_name":"stdout","time":231.845037719,"data":"[GPU1|TAPE] Loading weights:  12%|█▏        | 70/579 [00:23\u003c01:17,  6.53it/s]\n"}
+,{"stream_name":"stdout","time":232.431785215,"data":"[GPU1|TAPE] Loading weights:  12%|█▏        | 72/579 [00:24\u003c01:14,  6.77it/s]\n"}
+,{"stream_name":"stdout","time":232.432936975,"data":"[GPU0|TAPE] Loading weights:  12%|█▏        | 72/579 [00:24\u003c01:14,  6.77it/s]\n"}
+,{"stream_name":"stdout","time":232.79127359,"data":"[GPU0|TAPE] Loading weights:  13%|█▎        | 76/579 [00:24\u003c01:14,  6.78it/s]\n"}
+,{"stream_name":"stdout","time":232.793725262,"data":"[GPU1|TAPE] Loading weights:  13%|█▎        | 76/579 [00:24\u003c01:14,  6.79it/s]\n"}
+,{"stream_name":"stdout","time":233.240972865,"data":"[GPU1|TAPE] Loading weights:  13%|█▎        | 77/579 [00:25\u003c01:25,  5.84it/s]\n"}
+,{"stream_name":"stdout","time":233.242233463,"data":"[GPU0|TAPE] Loading weights:  13%|█▎        | 77/579 [00:25\u003c01:25,  5.84it/s]\n"}
+,{"stream_name":"stdout","time":233.491377842,"data":"[GPU1|TAPE] Loading weights:  13%|█▎        | 78/579 [00:25\u003c01:45,  4.76it/s]\n"}
+,{"stream_name":"stdout","time":233.491411884,"data":"[GPU0|TAPE] Loading weights:  13%|█▎        | 78/579 [00:25\u003c01:45,  4.75it/s]\n"}
+,{"stream_name":"stdout","time":233.696826692,"data":"[GPU1|TAPE] Loading weights:  14%|█▍        | 82/579 [00:25\u003c01:11,  6.91it/s]\n"}
+,{"stream_name":"stdout","time":233.703150585,"data":"[GPU0|TAPE] Loading weights:  14%|█▍        | 82/579 [00:25\u003c01:11,  6.91it/s]\n"}
+,{"stream_name":"stdout","time":234.319667417,"data":"[GPU0|TAPE] Loading weights:  15%|█▍        | 84/579 [00:25\u003c01:07,  7.38it/s]\n"}
+,{"stream_name":"stdout","time":234.321589141,"data":"[GPU1|TAPE] Loading weights:  15%|█▍        | 84/579 [00:25\u003c01:06,  7.42it/s]\n"}
+,{"stream_name":"stdout","time":234.906642727,"data":"[GPU1|TAPE] Loading weights:  15%|█▌        | 88/579 [00:26\u003c01:10,  6.97it/s]\n"}
+,{"stream_name":"stdout","time":234.907727355,"data":"[GPU0|TAPE] Loading weights:  15%|█▌        | 88/579 [00:26\u003c01:10,  6.99it/s]\n"}
+,{"stream_name":"stdout","time":235.176636281,"data":"[GPU0|TAPE] Loading weights:  15%|█▌        | 89/579 [00:27\u003c01:37,  5.01it/s]\n"}
+,{"stream_name":"stdout","time":235.178017866,"data":"[GPU1|TAPE] Loading weights:  15%|█▌        | 89/579 [00:27\u003c01:37,  5.01it/s]\n"}
+,{"stream_name":"stdout","time":235.283618564,"data":"[GPU1|TAPE] Loading weights:  16%|█▌        | 90/579 [00:27\u003c01:42,  4.76it/s]\n"}
+,{"stream_name":"stdout","time":235.288179337,"data":"[GPU0|TAPE] Loading weights:  16%|█▌        | 90/579 [00:27\u003c01:42,  4.77it/s]\n"}
+,{"stream_name":"stdout","time":235.390162561,"data":"[GPU0|TAPE] Loading weights:  16%|█▌        | 94/579 [00:27\u003c01:00,  8.01it/s]\n"}
+,{"stream_name":"stdout","time":235.394745308,"data":"[GPU1|TAPE] Loading weights:  16%|█▌        | 94/579 [00:27\u003c01:00,  8.04it/s]\n"}
+,{"stream_name":"stdout","time":235.856956168,"data":"[GPU0|TAPE] Loading weights:  17%|█▋        | 98/579 [00:27\u003c00:40, 11.78it/s]\n"}
+,{"stream_name":"stdout","time":235.858243824,"data":"[GPU1|TAPE] Loading weights:  17%|█▋        | 98/579 [00:27\u003c00:40, 11.76it/s]\n"}
+,{"stream_name":"stdout","time":236.069004791,"data":"[GPU0|TAPE] Loading weights:  17%|█▋        | 101/579 [00:28\u003c00:50,  9.39it/s]\n"}
+,{"stream_name":"stdout","time":236.081431625,"data":"[GPU1|TAPE] Loading weights:  17%|█▋        | 101/579 [00:28\u003c00:51,  9.36it/s]\n"}
+,{"stream_name":"stdout","time":236.226980004,"data":"[GPU0|TAPE] Loading weights:  18%|█▊        | 103/579 [00:28\u003c00:50,  9.39it/s]\n"}
+,{"stream_name":"stdout","time":236.236741344,"data":"[GPU1|TAPE] Loading weights:  18%|█▊        | 103/579 [00:28\u003c00:51,  9.31it/s]\n"}
+,{"stream_name":"stdout","time":236.430203318,"data":"[GPU0|TAPE] Loading weights:  19%|█▊        | 108/579 [00:28\u003c00:34, 13.65it/s]\n"}
+,{"stream_name":"stdout","time":236.444566727,"data":"[GPU1|TAPE] Loading weights:  19%|█▊        | 108/579 [00:28\u003c00:34, 13.51it/s]\n"}
+,{"stream_name":"stdout","time":236.828810259,"data":"[GPU1|TAPE] Loading weights:  19%|█▉        | 112/579 [00:28\u003c00:30, 15.08it/s]\n"}
+,{"stream_name":"stdout","time":236.835328368,"data":"[GPU0|TAPE] Loading weights:  19%|█▉        | 112/579 [00:28\u003c00:30, 15.23it/s]\n"}
+,{"stream_name":"stdout","time":236.986045893,"data":"[GPU1|TAPE] Loading weights:  20%|█▉        | 114/579 [00:29\u003c00:42, 11.00it/s]\n"}
+,{"stream_name":"stdout","time":236.992629592,"data":"[GPU0|TAPE] Loading weights:  20%|█▉        | 114/579 [00:29\u003c00:42, 10.83it/s]\n"}
+,{"stream_name":"stdout","time":237.5465885,"data":"[GPU1|TAPE] Loading weights:  21%|██        | 120/579 [00:29\u003c00:28, 16.30it/s]\n"}
+,{"stream_name":"stdout","time":237.549083821,"data":"[GPU0|TAPE] Loading weights:  21%|██        | 120/579 [00:29\u003c00:28, 16.04it/s]\n"}
+,{"stream_name":"stdout","time":238.650804996,"data":"[GPU1|TAPE] Loading weights:  21%|██▏       | 124/579 [00:29\u003c00:38, 11.72it/s]\n"}
+,{"stream_name":"stdout","time":238.651973435,"data":"[GPU0|TAPE] Loading weights:  21%|██▏       | 124/579 [00:29\u003c00:38, 11.69it/s]\n"}
+,{"stream_name":"stdout","time":238.925257413,"data":"[GPU0|TAPE] Loading weights:  22%|██▏       | 126/579 [00:30\u003c01:16,  5.96it/s]\n"}
+,{"stream_name":"stdout","time":238.92529215,"data":"[GPU1|TAPE] Loading weights:  22%|██▏       | 126/579 [00:30\u003c01:16,  5.95it/s]\n"}
+,{"stream_name":"stdout","time":239.129140072,"data":"[GPU0|TAPE] Loading weights:  22%|██▏       | 130/579 [00:31\u003c01:00,  7.43it/s]\n"}
+,{"stream_name":"stdout","time":239.13006792,"data":"[GPU1|TAPE] Loading weights:  22%|██▏       | 130/579 [00:31\u003c01:00,  7.43it/s]\n"}
+,{"stream_name":"stdout","time":239.721226177,"data":"[GPU0|TAPE] Loading weights:  23%|██▎       | 132/579 [00:31\u003c00:57,  7.80it/s]\n"}
+,{"stream_name":"stdout","time":239.72229509,"data":"[GPU1|TAPE] Loading weights:  23%|██▎       | 132/579 [00:31\u003c00:57,  7.79it/s]\n"}
+,{"stream_name":"stdout","time":240.86667052,"data":"[GPU1|TAPE] Loading weights:  23%|██▎       | 136/579 [00:31\u003c01:00,  7.38it/s]\n"}
+,{"stream_name":"stdout","time":240.870934111,"data":"[GPU0|TAPE] Loading weights:  23%|██▎       | 136/579 [00:31\u003c00:59,  7.39it/s]\n"}
+,{"stream_name":"stdout","time":241.104143497,"data":"[GPU1|TAPE] Loading weights:  24%|██▍       | 138/579 [00:33\u003c01:38,  4.46it/s]\n"}
+,{"stream_name":"stdout","time":241.106144189,"data":"[GPU0|TAPE] Loading weights:  24%|██▍       | 138/579 [00:33\u003c01:39,  4.45it/s]\n"}
+,{"stream_name":"stdout","time":241.283730406,"data":"[GPU1|TAPE] Loading weights:  25%|██▍       | 142/579 [00:33\u003c01:11,  6.11it/s]\n"}
+,{"stream_name":"stdout","time":241.286920384,"data":"[GPU0|TAPE] Loading weights:  25%|██▍       | 142/579 [00:33\u003c01:11,  6.11it/s]\n"}
+,{"stream_name":"stdout","time":241.99692513,"data":"[GPU1|TAPE] Loading weights:  25%|██▍       | 144/579 [00:33\u003c01:04,  6.75it/s]\n"}
+,{"stream_name":"stdout","time":241.998461522,"data":"[GPU0|TAPE] Loading weights:  25%|██▍       | 144/579 [00:33\u003c01:04,  6.73it/s]\n"}
+,{"stream_name":"stdout","time":242.63026597,"data":"[GPU1|TAPE] Loading weights:  26%|██▌       | 148/579 [00:34\u003c01:08,  6.27it/s]\n"}
+,{"stream_name":"stdout","time":242.630319738,"data":"[GPU0|TAPE] Loading weights:  26%|██▌       | 148/579 [00:34\u003c01:08,  6.27it/s]\n"}
+,{"stream_name":"stdout","time":243.270326767,"data":"[GPU1|TAPE] Loading weights:  26%|██▌       | 149/579 [00:34\u003c01:32,  4.65it/s]\n"}
+,{"stream_name":"stdout","time":243.271538557,"data":"[GPU0|TAPE] Loading weights:  26%|██▌       | 149/579 [00:34\u003c01:32,  4.65it/s]\n"}
+,{"stream_name":"stdout","time":243.56531732,"data":"[GPU0|TAPE] Loading weights:  26%|██▌       | 150/579 [00:35\u003c01:58,  3.62it/s]\n"}
+,{"stream_name":"stdout","time":243.565627445,"data":"[GPU1|TAPE] Loading weights:  26%|██▌       | 150/579 [00:35\u003c01:58,  3.62it/s]\n"}
+,{"stream_name":"stdout","time":243.779091703,"data":"[GPU1|TAPE] Loading weights:  27%|██▋       | 154/579 [00:35\u003c01:18,  5.41it/s]\n"}
+,{"stream_name":"stdout","time":243.780403881,"data":"[GPU0|TAPE] Loading weights:  27%|██▋       | 154/579 [00:35\u003c01:18,  5.41it/s]\n"}
+,{"stream_name":"stdout","time":244.382794336,"data":"[GPU0|TAPE] Loading weights:  27%|██▋       | 156/579 [00:36\u003c01:10,  6.02it/s]\n"}
+,{"stream_name":"stdout","time":244.38423754,"data":"[GPU1|TAPE] Loading weights:  27%|██▋       | 156/579 [00:36\u003c01:10,  6.03it/s]\n"}
+,{"stream_name":"stdout","time":245.008576221,"data":"[GPU1|TAPE] Loading weights:  28%|██▊       | 160/579 [00:36\u003c01:07,  6.25it/s]\n"}
+,{"stream_name":"stdout","time":245.009902321,"data":"[GPU0|TAPE] Loading weights:  28%|██▊       | 160/579 [00:36\u003c01:06,  6.26it/s]\n"}
+,{"stream_name":"stdout","time":245.571208253,"data":"[GPU1|TAPE] Loading weights:  28%|██▊       | 161/579 [00:37\u003c01:31,  4.56it/s]\n"}
+,{"stream_name":"stdout","time":245.572182317,"data":"[GPU0|TAPE] Loading weights:  28%|██▊       | 161/579 [00:37\u003c01:31,  4.56it/s]\n"}
+,{"stream_name":"stdout","time":245.849672324,"data":"[GPU1|TAPE] Loading weights:  28%|██▊       | 162/579 [00:37\u003c01:53,  3.67it/s]\n"}
+,{"stream_name":"stdout","time":245.851160069,"data":"[GPU0|TAPE] Loading weights:  28%|██▊       | 162/579 [00:37\u003c01:53,  3.67it/s]\n"}
+,{"stream_name":"stdout","time":246.026677416,"data":"[GPU0|TAPE] Loading weights:  29%|██▊       | 166/579 [00:38\u003c01:13,  5.63it/s]\n"}
+,{"stream_name":"stdout","time":246.027736357,"data":"[GPU1|TAPE] Loading weights:  29%|██▊       | 166/579 [00:38\u003c01:13,  5.64it/s]\n"}
+,{"stream_name":"stdout","time":246.661692145,"data":"[GPU1|TAPE] Loading weights:  29%|██▉       | 168/579 [00:38\u003c01:03,  6.45it/s]\n"}
+,{"stream_name":"stdout","time":246.663445493,"data":"[GPU0|TAPE] Loading weights:  29%|██▉       | 168/579 [00:38\u003c01:03,  6.46it/s]\n"}
+,{"stream_name":"stdout","time":247.237399627,"data":"[GPU0|TAPE] Loading weights:  30%|██▉       | 172/579 [00:38\u003c01:03,  6.38it/s]\n"}
+,{"stream_name":"stdout","time":247.239166526,"data":"[GPU1|TAPE] Loading weights:  30%|██▉       | 172/579 [00:38\u003c01:03,  6.39it/s]\n"}
+,{"stream_name":"stdout","time":247.86764691,"data":"[GPU1|TAPE] Loading weights:  30%|██▉       | 173/579 [00:39\u003c01:25,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":247.867685,"data":"[GPU0|TAPE] Loading weights:  30%|██▉       | 173/579 [00:39\u003c01:25,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":248.105726972,"data":"[GPU0|TAPE] Loading weights:  30%|███       | 174/579 [00:40\u003c01:51,  3.62it/s]\n"}
+,{"stream_name":"stdout","time":248.108340897,"data":"[GPU1|TAPE] Loading weights:  30%|███       | 174/579 [00:40\u003c01:51,  3.62it/s]\n"}
+,{"stream_name":"stdout","time":248.291092573,"data":"[GPU0|TAPE] Loading weights:  31%|███       | 178/579 [00:40\u003c01:09,  5.75it/s]\n"}
+,{"stream_name":"stdout","time":248.291960038,"data":"[GPU1|TAPE] Loading weights:  31%|███       | 178/579 [00:40\u003c01:09,  5.74it/s]\n"}
+,{"stream_name":"stdout","time":248.951707801,"data":"[GPU0|TAPE] Loading weights:  31%|███       | 180/579 [00:40\u003c01:01,  6.51it/s]\n"}
+,{"stream_name":"stdout","time":248.951743955,"data":"[GPU1|TAPE] Loading weights:  31%|███       | 180/579 [00:40\u003c01:01,  6.51it/s]\n"}
+,{"stream_name":"stdout","time":249.27625368,"data":"[GPU0|TAPE] Loading weights:  32%|███▏      | 184/579 [00:41\u003c01:02,  6.31it/s]\n"}
+,{"stream_name":"stdout","time":249.27742303,"data":"[GPU1|TAPE] Loading weights:  32%|███▏      | 184/579 [00:41\u003c01:02,  6.32it/s]\n"}
+,{"stream_name":"stdout","time":249.784793607,"data":"[GPU1|TAPE] Loading weights:  32%|███▏      | 185/579 [00:41\u003c01:10,  5.55it/s]\n"}
+,{"stream_name":"stdout","time":249.787914376,"data":"[GPU0|TAPE] Loading weights:  32%|███▏      | 185/579 [00:41\u003c01:10,  5.56it/s]\n"}
+,{"stream_name":"stdout","time":249.980981769,"data":"[GPU1|TAPE] Loading weights:  32%|███▏      | 186/579 [00:42\u003c01:30,  4.32it/s]\n"}
+,{"stream_name":"stdout","time":249.982029971,"data":"[GPU0|TAPE] Loading weights:  32%|███▏      | 186/579 [00:42\u003c01:30,  4.32it/s]\n"}
+,{"stream_name":"stdout","time":250.218104929,"data":"[GPU0|TAPE] Loading weights:  33%|███▎      | 190/579 [00:42\u003c00:56,  6.88it/s]\n"}
+,{"stream_name":"stdout","time":250.219200654,"data":"[GPU1|TAPE] Loading weights:  33%|███▎      | 190/579 [00:42\u003c00:56,  6.89it/s]\n"}
+,{"stream_name":"stdout","time":250.849291703,"data":"[GPU1|TAPE] Loading weights:  33%|███▎      | 192/579 [00:42\u003c00:52,  7.31it/s]\n"}
+,{"stream_name":"stdout","time":250.852937549,"data":"[GPU0|TAPE] Loading weights:  33%|███▎      | 192/579 [00:42\u003c00:52,  7.31it/s]\n"}
+,{"stream_name":"stdout","time":251.387056431,"data":"[GPU1|TAPE] Loading weights:  34%|███▍      | 196/579 [00:43\u003c00:56,  6.80it/s]\n"}
+,{"stream_name":"stdout","time":251.388146147,"data":"[GPU0|TAPE] Loading weights:  34%|███▍      | 196/579 [00:43\u003c00:56,  6.78it/s]\n"}
+,{"stream_name":"stdout","time":251.952009975,"data":"[GPU1|TAPE] Loading weights:  34%|███▍      | 197/579 [00:43\u003c01:15,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":251.9530755,"data":"[GPU0|TAPE] Loading weights:  34%|███▍      | 197/579 [00:43\u003c01:15,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":252.176079198,"data":"[GPU0|TAPE] Loading weights:  34%|███▍      | 198/579 [00:44\u003c01:37,  3.92it/s]\n"}
+,{"stream_name":"stdout","time":252.17611472,"data":"[GPU1|TAPE] Loading weights:  34%|███▍      | 198/579 [00:44\u003c01:37,  3.92it/s]\n"}
+,{"stream_name":"stdout","time":252.380269295,"data":"[GPU1|TAPE] Loading weights:  35%|███▍      | 202/579 [00:44\u003c01:00,  6.20it/s]\n"}
+,{"stream_name":"stdout","time":252.381523456,"data":"[GPU0|TAPE] Loading weights:  35%|███▍      | 202/579 [00:44\u003c01:00,  6.21it/s]\n"}
+,{"stream_name":"stdout","time":252.823044464,"data":"[GPU1|TAPE] Loading weights:  35%|███▌      | 204/579 [00:44\u003c00:54,  6.83it/s]\n"}
+,{"stream_name":"stdout","time":252.824367937,"data":"[GPU0|TAPE] Loading weights:  35%|███▌      | 204/579 [00:44\u003c00:54,  6.83it/s]\n"}
+,{"stream_name":"stdout","time":253.372525678,"data":"[GPU1|TAPE] Loading weights:  36%|███▌      | 208/579 [00:45\u003c00:48,  7.61it/s]\n"}
+,{"stream_name":"stdout","time":253.374017757,"data":"[GPU0|TAPE] Loading weights:  36%|███▌      | 208/579 [00:45\u003c00:48,  7.61it/s]\n"}
+,{"stream_name":"stdout","time":253.759940569,"data":"[GPU1|TAPE] Loading weights:  36%|███▌      | 209/579 [00:45\u003c01:08,  5.38it/s]\n"}
+,{"stream_name":"stdout","time":253.762563678,"data":"[GPU0|TAPE] Loading weights:  36%|███▌      | 209/579 [00:45\u003c01:08,  5.39it/s]\n"}
+,{"stream_name":"stdout","time":253.880698912,"data":"[GPU1|TAPE] Loading weights:  36%|███▋      | 210/579 [00:46\u003c01:20,  4.60it/s]\n"}
+,{"stream_name":"stdout","time":253.880730797,"data":"[GPU0|TAPE] Loading weights:  36%|███▋      | 210/579 [00:46\u003c01:20,  4.59it/s]\n"}
+,{"stream_name":"stdout","time":253.987890155,"data":"[GPU0|TAPE] Loading weights:  37%|███▋      | 214/579 [00:46\u003c00:46,  7.78it/s]\n"}
+,{"stream_name":"stdout","time":253.989073421,"data":"[GPU1|TAPE] Loading weights:  37%|███▋      | 214/579 [00:46\u003c00:46,  7.77it/s]\n"}
+,{"stream_name":"stdout","time":254.772674042,"data":"[GPU1|TAPE] Loading weights:  38%|███▊      | 218/579 [00:46\u003c00:31, 11.38it/s]\n"}
+,{"stream_name":"stdout","time":254.774416816,"data":"[GPU0|TAPE] Loading weights:  38%|███▊      | 218/579 [00:46\u003c00:31, 11.39it/s]\n"}
+,{"stream_name":"stdout","time":255.051829483,"data":"[GPU1|TAPE] Loading weights:  38%|███▊      | 221/579 [00:47\u003c00:50,  7.15it/s]\n"}
+,{"stream_name":"stdout","time":255.051889563,"data":"[GPU0|TAPE] Loading weights:  38%|███▊      | 221/579 [00:47\u003c00:50,  7.15it/s]\n"}
+,{"stream_name":"stdout","time":255.215299602,"data":"[GPU1|TAPE] Loading weights:  39%|███▊      | 223/579 [00:47\u003c00:49,  7.13it/s]\n"}
+,{"stream_name":"stdout","time":255.215364389,"data":"[GPU0|TAPE] Loading weights:  39%|███▊      | 223/579 [00:47\u003c00:49,  7.14it/s]\n"}
+,{"stream_name":"stdout","time":255.76902623,"data":"[GPU1|TAPE] Loading weights:  39%|███▉      | 228/579 [00:47\u003c00:32, 10.83it/s]\n"}
+,{"stream_name":"stdout","time":255.773581073,"data":"[GPU0|TAPE] Loading weights:  39%|███▉      | 228/579 [00:47\u003c00:32, 10.84it/s]\n"}
+,{"stream_name":"stdout","time":256.899605009,"data":"[GPU1|TAPE] Loading weights:  40%|████      | 232/579 [00:48\u003c00:37,  9.25it/s]\n"}
+,{"stream_name":"stdout","time":256.90163805,"data":"[GPU0|TAPE] Loading weights:  40%|████      | 232/579 [00:48\u003c00:37,  9.22it/s]\n"}
+,{"stream_name":"stdout","time":257.166887952,"data":"[GPU0|TAPE] Loading weights:  40%|████      | 234/579 [00:49\u003c01:07,  5.09it/s]\n"}
+,{"stream_name":"stdout","time":257.166921928,"data":"[GPU1|TAPE] Loading weights:  40%|████      | 234/579 [00:49\u003c01:07,  5.09it/s]\n"}
+,{"stream_name":"stdout","time":257.361919063,"data":"[GPU1|TAPE] Loading weights:  41%|████      | 238/579 [00:49\u003c00:51,  6.65it/s]\n"}
+,{"stream_name":"stdout","time":257.365966959,"data":"[GPU0|TAPE] Loading weights:  41%|████      | 238/579 [00:49\u003c00:51,  6.66it/s]\n"}
+,{"stream_name":"stdout","time":257.958174111,"data":"[GPU0|TAPE] Loading weights:  41%|████▏     | 240/579 [00:49\u003c00:47,  7.15it/s]\n"}
+,{"stream_name":"stdout","time":257.960397421,"data":"[GPU1|TAPE] Loading weights:  41%|████▏     | 240/579 [00:49\u003c00:47,  7.16it/s]\n"}
+,{"stream_name":"stdout","time":259.079696737,"data":"[GPU0|TAPE] Loading weights:  42%|████▏     | 244/579 [00:50\u003c00:47,  6.99it/s]\n"}
+,{"stream_name":"stdout","time":259.079733426,"data":"[GPU1|TAPE] Loading weights:  42%|████▏     | 244/579 [00:50\u003c00:48,  6.98it/s]\n"}
+,{"stream_name":"stdout","time":259.297729715,"data":"[GPU0|TAPE] Loading weights:  42%|████▏     | 246/579 [00:51\u003c01:16,  4.35it/s]\n"}
+,{"stream_name":"stdout","time":259.298947198,"data":"[GPU1|TAPE] Loading weights:  42%|████▏     | 246/579 [00:51\u003c01:16,  4.35it/s]\n"}
+,{"stream_name":"stdout","time":259.506375493,"data":"[GPU0|TAPE] Loading weights:  43%|████▎     | 250/579 [00:51\u003c00:54,  6.08it/s]\n"}
+,{"stream_name":"stdout","time":259.509095977,"data":"[GPU1|TAPE] Loading weights:  43%|████▎     | 250/579 [00:51\u003c00:54,  6.08it/s]\n"}
+,{"stream_name":"stdout","time":260.144905056,"data":"[GPU0|TAPE] Loading weights:  44%|████▎     | 252/579 [00:51\u003c00:49,  6.58it/s]\n"}
+,{"stream_name":"stdout","time":260.146083061,"data":"[GPU1|TAPE] Loading weights:  44%|████▎     | 252/579 [00:51\u003c00:49,  6.57it/s]\n"}
+,{"stream_name":"stdout","time":260.722326225,"data":"[GPU0|TAPE] Loading weights:  44%|████▍     | 256/579 [00:52\u003c00:49,  6.46it/s]\n"}
+,{"stream_name":"stdout","time":260.725216131,"data":"[GPU1|TAPE] Loading weights:  44%|████▍     | 256/579 [00:52\u003c00:49,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":261.288962351,"data":"[GPU1|TAPE] Loading weights:  44%|████▍     | 257/579 [00:52\u003c01:06,  4.88it/s]\n"}
+,{"stream_name":"stdout","time":261.2900133,"data":"[GPU0|TAPE] Loading weights:  44%|████▍     | 257/579 [00:52\u003c01:05,  4.88it/s]\n"}
+,{"stream_name":"stdout","time":261.537920483,"data":"[GPU1|TAPE] Loading weights:  45%|████▍     | 258/579 [00:53\u003c01:22,  3.90it/s]\n"}
+,{"stream_name":"stdout","time":261.538979262,"data":"[GPU0|TAPE] Loading weights:  45%|████▍     | 258/579 [00:53\u003c01:22,  3.89it/s]\n"}
+,{"stream_name":"stdout","time":261.758766204,"data":"[GPU1|TAPE] Loading weights:  45%|████▌     | 262/579 [00:53\u003c00:53,  5.92it/s]\n"}
+,{"stream_name":"stdout","time":261.760387503,"data":"[GPU0|TAPE] Loading weights:  45%|████▌     | 262/579 [00:53\u003c00:53,  5.91it/s]\n"}
+,{"stream_name":"stdout","time":262.371975112,"data":"[GPU1|TAPE] Loading weights:  46%|████▌     | 264/579 [00:54\u003c00:48,  6.48it/s]\n"}
+,{"stream_name":"stdout","time":262.372894272,"data":"[GPU0|TAPE] Loading weights:  46%|████▌     | 264/579 [00:54\u003c00:48,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":263.003441713,"data":"[GPU1|TAPE] Loading weights:  46%|████▋     | 268/579 [00:54\u003c00:47,  6.49it/s]\n"}
+,{"stream_name":"stdout","time":263.004422306,"data":"[GPU0|TAPE] Loading weights:  46%|████▋     | 268/579 [00:54\u003c00:47,  6.49it/s]\n"}
+,{"stream_name":"stdout","time":263.596754061,"data":"[GPU1|TAPE] Loading weights:  46%|████▋     | 269/579 [00:55\u003c01:06,  4.65it/s]\n"}
+,{"stream_name":"stdout","time":263.597696762,"data":"[GPU0|TAPE] Loading weights:  46%|████▋     | 269/579 [00:55\u003c01:06,  4.64it/s]\n"}
+,{"stream_name":"stdout","time":263.854714659,"data":"[GPU1|TAPE] Loading weights:  47%|████▋     | 270/579 [00:55\u003c01:24,  3.65it/s]\n"}
+,{"stream_name":"stdout","time":263.855494182,"data":"[GPU0|TAPE] Loading weights:  47%|████▋     | 270/579 [00:55\u003c01:24,  3.65it/s]\n"}
+,{"stream_name":"stdout","time":264.076150855,"data":"[GPU1|TAPE] Loading weights:  47%|████▋     | 274/579 [00:56\u003c00:53,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":264.07703563,"data":"[GPU0|TAPE] Loading weights:  47%|████▋     | 274/579 [00:56\u003c00:53,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":264.792899663,"data":"[GPU1|TAPE] Loading weights:  48%|████▊     | 276/579 [00:56\u003c00:48,  6.28it/s]\n"}
+,{"stream_name":"stdout","time":264.796566171,"data":"[GPU0|TAPE] Loading weights:  48%|████▊     | 276/579 [00:56\u003c00:48,  6.27it/s]\n"}
+,{"stream_name":"stdout","time":265.323814624,"data":"[GPU0|TAPE] Loading weights:  48%|████▊     | 280/579 [00:57\u003c00:50,  5.96it/s]\n"}
+,{"stream_name":"stdout","time":265.323871947,"data":"[GPU1|TAPE] Loading weights:  48%|████▊     | 280/579 [00:57\u003c00:50,  5.97it/s]\n"}
+,{"stream_name":"stdout","time":265.90479547,"data":"[GPU1|TAPE] Loading weights:  49%|████▊     | 281/579 [00:57\u003c01:03,  4.66it/s]\n"}
+,{"stream_name":"stdout","time":265.905859818,"data":"[GPU0|TAPE] Loading weights:  49%|████▊     | 281/579 [00:57\u003c01:03,  4.66it/s]\n"}
+,{"stream_name":"stdout","time":266.146629381,"data":"[GPU1|TAPE] Loading weights:  49%|████▊     | 282/579 [00:58\u003c01:20,  3.68it/s]\n"}
+,{"stream_name":"stdout","time":266.147844047,"data":"[GPU0|TAPE] Loading weights:  49%|████▊     | 282/579 [00:58\u003c01:20,  3.68it/s]\n"}
+,{"stream_name":"stdout","time":266.377092378,"data":"[GPU1|TAPE] Loading weights:  49%|████▉     | 286/579 [00:58\u003c00:50,  5.81it/s]\n"}
+,{"stream_name":"stdout","time":266.37714338,"data":"[GPU0|TAPE] Loading weights:  49%|████▉     | 286/579 [00:58\u003c00:50,  5.81it/s]\n"}
+,{"stream_name":"stdout","time":266.969947478,"data":"[GPU0|TAPE] Loading weights:  50%|████▉     | 288/579 [00:58\u003c00:45,  6.34it/s]\n"}
+,{"stream_name":"stdout","time":266.971217979,"data":"[GPU1|TAPE] Loading weights:  50%|████▉     | 288/579 [00:58\u003c00:45,  6.33it/s]\n"}
+,{"stream_name":"stdout","time":267.543689828,"data":"[GPU1|TAPE] Loading weights:  50%|█████     | 292/579 [00:59\u003c00:44,  6.50it/s]\n"}
+,{"stream_name":"stdout","time":267.546920455,"data":"[GPU0|TAPE] Loading weights:  50%|█████     | 292/579 [00:59\u003c00:44,  6.50it/s]\n"}
+,{"stream_name":"stdout","time":268.130237975,"data":"[GPU0|TAPE] Loading weights:  51%|█████     | 293/579 [00:59\u003c00:59,  4.79it/s]\n"}
+,{"stream_name":"stdout","time":268.131294967,"data":"[GPU1|TAPE] Loading weights:  51%|█████     | 293/579 [00:59\u003c00:59,  4.80it/s]\n"}
+,{"stream_name":"stdout","time":268.350535048,"data":"[GPU0|TAPE] Loading weights:  51%|█████     | 294/579 [01:00\u003c01:16,  3.74it/s]\n"}
+,{"stream_name":"stdout","time":268.351678175,"data":"[GPU1|TAPE] Loading weights:  51%|█████     | 294/579 [01:00\u003c01:16,  3.74it/s]\n"}
+,{"stream_name":"stdout","time":268.582377356,"data":"[GPU0|TAPE] Loading weights:  51%|█████▏    | 298/579 [01:00\u003c00:46,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":268.58345093,"data":"[GPU1|TAPE] Loading weights:  51%|█████▏    | 298/579 [01:00\u003c00:47,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":269.223477376,"data":"[GPU0|TAPE] Loading weights:  52%|█████▏    | 300/579 [01:00\u003c00:43,  6.49it/s]\n"}
+,{"stream_name":"stdout","time":269.229623759,"data":"[GPU1|TAPE] Loading weights:  52%|█████▏    | 300/579 [01:00\u003c00:43,  6.49it/s]\n"}
+,{"stream_name":"stdout","time":269.776746141,"data":"[GPU0|TAPE] Loading weights:  53%|█████▎    | 304/579 [01:01\u003c00:43,  6.38it/s]\n"}
+,{"stream_name":"stdout","time":269.777866686,"data":"[GPU1|TAPE] Loading weights:  53%|█████▎    | 304/579 [01:01\u003c00:43,  6.36it/s]\n"}
+,{"stream_name":"stdout","time":270.351559665,"data":"[GPU1|TAPE] Loading weights:  53%|█████▎    | 305/579 [01:02\u003c00:57,  4.80it/s]\n"}
+,{"stream_name":"stdout","time":270.353187943,"data":"[GPU0|TAPE] Loading weights:  53%|█████▎    | 305/579 [01:02\u003c00:57,  4.80it/s]\n"}
+,{"stream_name":"stdout","time":270.600704909,"data":"[GPU1|TAPE] Loading weights:  53%|█████▎    | 306/579 [01:02\u003c01:12,  3.76it/s]\n"}
+,{"stream_name":"stdout","time":270.600740281,"data":"[GPU0|TAPE] Loading weights:  53%|█████▎    | 306/579 [01:02\u003c01:12,  3.76it/s]\n"}
+,{"stream_name":"stdout","time":270.815564838,"data":"[GPU0|TAPE] Loading weights:  54%|█████▎    | 310/579 [01:02\u003c00:45,  5.90it/s]\n"}
+,{"stream_name":"stdout","time":270.821546049,"data":"[GPU1|TAPE] Loading weights:  54%|█████▎    | 310/579 [01:02\u003c00:45,  5.90it/s]\n"}
+,{"stream_name":"stdout","time":271.416498359,"data":"[GPU1|TAPE] Loading weights:  54%|█████▍    | 312/579 [01:03\u003c00:41,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":271.416532143,"data":"[GPU0|TAPE] Loading weights:  54%|█████▍    | 312/579 [01:03\u003c00:41,  6.51it/s]\n"}
+,{"stream_name":"stdout","time":271.972922824,"data":"[GPU0|TAPE] Loading weights:  55%|█████▍    | 316/579 [01:03\u003c00:40,  6.56it/s]\n"}
+,{"stream_name":"stdout","time":271.972976921,"data":"[GPU1|TAPE] Loading weights:  55%|█████▍    | 316/579 [01:03\u003c00:40,  6.57it/s]\n"}
+,{"stream_name":"stdout","time":272.515727521,"data":"[GPU1|TAPE] Loading weights:  55%|█████▍    | 317/579 [01:04\u003c00:53,  4.88it/s]\n"}
+,{"stream_name":"stdout","time":272.515761103,"data":"[GPU0|TAPE] Loading weights:  55%|█████▍    | 317/579 [01:04\u003c00:53,  4.88it/s]\n"}
+,{"stream_name":"stdout","time":272.777997375,"data":"[GPU0|TAPE] Loading weights:  55%|█████▍    | 318/579 [01:04\u003c01:07,  3.88it/s]\n"}
+,{"stream_name":"stdout","time":272.77951616,"data":"[GPU1|TAPE] Loading weights:  55%|█████▍    | 318/579 [01:04\u003c01:07,  3.88it/s]\n"}
+,{"stream_name":"stdout","time":272.98528246,"data":"[GPU1|TAPE] Loading weights:  56%|█████▌    | 322/579 [01:05\u003c00:42,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":272.985315177,"data":"[GPU0|TAPE] Loading weights:  56%|█████▌    | 322/579 [01:05\u003c00:42,  5.99it/s]\n"}
+,{"stream_name":"stdout","time":273.588315142,"data":"[GPU0|TAPE] Loading weights:  56%|█████▌    | 324/579 [01:05\u003c00:38,  6.62it/s]\n"}
+,{"stream_name":"stdout","time":273.588350008,"data":"[GPU1|TAPE] Loading weights:  56%|█████▌    | 324/579 [01:05\u003c00:38,  6.63it/s]\n"}
+,{"stream_name":"stdout","time":274.161496536,"data":"[GPU1|TAPE] Loading weights:  57%|█████▋    | 328/579 [01:05\u003c00:37,  6.63it/s]\n"}
+,{"stream_name":"stdout","time":274.161757125,"data":"[GPU0|TAPE] Loading weights:  57%|█████▋    | 328/579 [01:05\u003c00:37,  6.63it/s]\n"}
+,{"stream_name":"stdout","time":274.743478766,"data":"[GPU0|TAPE] Loading weights:  57%|█████▋    | 329/579 [01:06\u003c00:51,  4.86it/s]\n"}
+,{"stream_name":"stdout","time":274.743515506,"data":"[GPU1|TAPE] Loading weights:  57%|█████▋    | 329/579 [01:06\u003c00:51,  4.86it/s]\n"}
+,{"stream_name":"stdout","time":274.997099494,"data":"[GPU1|TAPE] Loading weights:  57%|█████▋    | 330/579 [01:06\u003c01:05,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":274.998227467,"data":"[GPU0|TAPE] Loading weights:  57%|█████▋    | 330/579 [01:06\u003c01:05,  3.77it/s]\n"}
+,{"stream_name":"stdout","time":275.205149423,"data":"[GPU0|TAPE] Loading weights:  58%|█████▊    | 334/579 [01:07\u003c00:41,  5.89it/s]\n"}
+,{"stream_name":"stdout","time":275.206239673,"data":"[GPU1|TAPE] Loading weights:  58%|█████▊    | 334/579 [01:07\u003c00:41,  5.89it/s]\n"}
+,{"stream_name":"stdout","time":275.794494661,"data":"[GPU0|TAPE] Loading weights:  58%|█████▊    | 336/579 [01:07\u003c00:37,  6.53it/s]\n"}
+,{"stream_name":"stdout","time":275.794526886,"data":"[GPU1|TAPE] Loading weights:  58%|█████▊    | 336/579 [01:07\u003c00:37,  6.53it/s]\n"}
+,{"stream_name":"stdout","time":276.364605381,"data":"[GPU0|TAPE] Loading weights:  59%|█████▊    | 340/579 [01:08\u003c00:35,  6.64it/s]\n"}
+,{"stream_name":"stdout","time":276.365762965,"data":"[GPU1|TAPE] Loading weights:  59%|█████▊    | 340/579 [01:08\u003c00:36,  6.64it/s]\n"}
+,{"stream_name":"stdout","time":276.914394437,"data":"[GPU1|TAPE] Loading weights:  59%|█████▉    | 341/579 [01:08\u003c00:48,  4.88it/s]\n"}
+,{"stream_name":"stdout","time":276.91695529,"data":"[GPU0|TAPE] Loading weights:  59%|█████▉    | 341/579 [01:08\u003c00:48,  4.88it/s]\n"}
+,{"stream_name":"stdout","time":277.177811501,"data":"[GPU0|TAPE] Loading weights:  59%|█████▉    | 342/579 [01:09\u003c01:01,  3.85it/s]\n"}
+,{"stream_name":"stdout","time":277.178858825,"data":"[GPU1|TAPE] Loading weights:  59%|█████▉    | 342/579 [01:09\u003c01:01,  3.86it/s]\n"}
+,{"stream_name":"stdout","time":277.364332638,"data":"[GPU1|TAPE] Loading weights:  60%|█████▉    | 346/579 [01:09\u003c00:39,  5.96it/s]\n"}
+,{"stream_name":"stdout","time":277.364362886,"data":"[GPU0|TAPE] Loading weights:  60%|█████▉    | 346/579 [01:09\u003c00:39,  5.97it/s]\n"}
+,{"stream_name":"stdout","time":277.98794405,"data":"[GPU0|TAPE] Loading weights:  60%|██████    | 348/579 [01:09\u003c00:34,  6.71it/s]\n"}
+,{"stream_name":"stdout","time":277.988964616,"data":"[GPU1|TAPE] Loading weights:  60%|██████    | 348/579 [01:09\u003c00:34,  6.71it/s]\n"}
+,{"stream_name":"stdout","time":278.558641793,"data":"[GPU0|TAPE] Loading weights:  61%|██████    | 352/579 [01:10\u003c00:34,  6.58it/s]\n"}
+,{"stream_name":"stdout","time":278.559814773,"data":"[GPU1|TAPE] Loading weights:  61%|██████    | 352/579 [01:10\u003c00:34,  6.58it/s]\n"}
+,{"stream_name":"stdout","time":279.112400361,"data":"[GPU1|TAPE] Loading weights:  61%|██████    | 353/579 [01:10\u003c00:46,  4.84it/s]\n"}
+,{"stream_name":"stdout","time":279.113410438,"data":"[GPU0|TAPE] Loading weights:  61%|██████    | 353/579 [01:10\u003c00:46,  4.84it/s]\n"}
+,{"stream_name":"stdout","time":279.371690627,"data":"[GPU1|TAPE] Loading weights:  61%|██████    | 354/579 [01:11\u003c00:58,  3.83it/s]\n"}
+,{"stream_name":"stdout","time":279.373398554,"data":"[GPU0|TAPE] Loading weights:  61%|██████    | 354/579 [01:11\u003c00:58,  3.83it/s]\n"}
+,{"stream_name":"stdout","time":279.554921799,"data":"[GPU1|TAPE] Loading weights:  62%|██████▏   | 358/579 [01:11\u003c00:37,  5.95it/s]\n"}
+,{"stream_name":"stdout","time":279.556104187,"data":"[GPU0|TAPE] Loading weights:  62%|██████▏   | 358/579 [01:11\u003c00:37,  5.94it/s]\n"}
+,{"stream_name":"stdout","time":280.196510628,"data":"[GPU1|TAPE] Loading weights:  62%|██████▏   | 360/579 [01:11\u003c00:32,  6.72it/s]\n"}
+,{"stream_name":"stdout","time":280.197708795,"data":"[GPU0|TAPE] Loading weights:  62%|██████▏   | 360/579 [01:11\u003c00:32,  6.72it/s]\n"}
+,{"stream_name":"stdout","time":280.817020109,"data":"[GPU1|TAPE] Loading weights:  63%|██████▎   | 364/579 [01:12\u003c00:33,  6.51it/s]\n"}
+,{"stream_name":"stdout","time":280.818065098,"data":"[GPU0|TAPE] Loading weights:  63%|██████▎   | 364/579 [01:12\u003c00:33,  6.50it/s]\n"}
+,{"stream_name":"stdout","time":281.354432176,"data":"[GPU1|TAPE] Loading weights:  63%|██████▎   | 365/579 [01:13\u003c00:45,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":281.35728264,"data":"[GPU0|TAPE] Loading weights:  63%|██████▎   | 365/579 [01:13\u003c00:45,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":281.61015264,"data":"[GPU1|TAPE] Loading weights:  63%|██████▎   | 366/579 [01:13\u003c00:56,  3.75it/s]\n"}
+,{"stream_name":"stdout","time":281.611852217,"data":"[GPU0|TAPE] Loading weights:  63%|██████▎   | 366/579 [01:13\u003c00:56,  3.75it/s]\n"}
+,{"stream_name":"stdout","time":281.856619195,"data":"[GPU0|TAPE] Loading weights:  64%|██████▍   | 370/579 [01:13\u003c00:35,  5.86it/s]\n"}
+,{"stream_name":"stdout","time":281.857925165,"data":"[GPU1|TAPE] Loading weights:  64%|██████▍   | 370/579 [01:13\u003c00:35,  5.86it/s]\n"}
+,{"stream_name":"stdout","time":282.470932384,"data":"[GPU1|TAPE] Loading weights:  64%|██████▍   | 372/579 [01:14\u003c00:32,  6.30it/s]\n"}
+,{"stream_name":"stdout","time":282.472189262,"data":"[GPU0|TAPE] Loading weights:  64%|██████▍   | 372/579 [01:14\u003c00:32,  6.32it/s]\n"}
+,{"stream_name":"stdout","time":283.046636565,"data":"[GPU1|TAPE] Loading weights:  65%|██████▍   | 376/579 [01:14\u003c00:31,  6.39it/s]\n"}
+,{"stream_name":"stdout","time":283.048932909,"data":"[GPU0|TAPE] Loading weights:  65%|██████▍   | 376/579 [01:14\u003c00:31,  6.38it/s]\n"}
+,{"stream_name":"stdout","time":283.67084596,"data":"[GPU1|TAPE] Loading weights:  65%|██████▌   | 377/579 [01:15\u003c00:42,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":283.672500494,"data":"[GPU0|TAPE] Loading weights:  65%|██████▌   | 377/579 [01:15\u003c00:42,  4.73it/s]\n"}
+,{"stream_name":"stdout","time":283.929603028,"data":"[GPU0|TAPE] Loading weights:  65%|██████▌   | 378/579 [01:15\u003c00:55,  3.62it/s]\n"}
+,{"stream_name":"stdout","time":283.931220602,"data":"[GPU1|TAPE] Loading weights:  65%|██████▌   | 378/579 [01:15\u003c00:55,  3.63it/s]\n"}
+,{"stream_name":"stdout","time":284.142429084,"data":"[GPU0|TAPE] Loading weights:  66%|██████▌   | 382/579 [01:16\u003c00:34,  5.69it/s]\n"}
+,{"stream_name":"stdout","time":284.143343393,"data":"[GPU1|TAPE] Loading weights:  66%|██████▌   | 382/579 [01:16\u003c00:34,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":284.729087373,"data":"[GPU0|TAPE] Loading weights:  66%|██████▋   | 384/579 [01:16\u003c00:30,  6.32it/s]\n"}
+,{"stream_name":"stdout","time":284.73016193,"data":"[GPU1|TAPE] Loading weights:  66%|██████▋   | 384/579 [01:16\u003c00:30,  6.31it/s]\n"}
+,{"stream_name":"stdout","time":285.293751076,"data":"[GPU0|TAPE] Loading weights:  67%|██████▋   | 388/579 [01:16\u003c00:29,  6.52it/s]\n"}
+,{"stream_name":"stdout","time":285.296678947,"data":"[GPU1|TAPE] Loading weights:  67%|██████▋   | 388/579 [01:16\u003c00:29,  6.51it/s]\n"}
+,{"stream_name":"stdout","time":285.868504874,"data":"[GPU0|TAPE] Loading weights:  67%|██████▋   | 389/579 [01:17\u003c00:39,  4.83it/s]\n"}
+,{"stream_name":"stdout","time":285.870149845,"data":"[GPU1|TAPE] Loading weights:  67%|██████▋   | 389/579 [01:17\u003c00:39,  4.83it/s]\n"}
+,{"stream_name":"stdout","time":286.135076054,"data":"[GPU0|TAPE] Loading weights:  67%|██████▋   | 390/579 [01:18\u003c00:50,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":286.136339273,"data":"[GPU1|TAPE] Loading weights:  67%|██████▋   | 390/579 [01:18\u003c00:50,  3.77it/s]\n"}
+,{"stream_name":"stdout","time":286.357688707,"data":"[GPU0|TAPE] Loading weights:  68%|██████▊   | 394/579 [01:18\u003c00:31,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":286.357723435,"data":"[GPU1|TAPE] Loading weights:  68%|██████▊   | 394/579 [01:18\u003c00:31,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":286.968924181,"data":"[GPU1|TAPE] Loading weights:  68%|██████▊   | 396/579 [01:18\u003c00:28,  6.41it/s]\n"}
+,{"stream_name":"stdout","time":286.970023816,"data":"[GPU0|TAPE] Loading weights:  68%|██████▊   | 396/579 [01:18\u003c00:28,  6.41it/s]\n"}
+,{"stream_name":"stdout","time":287.537866898,"data":"[GPU1|TAPE] Loading weights:  69%|██████▉   | 400/579 [01:19\u003c00:27,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":287.53889885,"data":"[GPU0|TAPE] Loading weights:  69%|██████▉   | 400/579 [01:19\u003c00:27,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":288.078787114,"data":"[GPU0|TAPE] Loading weights:  69%|██████▉   | 401/579 [01:19\u003c00:37,  4.79it/s]\n"}
+,{"stream_name":"stdout","time":288.08530645,"data":"[GPU1|TAPE] Loading weights:  69%|██████▉   | 401/579 [01:19\u003c00:37,  4.80it/s]\n"}
+,{"stream_name":"stdout","time":288.333329245,"data":"[GPU0|TAPE] Loading weights:  69%|██████▉   | 402/579 [01:20\u003c00:46,  3.84it/s]\n"}
+,{"stream_name":"stdout","time":288.333376033,"data":"[GPU1|TAPE] Loading weights:  69%|██████▉   | 402/579 [01:20\u003c00:46,  3.82it/s]\n"}
+,{"stream_name":"stdout","time":288.540072501,"data":"[GPU0|TAPE] Loading weights:  70%|███████   | 406/579 [01:20\u003c00:28,  5.97it/s]\n"}
+,{"stream_name":"stdout","time":288.540105576,"data":"[GPU1|TAPE] Loading weights:  70%|███████   | 406/579 [01:20\u003c00:28,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":289.156324339,"data":"[GPU1|TAPE] Loading weights:  70%|███████   | 408/579 [01:20\u003c00:25,  6.61it/s]\n"}
+,{"stream_name":"stdout","time":289.157562309,"data":"[GPU0|TAPE] Loading weights:  70%|███████   | 408/579 [01:20\u003c00:25,  6.61it/s]\n"}
+,{"stream_name":"stdout","time":289.726445117,"data":"[GPU1|TAPE] Loading weights:  71%|███████   | 412/579 [01:21\u003c00:25,  6.56it/s]\n"}
+,{"stream_name":"stdout","time":289.728909414,"data":"[GPU0|TAPE] Loading weights:  71%|███████   | 412/579 [01:21\u003c00:25,  6.56it/s]\n"}
+,{"stream_name":"stdout","time":290.301984926,"data":"[GPU1|TAPE] Loading weights:  71%|███████▏  | 413/579 [01:21\u003c00:34,  4.84it/s]\n"}
+,{"stream_name":"stdout","time":290.304271234,"data":"[GPU0|TAPE] Loading weights:  71%|███████▏  | 413/579 [01:21\u003c00:34,  4.83it/s]\n"}
+,{"stream_name":"stdout","time":290.557567433,"data":"[GPU1|TAPE] Loading weights:  72%|███████▏  | 414/579 [01:22\u003c00:43,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":290.558549921,"data":"[GPU0|TAPE] Loading weights:  72%|███████▏  | 414/579 [01:22\u003c00:43,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":290.778015206,"data":"[GPU0|TAPE] Loading weights:  72%|███████▏  | 418/579 [01:22\u003c00:27,  5.89it/s]\n"}
+,{"stream_name":"stdout","time":290.778050189,"data":"[GPU1|TAPE] Loading weights:  72%|███████▏  | 418/579 [01:22\u003c00:27,  5.90it/s]\n"}
+,{"stream_name":"stdout","time":291.379184674,"data":"[GPU0|TAPE] Loading weights:  73%|███████▎  | 420/579 [01:23\u003c00:24,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":291.380010949,"data":"[GPU1|TAPE] Loading weights:  73%|███████▎  | 420/579 [01:23\u003c00:24,  6.46it/s]\n"}
+,{"stream_name":"stdout","time":291.979249732,"data":"[GPU0|TAPE] Loading weights:  73%|███████▎  | 424/579 [01:23\u003c00:23,  6.54it/s]\n"}
+,{"stream_name":"stdout","time":291.981568043,"data":"[GPU1|TAPE] Loading weights:  73%|███████▎  | 424/579 [01:23\u003c00:23,  6.54it/s]\n"}
+,{"stream_name":"stdout","time":292.577211202,"data":"[GPU1|TAPE] Loading weights:  73%|███████▎  | 425/579 [01:24\u003c00:32,  4.73it/s]\n"}
+,{"stream_name":"stdout","time":292.578486777,"data":"[GPU0|TAPE] Loading weights:  73%|███████▎  | 425/579 [01:24\u003c00:32,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":292.850036318,"data":"[GPU1|TAPE] Loading weights:  74%|███████▎  | 426/579 [01:24\u003c00:41,  3.68it/s]\n"}
+,{"stream_name":"stdout","time":292.851013103,"data":"[GPU0|TAPE] Loading weights:  74%|███████▎  | 426/579 [01:24\u003c00:41,  3.68it/s]\n"}
+,{"stream_name":"stdout","time":293.065849996,"data":"[GPU1|TAPE] Loading weights:  74%|███████▍  | 430/579 [01:25\u003c00:26,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":293.0680382,"data":"[GPU0|TAPE] Loading weights:  74%|███████▍  | 430/579 [01:25\u003c00:26,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":293.652742185,"data":"[GPU1|TAPE] Loading weights:  75%|███████▍  | 432/579 [01:25\u003c00:23,  6.31it/s]\n"}
+,{"stream_name":"stdout","time":293.654022233,"data":"[GPU0|TAPE] Loading weights:  75%|███████▍  | 432/579 [01:25\u003c00:23,  6.30it/s]\n"}
+,{"stream_name":"stdout","time":294.208485215,"data":"[GPU0|TAPE] Loading weights:  75%|███████▌  | 436/579 [01:25\u003c00:21,  6.51it/s]\n"}
+,{"stream_name":"stdout","time":294.216628847,"data":"[GPU1|TAPE] Loading weights:  75%|███████▌  | 436/579 [01:25\u003c00:21,  6.51it/s]\n"}
+,{"stream_name":"stdout","time":294.789592767,"data":"[GPU1|TAPE] Loading weights:  75%|███████▌  | 437/579 [01:26\u003c00:29,  4.83it/s]\n"}
+,{"stream_name":"stdout","time":294.793178283,"data":"[GPU0|TAPE] Loading weights:  75%|███████▌  | 437/579 [01:26\u003c00:29,  4.86it/s]\n"}
+,{"stream_name":"stdout","time":295.053422391,"data":"[GPU1|TAPE] Loading weights:  76%|███████▌  | 438/579 [01:27\u003c00:37,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":295.055211967,"data":"[GPU0|TAPE] Loading weights:  76%|███████▌  | 438/579 [01:27\u003c00:37,  3.77it/s]\n"}
+,{"stream_name":"stdout","time":295.286790668,"data":"[GPU0|TAPE] Loading weights:  76%|███████▋  | 442/579 [01:27\u003c00:23,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":295.287765335,"data":"[GPU1|TAPE] Loading weights:  76%|███████▋  | 442/579 [01:27\u003c00:23,  5.86it/s]\n"}
+,{"stream_name":"stdout","time":295.907785428,"data":"[GPU1|TAPE] Loading weights:  77%|███████▋  | 444/579 [01:27\u003c00:21,  6.37it/s]\n"}
+,{"stream_name":"stdout","time":295.909371876,"data":"[GPU0|TAPE] Loading weights:  77%|███████▋  | 444/579 [01:27\u003c00:21,  6.37it/s]\n"}
+,{"stream_name":"stdout","time":296.51935127,"data":"[GPU1|TAPE] Loading weights:  77%|███████▋  | 448/579 [01:28\u003c00:20,  6.40it/s]\n"}
+,{"stream_name":"stdout","time":296.52534021,"data":"[GPU0|TAPE] Loading weights:  77%|███████▋  | 448/579 [01:28\u003c00:20,  6.39it/s]\n"}
+,{"stream_name":"stdout","time":297.078287284,"data":"[GPU0|TAPE] Loading weights:  78%|███████▊  | 449/579 [01:28\u003c00:28,  4.62it/s]\n"}
+,{"stream_name":"stdout","time":297.07832575,"data":"[GPU1|TAPE] Loading weights:  78%|███████▊  | 449/579 [01:28\u003c00:27,  4.65it/s]\n"}
+,{"stream_name":"stdout","time":297.343604504,"data":"[GPU1|TAPE] Loading weights:  78%|███████▊  | 450/579 [01:29\u003c00:34,  3.71it/s]\n"}
+,{"stream_name":"stdout","time":297.350002042,"data":"[GPU0|TAPE] Loading weights:  78%|███████▊  | 450/579 [01:29\u003c00:34,  3.72it/s]\n"}
+,{"stream_name":"stdout","time":297.560178166,"data":"[GPU0|TAPE] Loading weights:  78%|███████▊  | 454/579 [01:29\u003c00:21,  5.76it/s]\n"}
+,{"stream_name":"stdout","time":297.560210514,"data":"[GPU1|TAPE] Loading weights:  78%|███████▊  | 454/579 [01:29\u003c00:21,  5.77it/s]\n"}
+,{"stream_name":"stdout","time":298.193692855,"data":"[GPU0|TAPE] Loading weights:  79%|███████▉  | 456/579 [01:29\u003c00:19,  6.38it/s]\n"}
+,{"stream_name":"stdout","time":298.196047135,"data":"[GPU1|TAPE] Loading weights:  79%|███████▉  | 456/579 [01:29\u003c00:19,  6.37it/s]\n"}
+,{"stream_name":"stdout","time":298.733136762,"data":"[GPU0|TAPE] Loading weights:  79%|███████▉  | 460/579 [01:30\u003c00:18,  6.36it/s]\n"}
+,{"stream_name":"stdout","time":298.734198132,"data":"[GPU1|TAPE] Loading weights:  79%|███████▉  | 460/579 [01:30\u003c00:18,  6.33it/s]\n"}
+,{"stream_name":"stdout","time":299.305188521,"data":"[GPU1|TAPE] Loading weights:  80%|███████▉  | 461/579 [01:30\u003c00:24,  4.83it/s]\n"}
+,{"stream_name":"stdout","time":299.30610192,"data":"[GPU0|TAPE] Loading weights:  80%|███████▉  | 461/579 [01:30\u003c00:24,  4.83it/s]\n"}
+,{"stream_name":"stdout","time":299.532622647,"data":"[GPU1|TAPE] Loading weights:  80%|███████▉  | 462/579 [01:31\u003c00:30,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":299.533585786,"data":"[GPU0|TAPE] Loading weights:  80%|███████▉  | 462/579 [01:31\u003c00:30,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":299.735688761,"data":"[GPU1|TAPE] Loading weights:  80%|████████  | 466/579 [01:31\u003c00:18,  6.02it/s]\n"}
+,{"stream_name":"stdout","time":299.737194538,"data":"[GPU0|TAPE] Loading weights:  80%|████████  | 466/579 [01:31\u003c00:18,  6.02it/s]\n"}
+,{"stream_name":"stdout","time":300.380639313,"data":"[GPU0|TAPE] Loading weights:  81%|████████  | 468/579 [01:31\u003c00:16,  6.66it/s]\n"}
+,{"stream_name":"stdout","time":300.381913032,"data":"[GPU1|TAPE] Loading weights:  81%|████████  | 468/579 [01:31\u003c00:16,  6.67it/s]\n"}
+,{"stream_name":"stdout","time":300.968642923,"data":"[GPU1|TAPE] Loading weights:  82%|████████▏ | 472/579 [01:32\u003c00:16,  6.46it/s]\n"}
+,{"stream_name":"stdout","time":300.968675358,"data":"[GPU0|TAPE] Loading weights:  82%|████████▏ | 472/579 [01:32\u003c00:16,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":301.563987357,"data":"[GPU0|TAPE] Loading weights:  82%|████████▏ | 473/579 [01:33\u003c00:22,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":301.564021204,"data":"[GPU1|TAPE] Loading weights:  82%|████████▏ | 473/579 [01:33\u003c00:22,  4.74it/s]\n"}
+,{"stream_name":"stdout","time":301.850770714,"data":"[GPU0|TAPE] Loading weights:  82%|████████▏ | 474/579 [01:33\u003c00:28,  3.69it/s]\n"}
+,{"stream_name":"stdout","time":301.85517436,"data":"[GPU1|TAPE] Loading weights:  82%|████████▏ | 474/579 [01:33\u003c00:28,  3.69it/s]\n"}
+,{"stream_name":"stdout","time":302.057799886,"data":"[GPU0|TAPE] Loading weights:  83%|████████▎ | 478/579 [01:34\u003c00:17,  5.65it/s]\n"}
+,{"stream_name":"stdout","time":302.058908464,"data":"[GPU1|TAPE] Loading weights:  83%|████████▎ | 478/579 [01:34\u003c00:17,  5.63it/s]\n"}
+,{"stream_name":"stdout","time":302.667892265,"data":"[GPU1|TAPE] Loading weights:  83%|████████▎ | 480/579 [01:34\u003c00:15,  6.31it/s]\n"}
+,{"stream_name":"stdout","time":302.668837273,"data":"[GPU0|TAPE] Loading weights:  83%|████████▎ | 480/579 [01:34\u003c00:15,  6.32it/s]\n"}
+,{"stream_name":"stdout","time":303.21999452,"data":"[GPU1|TAPE] Loading weights:  84%|████████▎ | 484/579 [01:34\u003c00:14,  6.42it/s]\n"}
+,{"stream_name":"stdout","time":303.222000901,"data":"[GPU0|TAPE] Loading weights:  84%|████████▎ | 484/579 [01:34\u003c00:14,  6.41it/s]\n"}
+,{"stream_name":"stdout","time":303.792232852,"data":"[GPU0|TAPE] Loading weights:  84%|████████▍ | 485/579 [01:35\u003c00:19,  4.81it/s]\n"}
+,{"stream_name":"stdout","time":303.794380315,"data":"[GPU1|TAPE] Loading weights:  84%|████████▍ | 485/579 [01:35\u003c00:19,  4.82it/s]\n"}
+,{"stream_name":"stdout","time":304.062307282,"data":"[GPU1|TAPE] Loading weights:  84%|████████▍ | 486/579 [01:36\u003c00:24,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":304.063434669,"data":"[GPU0|TAPE] Loading weights:  84%|████████▍ | 486/579 [01:36\u003c00:24,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":304.272026894,"data":"[GPU1|TAPE] Loading weights:  85%|████████▍ | 490/579 [01:36\u003c00:15,  5.84it/s]\n"}
+,{"stream_name":"stdout","time":304.273049777,"data":"[GPU0|TAPE] Loading weights:  85%|████████▍ | 490/579 [01:36\u003c00:15,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":304.848382293,"data":"[GPU1|TAPE] Loading weights:  85%|████████▍ | 492/579 [01:36\u003c00:13,  6.47it/s]\n"}
+,{"stream_name":"stdout","time":304.84948612,"data":"[GPU0|TAPE] Loading weights:  85%|████████▍ | 492/579 [01:36\u003c00:13,  6.46it/s]\n"}
+,{"stream_name":"stdout","time":305.412030933,"data":"[GPU0|TAPE] Loading weights:  86%|████████▌ | 496/579 [01:37\u003c00:12,  6.65it/s]\n"}
+,{"stream_name":"stdout","time":305.41299121,"data":"[GPU1|TAPE] Loading weights:  86%|████████▌ | 496/579 [01:37\u003c00:12,  6.66it/s]\n"}
+,{"stream_name":"stdout","time":306.007502883,"data":"[GPU0|TAPE] Loading weights:  86%|████████▌ | 497/579 [01:37\u003c00:16,  4.90it/s]\n"}
+,{"stream_name":"stdout","time":306.008489811,"data":"[GPU1|TAPE] Loading weights:  86%|████████▌ | 497/579 [01:37\u003c00:16,  4.90it/s]\n"}
+,{"stream_name":"stdout","time":306.232250478,"data":"[GPU0|TAPE] Loading weights:  86%|████████▌ | 498/579 [01:38\u003c00:21,  3.77it/s]\n"}
+,{"stream_name":"stdout","time":306.232284246,"data":"[GPU1|TAPE] Loading weights:  86%|████████▌ | 498/579 [01:38\u003c00:21,  3.77it/s]\n"}
+,{"stream_name":"stdout","time":306.452172496,"data":"[GPU0|TAPE] Loading weights:  87%|████████▋ | 502/579 [01:38\u003c00:12,  6.00it/s]\n"}
+,{"stream_name":"stdout","time":306.453895993,"data":"[GPU1|TAPE] Loading weights:  87%|████████▋ | 502/579 [01:38\u003c00:12,  6.00it/s]\n"}
+,{"stream_name":"stdout","time":307.046821877,"data":"[GPU1|TAPE] Loading weights:  87%|████████▋ | 504/579 [01:38\u003c00:11,  6.56it/s]\n"}
+,{"stream_name":"stdout","time":307.047897031,"data":"[GPU0|TAPE] Loading weights:  87%|████████▋ | 504/579 [01:38\u003c00:11,  6.57it/s]\n"}
+,{"stream_name":"stdout","time":307.60785502,"data":"[GPU1|TAPE] Loading weights:  88%|████████▊ | 508/579 [01:39\u003c00:10,  6.64it/s]\n"}
+,{"stream_name":"stdout","time":307.60789235,"data":"[GPU0|TAPE] Loading weights:  88%|████████▊ | 508/579 [01:39\u003c00:10,  6.63it/s]\n"}
+,{"stream_name":"stdout","time":308.223844412,"data":"[GPU1|TAPE] Loading weights:  88%|████████▊ | 509/579 [01:39\u003c00:14,  4.90it/s]\n"}
+,{"stream_name":"stdout","time":308.2238775,"data":"[GPU0|TAPE] Loading weights:  88%|████████▊ | 509/579 [01:39\u003c00:14,  4.90it/s]\n"}
+,{"stream_name":"stdout","time":308.470236424,"data":"[GPU1|TAPE] Loading weights:  88%|████████▊ | 510/579 [01:40\u003c00:18,  3.72it/s]\n"}
+,{"stream_name":"stdout","time":308.470272201,"data":"[GPU0|TAPE] Loading weights:  88%|████████▊ | 510/579 [01:40\u003c00:18,  3.72it/s]\n"}
+,{"stream_name":"stdout","time":308.645277044,"data":"[GPU1|TAPE] Loading weights:  89%|████████▉ | 514/579 [01:40\u003c00:11,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":308.645970323,"data":"[GPU0|TAPE] Loading weights:  89%|████████▉ | 514/579 [01:40\u003c00:11,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":309.261235099,"data":"[GPU0|TAPE] Loading weights:  89%|████████▉ | 516/579 [01:40\u003c00:09,  6.67it/s]\n"}
+,{"stream_name":"stdout","time":309.262392221,"data":"[GPU1|TAPE] Loading weights:  89%|████████▉ | 516/579 [01:40\u003c00:09,  6.68it/s]\n"}
+,{"stream_name":"stdout","time":309.825311398,"data":"[GPU0|TAPE] Loading weights:  90%|████████▉ | 520/579 [01:41\u003c00:08,  6.60it/s]\n"}
+,{"stream_name":"stdout","time":309.826606958,"data":"[GPU1|TAPE] Loading weights:  90%|████████▉ | 520/579 [01:41\u003c00:08,  6.60it/s]\n"}
+,{"stream_name":"stdout","time":310.394247817,"data":"[GPU1|TAPE] Loading weights:  90%|████████▉ | 521/579 [01:42\u003c00:11,  4.87it/s]\n"}
+,{"stream_name":"stdout","time":310.395372552,"data":"[GPU0|TAPE] Loading weights:  90%|████████▉ | 521/579 [01:42\u003c00:11,  4.87it/s]\n"}
+,{"stream_name":"stdout","time":310.637977244,"data":"[GPU0|TAPE] Loading weights:  90%|█████████ | 522/579 [01:42\u003c00:14,  3.81it/s]\n"}
+,{"stream_name":"stdout","time":310.639083361,"data":"[GPU1|TAPE] Loading weights:  90%|█████████ | 522/579 [01:42\u003c00:14,  3.81it/s]\n"}
+,{"stream_name":"stdout","time":310.855373168,"data":"[GPU1|TAPE] Loading weights:  91%|█████████ | 526/579 [01:42\u003c00:08,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":310.856601554,"data":"[GPU0|TAPE] Loading weights:  91%|█████████ | 526/579 [01:42\u003c00:08,  5.99it/s]\n"}
+,{"stream_name":"stdout","time":311.462953208,"data":"[GPU0|TAPE] Loading weights:  91%|█████████ | 528/579 [01:43\u003c00:07,  6.62it/s]\n"}
+,{"stream_name":"stdout","time":311.465185308,"data":"[GPU1|TAPE] Loading weights:  91%|█████████ | 528/579 [01:43\u003c00:07,  6.67it/s]\n"}
+,{"stream_name":"stdout","time":312.035648485,"data":"[GPU1|TAPE] Loading weights:  92%|█████████▏| 532/579 [01:43\u003c00:07,  6.54it/s]\n"}
+,{"stream_name":"stdout","time":312.038519266,"data":"[GPU0|TAPE] Loading weights:  92%|█████████▏| 532/579 [01:43\u003c00:07,  6.56it/s]\n"}
+,{"stream_name":"stdout","time":312.643264857,"data":"[GPU1|TAPE] Loading weights:  92%|█████████▏| 533/579 [01:44\u003c00:09,  4.82it/s]\n"}
+,{"stream_name":"stdout","time":312.644493314,"data":"[GPU0|TAPE] Loading weights:  92%|█████████▏| 533/579 [01:44\u003c00:09,  4.82it/s]\n"}
+,{"stream_name":"stdout","time":312.869617486,"data":"[GPU1|TAPE] Loading weights:  92%|█████████▏| 534/579 [01:44\u003c00:12,  3.70it/s]\n"}
+,{"stream_name":"stdout","time":312.869655546,"data":"[GPU0|TAPE] Loading weights:  92%|█████████▏| 534/579 [01:44\u003c00:12,  3.71it/s]\n"}
+,{"stream_name":"stdout","time":313.071862626,"data":"[GPU0|TAPE] Loading weights:  93%|█████████▎| 538/579 [01:45\u003c00:06,  5.92it/s]\n"}
+,{"stream_name":"stdout","time":313.072835022,"data":"[GPU1|TAPE] Loading weights:  93%|█████████▎| 538/579 [01:45\u003c00:06,  5.91it/s]\n"}
+,{"stream_name":"stdout","time":313.68535847,"data":"[GPU1|TAPE] Loading weights:  93%|█████████▎| 540/579 [01:45\u003c00:05,  6.58it/s]\n"}
+,{"stream_name":"stdout","time":313.686414205,"data":"[GPU0|TAPE] Loading weights:  93%|█████████▎| 540/579 [01:45\u003c00:05,  6.59it/s]\n"}
+,{"stream_name":"stdout","time":314.242321408,"data":"[GPU1|TAPE] Loading weights:  94%|█████████▍| 544/579 [01:45\u003c00:05,  6.55it/s]\n"}
+,{"stream_name":"stdout","time":314.242358953,"data":"[GPU0|TAPE] Loading weights:  94%|█████████▍| 544/579 [01:45\u003c00:05,  6.55it/s]\n"}
+,{"stream_name":"stdout","time":314.808965141,"data":"[GPU0|TAPE] Loading weights:  94%|█████████▍| 545/579 [01:46\u003c00:06,  4.87it/s]\n"}
+,{"stream_name":"stdout","time":314.811626906,"data":"[GPU1|TAPE] Loading weights:  94%|█████████▍| 545/579 [01:46\u003c00:06,  4.87it/s]\n"}
+,{"stream_name":"stdout","time":315.055762926,"data":"[GPU0|TAPE] Loading weights:  94%|█████████▍| 546/579 [01:47\u003c00:08,  3.82it/s]\n"}
+,{"stream_name":"stdout","time":315.057679397,"data":"[GPU1|TAPE] Loading weights:  94%|█████████▍| 546/579 [01:47\u003c00:08,  3.81it/s]\n"}
+,{"stream_name":"stdout","time":315.256843637,"data":"[GPU1|TAPE] Loading weights:  95%|█████████▍| 550/579 [01:47\u003c00:04,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":315.261881118,"data":"[GPU0|TAPE] Loading weights:  95%|█████████▍| 550/579 [01:47\u003c00:04,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":315.893579868,"data":"[GPU0|TAPE] Loading weights:  95%|█████████▌| 552/579 [01:47\u003c00:04,  6.61it/s]\n"}
+,{"stream_name":"stdout","time":315.894495688,"data":"[GPU1|TAPE] Loading weights:  95%|█████████▌| 552/579 [01:47\u003c00:04,  6.65it/s]\n"}
+,{"stream_name":"stdout","time":316.444872663,"data":"[GPU1|TAPE] Loading weights:  96%|█████████▌| 556/579 [01:48\u003c00:03,  6.49it/s]\n"}
+,{"stream_name":"stdout","time":316.451329481,"data":"[GPU0|TAPE] Loading weights:  96%|█████████▌| 556/579 [01:48\u003c00:03,  6.50it/s]\n"}
+,{"stream_name":"stdout","time":317.028586805,"data":"[GPU0|TAPE] Loading weights:  96%|█████████▌| 557/579 [01:48\u003c00:04,  4.84it/s]\n"}
+,{"stream_name":"stdout","time":317.029587204,"data":"[GPU1|TAPE] Loading weights:  96%|█████████▌| 557/579 [01:48\u003c00:04,  4.86it/s]\n"}
+,{"stream_name":"stdout","time":317.287337577,"data":"[GPU0|TAPE] Loading weights:  96%|█████████▋| 558/579 [01:49\u003c00:05,  3.78it/s]\n"}
+,{"stream_name":"stdout","time":317.287372366,"data":"[GPU1|TAPE] Loading weights:  96%|█████████▋| 558/579 [01:49\u003c00:05,  3.77it/s]\n"}
+,{"stream_name":"stdout","time":317.487626286,"data":"[GPU1|TAPE] Loading weights:  97%|█████████▋| 562/579 [01:49\u003c00:02,  5.87it/s]\n"}
+,{"stream_name":"stdout","time":317.488509933,"data":"[GPU0|TAPE] Loading weights:  97%|█████████▋| 562/579 [01:49\u003c00:02,  5.88it/s]\n"}
+,{"stream_name":"stdout","time":318.079747969,"data":"[GPU1|TAPE] Loading weights:  97%|█████████▋| 564/579 [01:49\u003c00:02,  6.55it/s]\n"}
+,{"stream_name":"stdout","time":318.079781229,"data":"[GPU0|TAPE] Loading weights:  97%|█████████▋| 564/579 [01:49\u003c00:02,  6.56it/s]\n"}
+,{"stream_name":"stdout","time":318.648886466,"data":"[GPU1|TAPE] Loading weights:  98%|█████████▊| 568/579 [01:50\u003c00:01,  6.64it/s]\n"}
+,{"stream_name":"stdout","time":318.65007224,"data":"[GPU0|TAPE] Loading weights:  98%|█████████▊| 568/579 [01:50\u003c00:01,  6.64it/s]\n"}
+,{"stream_name":"stdout","time":319.221074468,"data":"[GPU1|TAPE] Loading weights:  98%|█████████▊| 569/579 [01:50\u003c00:02,  4.88it/s]\n"}
+,{"stream_name":"stdout","time":319.221973586,"data":"[GPU0|TAPE] Loading weights:  98%|█████████▊| 569/579 [01:50\u003c00:02,  4.87it/s]\n"}
+,{"stream_name":"stdout","time":319.436279167,"data":"[GPU1|TAPE] Loading weights:  98%|█████████▊| 570/579 [01:51\u003c00:02,  3.81it/s]\n"}
+,{"stream_name":"stdout","time":319.437542041,"data":"[GPU0|TAPE] Loading weights:  98%|█████████▊| 570/579 [01:51\u003c00:02,  3.81it/s]\n"}
+,{"stream_name":"stdout","time":319.646588508,"data":"[GPU1|TAPE] Loading weights:  99%|█████████▉| 574/579 [01:51\u003c00:00,  6.10it/s]\n"}
+,{"stream_name":"stdout","time":319.646621752,"data":"[GPU0|TAPE] Loading weights:  99%|█████████▉| 574/579 [01:51\u003c00:00,  6.10it/s]\n"}
+,{"stream_name":"stdout","time":319.683175498,"data":"[GPU0|TAPE] Loading weights:  99%|█████████▉| 576/579 [01:51\u003c00:00,  6.71it/s]\n"}
+,{"stream_name":"stdout","time":319.686174461,"data":"[GPU0|TAPE] Loading weights: 100%|██████████| 579/579 [01:51\u003c00:00,  5.17it/s]\n"}
+,{"stream_name":"stdout","time":319.690067897,"data":"[GPU1|TAPE] Loading weights:  99%|█████████▉| 576/579 [01:51\u003c00:00,  6.71it/s]\n"}
+,{"stream_name":"stdout","time":319.690995089,"data":"[GPU1|TAPE] Loading weights: 100%|██████████| 579/579 [01:51\u003c00:00,  5.17it/s]\n"}
+,{"stream_name":"stdout","time":319.949814253,"data":"[GPU0|TAPE] [TAPE] Model ready in 124.3s | Yes=9454, No=2753\n"}
+,{"stream_name":"stdout","time":319.965154039,"data":"[GPU1|TAPE] [TAPE] Model ready in 124.3s | Yes=9454, No=2753\n"}
+,{"stream_name":"stdout","time":322.825082256,"data":"[GPU1|TAPE]   [TAPE KV-cache smoke] max_abs_diff=0.0039\n"}
+,{"stream_name":"stdout","time":322.825142734,"data":"[GPU0|TAPE]   [TAPE KV-cache smoke] max_abs_diff=0.0039\n"}
+,{"stream_name":"stdout","time":618.606714716,"data":"[GPU1|TAPE] [TAPE] shard 00/30 (100 papers, 295.7s = 2.96s/paper) | done 1/31 | est_rem_2gpu~73.9m\n"}
+,{"stream_name":"stdout","time":628.945371158,"data":"[GPU0|TAPE] [TAPE] shard 01/30 (100 papers, 306.1s = 3.06s/paper) | done 2/31 | est_rem_2gpu~74.0m\n"}
+,{"stream_name":"stdout","time":898.690078544,"data":"[GPU1|TAPE] [TAPE] shard 02/30 (100 papers, 280.1s = 2.80s/paper) | done 3/31 | est_rem_2gpu~65.4m\n"}
+,{"stream_name":"stdout","time":934.481214645,"data":"[GPU0|TAPE] [TAPE] shard 03/30 (100 papers, 305.4s = 3.05s/paper) | done 4/31 | est_rem_2gpu~68.7m\n"}
+,{"stream_name":"stdout","time":1183.401035773,"data":"[GPU1|TAPE] [TAPE] shard 04/30 (100 papers, 284.7s = 2.85s/paper) | done 5/31 | est_rem_2gpu~61.7m\n"}
+,{"stream_name":"stdout","time":1253.466051426,"data":"[GPU0|TAPE] [TAPE] shard 05/30 (100 papers, 319.1s = 3.19s/paper) | done 6/31 | est_rem_2gpu~66.5m\n"}
+,{"stream_name":"stdout","time":1482.49989188,"data":"[GPU1|TAPE] [TAPE] shard 06/30 (100 papers, 299.1s = 2.99s/paper) | done 7/31 | est_rem_2gpu~59.8m\n"}
+,{"stream_name":"stdout","time":1568.838022283,"data":"[GPU0|TAPE] [TAPE] shard 07/30 (100 papers, 315.4s = 3.15s/paper) | done 8/31 | est_rem_2gpu~60.4m\n"}
+,{"stream_name":"stdout","time":1784.818051912,"data":"[GPU1|TAPE] [TAPE] shard 08/30 (100 papers, 302.3s = 3.02s/paper) | done 9/31 | est_rem_2gpu~55.4m\n"}
+,{"stream_name":"stdout","time":1887.463820269,"data":"[GPU0|TAPE] [TAPE] shard 09/30 (100 papers, 318.6s = 3.19s/paper) | done 10/31 | est_rem_2gpu~55.8m\n"}
+,{"stream_name":"stdout","time":2052.392439199,"data":"[GPU1|TAPE] [TAPE] shard 10/30 (100 papers, 267.6s = 2.68s/paper) | done 11/31 | est_rem_2gpu~44.6m\n"}
+,{"stream_name":"stdout","time":2162.334743148,"data":"[GPU0|TAPE] [TAPE] shard 11/30 (100 papers, 274.9s = 2.75s/paper) | done 12/31 | est_rem_2gpu~43.5m\n"}
+,{"stream_name":"stdout","time":2316.908326788,"data":"[GPU1|TAPE] [TAPE] shard 12/30 (100 papers, 264.5s = 2.65s/paper) | done 13/31 | est_rem_2gpu~39.7m\n"}
+,{"stream_name":"stdout","time":2445.07213097,"data":"[GPU0|TAPE] [TAPE] shard 13/30 (100 papers, 282.7s = 2.83s/paper) | done 14/31 | est_rem_2gpu~40.1m\n"}
+,{"stream_name":"stdout","time":2617.92127456,"data":"[GPU1|TAPE] [TAPE] shard 14/30 (100 papers, 301.0s = 3.01s/paper) | done 15/31 | est_rem_2gpu~40.1m\n"}
+,{"stream_name":"stdout","time":2758.733287353,"data":"[GPU0|TAPE] [TAPE] shard 15/30 (100 papers, 313.7s = 3.14s/paper) | done 16/31 | est_rem_2gpu~39.2m\n"}
+,{"stream_name":"stdout","time":2921.854811767,"data":"[GPU1|TAPE] [TAPE] shard 16/30 (100 papers, 303.9s = 3.04s/paper) | done 17/31 | est_rem_2gpu~35.5m\n"}
+,{"stream_name":"stdout","time":3078.027753504,"data":"[GPU0|TAPE] [TAPE] shard 17/30 (100 papers, 319.3s = 3.19s/paper) | done 18/31 | est_rem_2gpu~34.6m\n"}
+,{"stream_name":"stdout","time":3228.496763689,"data":"[GPU1|TAPE] [TAPE] shard 18/30 (100 papers, 306.7s = 3.07s/paper) | done 19/31 | est_rem_2gpu~30.7m\n"}
+,{"stream_name":"stdout","time":3395.33470771,"data":"[GPU0|TAPE] [TAPE] shard 19/30 (100 papers, 317.3s = 3.17s/paper) | done 20/31 | est_rem_2gpu~29.1m\n"}
+,{"stream_name":"stdout","time":3530.704707167,"data":"[GPU1|TAPE] [TAPE] shard 20/30 (100 papers, 302.2s = 3.02s/paper) | done 21/31 | est_rem_2gpu~25.2m\n"}
+,{"stream_name":"stdout","time":3698.870706149,"data":"[GPU0|TAPE] [TAPE] shard 21/30 (100 papers, 303.5s = 3.04s/paper) | done 22/31 | est_rem_2gpu~22.8m\n"}
+,{"stream_name":"stdout","time":3814.84178768,"data":"[GPU1|TAPE] [TAPE] shard 22/30 (100 papers, 284.1s = 2.84s/paper) | done 23/31 | est_rem_2gpu~18.9m\n"}
+,{"stream_name":"stdout","time":4024.787214228,"data":"[GPU0|TAPE] [TAPE] shard 23/30 (100 papers, 325.9s = 3.26s/paper) | done 24/31 | est_rem_2gpu~19.0m\n"}
+,{"stream_name":"stdout","time":4125.532862141,"data":"[GPU1|TAPE] [TAPE] shard 24/30 (100 papers, 310.7s = 3.11s/paper) | done 25/31 | est_rem_2gpu~15.5m\n"}
+,{"stream_name":"stdout","time":4345.103012184,"data":"[GPU0|TAPE] [TAPE] shard 25/30 (100 papers, 320.3s = 3.20s/paper) | done 26/31 | est_rem_2gpu~13.3m\n"}
+,{"stream_name":"stdout","time":4435.919640697,"data":"[GPU1|TAPE] [TAPE] shard 26/30 (100 papers, 310.4s = 3.10s/paper) | done 27/31 | est_rem_2gpu~10.3m\n"}
+,{"stream_name":"stdout","time":4668.0572237,"data":"[GPU0|TAPE] [TAPE] shard 27/30 (100 papers, 323.0s = 3.23s/paper) | done 28/31 | est_rem_2gpu~8.1m\n"}
+,{"stream_name":"stdout","time":4745.233085471,"data":"[GPU1|TAPE] [TAPE] shard 28/30 (100 papers, 309.3s = 3.09s/paper) | done 29/31 | est_rem_2gpu~5.2m\n"}
+,{"stream_name":"stdout","time":4987.814729114,"data":"[GPU0|TAPE] [TAPE] shard 29/30 (100 papers, 319.7s = 3.20s/paper) | done 30/31 | est_rem_2gpu~2.7m\n"}
+,{"stream_name":"stdout","time":5019.975307782,"data":"[GPU1|TAPE] [TAPE] shard 30/30 (90 papers, 274.8s = 3.05s/paper) | done 31/31 | est_rem_2gpu~0.0m\n"}
+,{"stream_name":"stdout","time":5021.530039437,"data":"TAPE workers: {'GPU0|TAPE': 0, 'GPU1|TAPE': 0}\n"}
+,{"stream_name":"stdout","time":5024.266563235,"data":"[ASSEMBLE TAPE] Saved exp012_tape_concepts.csv (3090x17)\n"}
+,{"stream_name":"stdout","time":5024.267293525,"data":"  c_ai_ml_llm      mean_prob=0.0887\n"}
+,{"stream_name":"stdout","time":5024.267586019,"data":"  c_xai_interp     mean_prob=0.0623\n"}
+,{"stream_name":"stdout","time":5024.267721689,"data":"  c_asp_lp         mean_prob=0.1751\n"}
+,{"stream_name":"stdout","time":5024.267942164,"data":"  c_tool_sys       mean_prob=0.2219\n"}
+,{"stream_name":"stdout","time":5024.26815752,"data":"  c_onto_kg        mean_prob=0.0688\n"}
+,{"stream_name":"stdout","time":5024.268303176,"data":"  c_pure_theory    mean_prob=0.0690\n"}
+,{"stream_name":"stdout","time":5024.268504032,"data":"  c_formal_verif   mean_prob=0.3186\n"}
+,{"stream_name":"stdout","time":5024.268733316,"data":"  c_survey_front   mean_prob=0.0095\n"}
+,{"stream_name":"stdout","time":5024.434075619,"data":"[ASSEMBLE TAPE] Saved exp012_tape_concepts.csv (3090x17)\n"}
+,{"stream_name":"stdout","time":5024.434130812,"data":"  c_ai_ml_llm      mean_prob=0.0887\n"}
+,{"stream_name":"stdout","time":5024.43414084,"data":"  c_xai_interp     mean_prob=0.0623\n"}
+,{"stream_name":"stdout","time":5024.434146572,"data":"  c_asp_lp         mean_prob=0.1751\n"}
+,{"stream_name":"stdout","time":5024.434152177,"data":"  c_tool_sys       mean_prob=0.2219\n"}
+,{"stream_name":"stdout","time":5024.434172119,"data":"  c_onto_kg        mean_prob=0.0688\n"}
+,{"stream_name":"stdout","time":5024.434175996,"data":"  c_pure_theory    mean_prob=0.0690\n"}
+,{"stream_name":"stdout","time":5024.434179764,"data":"  c_formal_verif   mean_prob=0.3186\n"}
+,{"stream_name":"stdout","time":5024.434183496,"data":"  c_survey_front   mean_prob=0.0095\n"}
+,{"stream_name":"stdout","time":5024.434188983,"data":"\n"}
+,{"stream_name":"stdout","time":5024.434192789,"data":"--- Qwen2.5-14B kNN-ICL Judge Phase 1 (Seed 0 + Test = 2,634 prompts) ---\n"}
+,{"stream_name":"stdout","time":5042.632647102,"data":"[GPU0|JUDGE1] [transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":5042.635914858,"data":"[GPU1|JUDGE1] [transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":5045.903197331,"data":"[GPU1|JUDGE1] \n"}
+,{"stream_name":"stdout","time":5045.908104079,"data":"[GPU0|JUDGE1] \n"}
+,{"stream_name":"stdout","time":5048.416231414,"data":"[GPU1|JUDGE1] Loading weights:   0%|          | 0/579 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":5048.421376333,"data":"[GPU0|JUDGE1] Loading weights:   0%|          | 0/579 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":5050.801358893,"data":"[GPU0|JUDGE1] Loading weights:   0%|          | 1/579 [00:02\u003c24:13,  2.51s/it]\n"}
+,{"stream_name":"stdout","time":5050.803154361,"data":"[GPU1|JUDGE1] Loading weights:   0%|          | 1/579 [00:02\u003c24:12,  2.51s/it]\n"}
+,{"stream_name":"stdout","time":5051.025958466,"data":"[GPU0|JUDGE1] Loading weights:   0%|          | 2/579 [00:04\u003c23:00,  2.39s/it]\n"}
+,{"stream_name":"stdout","time":5051.033035647,"data":"[GPU1|JUDGE1] Loading weights:   0%|          | 2/579 [00:04\u003c23:02,  2.40s/it]\n"}
+,{"stream_name":"stdout","time":5051.229205704,"data":"[GPU1|JUDGE1] Loading weights:   1%|          | 4/579 [00:05\u003c09:28,  1.01it/s]\n"}
+,{"stream_name":"stdout","time":5051.236056087,"data":"[GPU0|JUDGE1] Loading weights:   1%|          | 4/579 [00:05\u003c09:26,  1.01it/s]\n"}
+,{"stream_name":"stdout","time":5051.431974888,"data":"[GPU1|JUDGE1] Loading weights:   1%|          | 5/579 [00:05\u003c07:06,  1.34it/s]\n"}
+,{"stream_name":"stdout","time":5051.434815342,"data":"[GPU0|JUDGE1] Loading weights:   1%|          | 5/579 [00:05\u003c07:08,  1.34it/s]\n"}
+,{"stream_name":"stdout","time":5051.603466368,"data":"[GPU1|JUDGE1] Loading weights:   1%|          | 6/579 [00:05\u003c05:31,  1.73it/s]\n"}
+,{"stream_name":"stdout","time":5051.615147819,"data":"[GPU0|JUDGE1] Loading weights:   1%|          | 6/579 [00:05\u003c05:31,  1.73it/s]\n"}
+,{"stream_name":"stdout","time":5051.855427204,"data":"[GPU1|JUDGE1] Loading weights:   2%|▏         | 12/579 [00:05\u003c01:42,  5.56it/s]\n"}
+,{"stream_name":"stdout","time":5051.864640563,"data":"[GPU0|JUDGE1] Loading weights:   2%|▏         | 12/579 [00:05\u003c01:42,  5.55it/s]\n"}
+,{"stream_name":"stdout","time":5052.278540326,"data":"[GPU1|JUDGE1] Loading weights:   3%|▎         | 16/579 [00:05\u003c01:14,  7.56it/s]\n"}
+,{"stream_name":"stdout","time":5052.278601957,"data":"[GPU0|JUDGE1] Loading weights:   3%|▎         | 16/579 [00:05\u003c01:14,  7.54it/s]\n"}
+,{"stream_name":"stdout","time":5052.383891432,"data":"[GPU1|JUDGE1] Loading weights:   3%|▎         | 18/579 [00:06\u003c01:24,  6.66it/s]\n"}
+,{"stream_name":"stdout","time":5052.383925416,"data":"[GPU0|JUDGE1] Loading weights:   3%|▎         | 18/579 [00:06\u003c01:23,  6.68it/s]\n"}
+,{"stream_name":"stdout","time":5052.485830617,"data":"[GPU0|JUDGE1] Loading weights:   4%|▍         | 22/579 [00:06\u003c00:56,  9.89it/s]\n"}
+,{"stream_name":"stdout","time":5052.48586421,"data":"[GPU1|JUDGE1] Loading weights:   4%|▍         | 22/579 [00:06\u003c00:56,  9.86it/s]\n"}
+,{"stream_name":"stdout","time":5052.963741759,"data":"[GPU0|JUDGE1] Loading weights:   4%|▍         | 26/579 [00:06\u003c00:41, 13.48it/s]\n"}
+,{"stream_name":"stdout","time":5052.965674725,"data":"[GPU1|JUDGE1] Loading weights:   4%|▍         | 26/579 [00:06\u003c00:41, 13.45it/s]\n"}
+,{"stream_name":"stdout","time":5053.626106217,"data":"[GPU1|JUDGE1] Loading weights:   5%|▌         | 29/579 [00:07\u003c00:53, 10.19it/s]\n"}
+,{"stream_name":"stdout","time":5053.629571493,"data":"[GPU0|JUDGE1] Loading weights:   5%|▌         | 29/579 [00:07\u003c00:53, 10.23it/s]\n"}
+,{"stream_name":"stdout","time":5053.915321807,"data":"[GPU1|JUDGE1] Loading weights:   5%|▌         | 31/579 [00:07\u003c01:20,  6.82it/s]\n"}
+,{"stream_name":"stdout","time":5053.916759064,"data":"[GPU0|JUDGE1] Loading weights:   5%|▌         | 31/579 [00:07\u003c01:20,  6.80it/s]\n"}
+,{"stream_name":"stdout","time":5054.183771571,"data":"[GPU1|JUDGE1] Loading weights:   6%|▌         | 34/579 [00:08\u003c01:11,  7.63it/s]\n"}
+,{"stream_name":"stdout","time":5054.185858311,"data":"[GPU0|JUDGE1] Loading weights:   6%|▌         | 34/579 [00:08\u003c01:11,  7.62it/s]\n"}
+,{"stream_name":"stdout","time":5054.93058478,"data":"[GPU0|JUDGE1] Loading weights:   6%|▌         | 36/579 [00:08\u003c01:11,  7.58it/s]\n"}
+,{"stream_name":"stdout","time":5054.93061986,"data":"[GPU1|JUDGE1] Loading weights:   6%|▌         | 36/579 [00:08\u003c01:11,  7.59it/s]\n"}
+,{"stream_name":"stdout","time":5055.563082474,"data":"[GPU1|JUDGE1] Loading weights:   7%|▋         | 40/579 [00:09\u003c01:22,  6.52it/s]\n"}
+,{"stream_name":"stdout","time":5055.563952088,"data":"[GPU0|JUDGE1] Loading weights:   7%|▋         | 40/579 [00:09\u003c01:22,  6.53it/s]\n"}
+,{"stream_name":"stdout","time":5056.198253358,"data":"[GPU1|JUDGE1] Loading weights:   7%|▋         | 41/579 [00:09\u003c01:54,  4.70it/s]\n"}
+,{"stream_name":"stdout","time":5056.199295504,"data":"[GPU0|JUDGE1] Loading weights:   7%|▋         | 41/579 [00:09\u003c01:54,  4.70it/s]\n"}
+,{"stream_name":"stdout","time":5056.508942531,"data":"[GPU1|JUDGE1] Loading weights:   7%|▋         | 42/579 [00:10\u003c02:28,  3.63it/s]\n"}
+,{"stream_name":"stdout","time":5056.509901437,"data":"[GPU0|JUDGE1] Loading weights:   7%|▋         | 42/579 [00:10\u003c02:28,  3.63it/s]\n"}
+,{"stream_name":"stdout","time":5056.764648073,"data":"[GPU0|JUDGE1] Loading weights:   8%|▊         | 46/579 [00:10\u003c01:38,  5.43it/s]\n"}
+,{"stream_name":"stdout","time":5056.767256112,"data":"[GPU1|JUDGE1] Loading weights:   8%|▊         | 46/579 [00:10\u003c01:38,  5.42it/s]\n"}
+,{"stream_name":"stdout","time":5057.452645075,"data":"[GPU0|JUDGE1] Loading weights:   8%|▊         | 48/579 [00:10\u003c01:30,  5.87it/s]\n"}
+,{"stream_name":"stdout","time":5057.452680173,"data":"[GPU1|JUDGE1] Loading weights:   8%|▊         | 48/579 [00:10\u003c01:30,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5058.116175936,"data":"[GPU1|JUDGE1] Loading weights:   9%|▉         | 52/579 [00:11\u003c01:30,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5058.117333695,"data":"[GPU0|JUDGE1] Loading weights:   9%|▉         | 52/579 [00:11\u003c01:30,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5058.741668418,"data":"[GPU1|JUDGE1] Loading weights:   9%|▉         | 53/579 [00:12\u003c02:03,  4.26it/s]\n"}
+,{"stream_name":"stdout","time":5058.743179626,"data":"[GPU0|JUDGE1] Loading weights:   9%|▉         | 53/579 [00:12\u003c02:03,  4.26it/s]\n"}
+,{"stream_name":"stdout","time":5059.0293272,"data":"[GPU0|JUDGE1] Loading weights:   9%|▉         | 54/579 [00:12\u003c02:35,  3.38it/s]\n"}
+,{"stream_name":"stdout","time":5059.030166087,"data":"[GPU1|JUDGE1] Loading weights:   9%|▉         | 54/579 [00:12\u003c02:35,  3.39it/s]\n"}
+,{"stream_name":"stdout","time":5059.273338914,"data":"[GPU0|JUDGE1] Loading weights:  10%|█         | 58/579 [00:13\u003c01:39,  5.26it/s]\n"}
+,{"stream_name":"stdout","time":5059.275793833,"data":"[GPU1|JUDGE1] Loading weights:  10%|█         | 58/579 [00:13\u003c01:39,  5.25it/s]\n"}
+,{"stream_name":"stdout","time":5059.982628054,"data":"[GPU1|JUDGE1] Loading weights:  10%|█         | 60/579 [00:13\u003c01:30,  5.77it/s]\n"}
+,{"stream_name":"stdout","time":5059.983608309,"data":"[GPU0|JUDGE1] Loading weights:  10%|█         | 60/579 [00:13\u003c01:29,  5.78it/s]\n"}
+,{"stream_name":"stdout","time":5060.600583156,"data":"[GPU1|JUDGE1] Loading weights:  11%|█         | 64/579 [00:14\u003c01:29,  5.72it/s]\n"}
+,{"stream_name":"stdout","time":5060.601671991,"data":"[GPU0|JUDGE1] Loading weights:  11%|█         | 64/579 [00:14\u003c01:30,  5.72it/s]\n"}
+,{"stream_name":"stdout","time":5061.237441936,"data":"[GPU1|JUDGE1] Loading weights:  11%|█         | 65/579 [00:14\u003c01:59,  4.31it/s]\n"}
+,{"stream_name":"stdout","time":5061.238592008,"data":"[GPU0|JUDGE1] Loading weights:  11%|█         | 65/579 [00:14\u003c01:59,  4.30it/s]\n"}
+,{"stream_name":"stdout","time":5061.522047649,"data":"[GPU1|JUDGE1] Loading weights:  11%|█▏        | 66/579 [00:15\u003c02:31,  3.38it/s]\n"}
+,{"stream_name":"stdout","time":5061.52209889,"data":"[GPU0|JUDGE1] Loading weights:  11%|█▏        | 66/579 [00:15\u003c02:31,  3.38it/s]\n"}
+,{"stream_name":"stdout","time":5061.762409701,"data":"[GPU1|JUDGE1] Loading weights:  12%|█▏        | 70/579 [00:15\u003c01:36,  5.27it/s]\n"}
+,{"stream_name":"stdout","time":5061.764295283,"data":"[GPU0|JUDGE1] Loading weights:  12%|█▏        | 70/579 [00:15\u003c01:36,  5.27it/s]\n"}
+,{"stream_name":"stdout","time":5062.50536077,"data":"[GPU1|JUDGE1] Loading weights:  12%|█▏        | 72/579 [00:15\u003c01:27,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5062.506241629,"data":"[GPU0|JUDGE1] Loading weights:  12%|█▏        | 72/579 [00:15\u003c01:27,  5.81it/s]\n"}
+,{"stream_name":"stdout","time":5063.1056935,"data":"[GPU0|JUDGE1] Loading weights:  13%|█▎        | 76/579 [00:16\u003c01:29,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5063.106755637,"data":"[GPU1|JUDGE1] Loading weights:  13%|█▎        | 76/579 [00:16\u003c01:29,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5063.724263003,"data":"[GPU0|JUDGE1] Loading weights:  13%|█▎        | 77/579 [00:17\u003c01:56,  4.30it/s]\n"}
+,{"stream_name":"stdout","time":5063.725200292,"data":"[GPU1|JUDGE1] Loading weights:  13%|█▎        | 77/579 [00:17\u003c01:56,  4.29it/s]\n"}
+,{"stream_name":"stdout","time":5064.012911981,"data":"[GPU0|JUDGE1] Loading weights:  13%|█▎        | 78/579 [00:17\u003c02:26,  3.41it/s]\n"}
+,{"stream_name":"stdout","time":5064.014253439,"data":"[GPU1|JUDGE1] Loading weights:  13%|█▎        | 78/579 [00:17\u003c02:27,  3.41it/s]\n"}
+,{"stream_name":"stdout","time":5064.261367946,"data":"[GPU1|JUDGE1] Loading weights:  14%|█▍        | 82/579 [00:18\u003c01:33,  5.29it/s]\n"}
+,{"stream_name":"stdout","time":5064.261398882,"data":"[GPU0|JUDGE1] Loading weights:  14%|█▍        | 82/579 [00:18\u003c01:33,  5.30it/s]\n"}
+,{"stream_name":"stdout","time":5064.950889702,"data":"[GPU1|JUDGE1] Loading weights:  15%|█▍        | 84/579 [00:18\u003c01:25,  5.80it/s]\n"}
+,{"stream_name":"stdout","time":5064.951999774,"data":"[GPU0|JUDGE1] Loading weights:  15%|█▍        | 84/579 [00:18\u003c01:25,  5.80it/s]\n"}
+,{"stream_name":"stdout","time":5065.585751244,"data":"[GPU0|JUDGE1] Loading weights:  15%|█▌        | 88/579 [00:19\u003c01:24,  5.80it/s]\n"}
+,{"stream_name":"stdout","time":5065.585793479,"data":"[GPU1|JUDGE1] Loading weights:  15%|█▌        | 88/579 [00:19\u003c01:24,  5.80it/s]\n"}
+,{"stream_name":"stdout","time":5066.16727706,"data":"[GPU0|JUDGE1] Loading weights:  15%|█▌        | 89/579 [00:19\u003c01:53,  4.30it/s]\n"}
+,{"stream_name":"stdout","time":5066.168184187,"data":"[GPU1|JUDGE1] Loading weights:  15%|█▌        | 89/579 [00:19\u003c01:53,  4.30it/s]\n"}
+,{"stream_name":"stdout","time":5066.444708072,"data":"[GPU0|JUDGE1] Loading weights:  16%|█▌        | 90/579 [00:20\u003c02:20,  3.48it/s]\n"}
+,{"stream_name":"stdout","time":5066.446263725,"data":"[GPU1|JUDGE1] Loading weights:  16%|█▌        | 90/579 [00:20\u003c02:20,  3.48it/s]\n"}
+,{"stream_name":"stdout","time":5066.692573308,"data":"[GPU0|JUDGE1] Loading weights:  16%|█▌        | 94/579 [00:20\u003c01:29,  5.42it/s]\n"}
+,{"stream_name":"stdout","time":5066.692613075,"data":"[GPU1|JUDGE1] Loading weights:  16%|█▌        | 94/579 [00:20\u003c01:29,  5.43it/s]\n"}
+,{"stream_name":"stdout","time":5067.387017222,"data":"[GPU1|JUDGE1] Loading weights:  17%|█▋        | 96/579 [00:20\u003c01:21,  5.91it/s]\n"}
+,{"stream_name":"stdout","time":5067.394388428,"data":"[GPU0|JUDGE1] Loading weights:  17%|█▋        | 96/579 [00:20\u003c01:21,  5.91it/s]\n"}
+,{"stream_name":"stdout","time":5067.981063836,"data":"[GPU0|JUDGE1] Loading weights:  17%|█▋        | 100/579 [00:21\u003c01:22,  5.82it/s]\n"}
+,{"stream_name":"stdout","time":5067.98250081,"data":"[GPU1|JUDGE1] Loading weights:  17%|█▋        | 100/579 [00:21\u003c01:21,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5068.587682868,"data":"[GPU1|JUDGE1] Loading weights:  17%|█▋        | 101/579 [00:22\u003c01:48,  4.42it/s]\n"}
+,{"stream_name":"stdout","time":5068.588823823,"data":"[GPU0|JUDGE1] Loading weights:  17%|█▋        | 101/579 [00:22\u003c01:47,  4.43it/s]\n"}
+,{"stream_name":"stdout","time":5068.862086665,"data":"[GPU0|JUDGE1] Loading weights:  18%|█▊        | 102/579 [00:22\u003c02:16,  3.50it/s]\n"}
+,{"stream_name":"stdout","time":5068.862146471,"data":"[GPU1|JUDGE1] Loading weights:  18%|█▊        | 102/579 [00:22\u003c02:16,  3.50it/s]\n"}
+,{"stream_name":"stdout","time":5069.105390902,"data":"[GPU1|JUDGE1] Loading weights:  18%|█▊        | 106/579 [00:22\u003c01:26,  5.46it/s]\n"}
+,{"stream_name":"stdout","time":5069.106824339,"data":"[GPU0|JUDGE1] Loading weights:  18%|█▊        | 106/579 [00:22\u003c01:26,  5.46it/s]\n"}
+,{"stream_name":"stdout","time":5069.813720379,"data":"[GPU0|JUDGE1] Loading weights:  19%|█▊        | 108/579 [00:23\u003c01:19,  5.96it/s]\n"}
+,{"stream_name":"stdout","time":5069.814712653,"data":"[GPU1|JUDGE1] Loading weights:  19%|█▊        | 108/579 [00:23\u003c01:18,  5.97it/s]\n"}
+,{"stream_name":"stdout","time":5070.479038917,"data":"[GPU0|JUDGE1] Loading weights:  19%|█▉        | 112/579 [00:23\u003c01:20,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5070.480733748,"data":"[GPU1|JUDGE1] Loading weights:  19%|█▉        | 112/579 [00:23\u003c01:20,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5071.118547582,"data":"[GPU0|JUDGE1] Loading weights:  20%|█▉        | 113/579 [00:24\u003c01:49,  4.24it/s]\n"}
+,{"stream_name":"stdout","time":5071.120693483,"data":"[GPU1|JUDGE1] Loading weights:  20%|█▉        | 113/579 [00:24\u003c01:49,  4.24it/s]\n"}
+,{"stream_name":"stdout","time":5071.408714922,"data":"[GPU1|JUDGE1] Loading weights:  20%|█▉        | 114/579 [00:25\u003c02:19,  3.34it/s]\n"}
+,{"stream_name":"stdout","time":5071.409698084,"data":"[GPU0|JUDGE1] Loading weights:  20%|█▉        | 114/579 [00:25\u003c02:19,  3.34it/s]\n"}
+,{"stream_name":"stdout","time":5071.687082172,"data":"[GPU1|JUDGE1] Loading weights:  20%|██        | 118/579 [00:25\u003c01:28,  5.21it/s]\n"}
+,{"stream_name":"stdout","time":5071.688139166,"data":"[GPU0|JUDGE1] Loading weights:  20%|██        | 118/579 [00:25\u003c01:28,  5.21it/s]\n"}
+,{"stream_name":"stdout","time":5072.396504759,"data":"[GPU1|JUDGE1] Loading weights:  21%|██        | 120/579 [00:25\u003c01:21,  5.60it/s]\n"}
+,{"stream_name":"stdout","time":5072.398404856,"data":"[GPU0|JUDGE1] Loading weights:  21%|██        | 120/579 [00:25\u003c01:22,  5.60it/s]\n"}
+,{"stream_name":"stdout","time":5073.064173037,"data":"[GPU1|JUDGE1] Loading weights:  21%|██▏       | 124/579 [00:26\u003c01:21,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5073.06508126,"data":"[GPU0|JUDGE1] Loading weights:  21%|██▏       | 124/579 [00:26\u003c01:21,  5.61it/s]\n"}
+,{"stream_name":"stdout","time":5073.730143696,"data":"[GPU1|JUDGE1] Loading weights:  22%|██▏       | 125/579 [00:27\u003c01:49,  4.14it/s]\n"}
+,{"stream_name":"stdout","time":5073.731842249,"data":"[GPU0|JUDGE1] Loading weights:  22%|██▏       | 125/579 [00:27\u003c01:49,  4.14it/s]\n"}
+,{"stream_name":"stdout","time":5074.027750813,"data":"[GPU0|JUDGE1] Loading weights:  22%|██▏       | 126/579 [00:27\u003c02:19,  3.24it/s]\n"}
+,{"stream_name":"stdout","time":5074.030741664,"data":"[GPU1|JUDGE1] Loading weights:  22%|██▏       | 126/579 [00:27\u003c02:19,  3.24it/s]\n"}
+,{"stream_name":"stdout","time":5074.291481259,"data":"[GPU0|JUDGE1] Loading weights:  22%|██▏       | 130/579 [00:28\u003c01:28,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5074.291516877,"data":"[GPU1|JUDGE1] Loading weights:  22%|██▏       | 130/579 [00:28\u003c01:28,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":5074.993289063,"data":"[GPU0|JUDGE1] Loading weights:  23%|██▎       | 132/579 [00:28\u003c01:20,  5.52it/s]\n"}
+,{"stream_name":"stdout","time":5074.993325313,"data":"[GPU1|JUDGE1] Loading weights:  23%|██▎       | 132/579 [00:28\u003c01:20,  5.52it/s]\n"}
+,{"stream_name":"stdout","time":5075.636615897,"data":"[GPU0|JUDGE1] Loading weights:  23%|██▎       | 136/579 [00:29\u003c01:19,  5.59it/s]\n"}
+,{"stream_name":"stdout","time":5075.636654632,"data":"[GPU1|JUDGE1] Loading weights:  23%|██▎       | 136/579 [00:29\u003c01:19,  5.60it/s]\n"}
+,{"stream_name":"stdout","time":5076.28666782,"data":"[GPU1|JUDGE1] Loading weights:  24%|██▎       | 137/579 [00:29\u003c01:45,  4.18it/s]\n"}
+,{"stream_name":"stdout","time":5076.290086183,"data":"[GPU0|JUDGE1] Loading weights:  24%|██▎       | 137/579 [00:29\u003c01:45,  4.18it/s]\n"}
+,{"stream_name":"stdout","time":5076.594850044,"data":"[GPU0|JUDGE1] Loading weights:  24%|██▍       | 138/579 [00:30\u003c02:14,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5076.595927319,"data":"[GPU1|JUDGE1] Loading weights:  24%|██▍       | 138/579 [00:30\u003c02:13,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5076.837734364,"data":"[GPU0|JUDGE1] Loading weights:  25%|██▍       | 142/579 [00:30\u003c01:25,  5.09it/s]\n"}
+,{"stream_name":"stdout","time":5076.839635521,"data":"[GPU1|JUDGE1] Loading weights:  25%|██▍       | 142/579 [00:30\u003c01:25,  5.09it/s]\n"}
+,{"stream_name":"stdout","time":5077.550780972,"data":"[GPU0|JUDGE1] Loading weights:  25%|██▍       | 144/579 [00:30\u003c01:17,  5.63it/s]\n"}
+,{"stream_name":"stdout","time":5077.550818054,"data":"[GPU1|JUDGE1] Loading weights:  25%|██▍       | 144/579 [00:30\u003c01:17,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5078.199982823,"data":"[GPU0|JUDGE1] Loading weights:  26%|██▌       | 148/579 [00:31\u003c01:16,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5078.201378498,"data":"[GPU1|JUDGE1] Loading weights:  26%|██▌       | 148/579 [00:31\u003c01:16,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5078.849449809,"data":"[GPU1|JUDGE1] Loading weights:  26%|██▌       | 149/579 [00:32\u003c01:42,  4.18it/s]\n"}
+,{"stream_name":"stdout","time":5078.851044908,"data":"[GPU0|JUDGE1] Loading weights:  26%|██▌       | 149/579 [00:32\u003c01:42,  4.18it/s]\n"}
+,{"stream_name":"stdout","time":5079.122167905,"data":"[GPU0|JUDGE1] Loading weights:  26%|██▌       | 150/579 [00:32\u003c02:10,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5079.12220221,"data":"[GPU1|JUDGE1] Loading weights:  26%|██▌       | 150/579 [00:32\u003c02:10,  3.30it/s]\n"}
+,{"stream_name":"stdout","time":5079.380009896,"data":"[GPU0|JUDGE1] Loading weights:  27%|██▋       | 154/579 [00:33\u003c01:21,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5079.380043352,"data":"[GPU1|JUDGE1] Loading weights:  27%|██▋       | 154/579 [00:33\u003c01:21,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5080.104906645,"data":"[GPU1|JUDGE1] Loading weights:  27%|██▋       | 156/579 [00:33\u003c01:14,  5.67it/s]\n"}
+,{"stream_name":"stdout","time":5080.107845464,"data":"[GPU0|JUDGE1] Loading weights:  27%|██▋       | 156/579 [00:33\u003c01:14,  5.67it/s]\n"}
+,{"stream_name":"stdout","time":5080.788690101,"data":"[GPU0|JUDGE1] Loading weights:  28%|██▊       | 160/579 [00:34\u003c01:14,  5.60it/s]\n"}
+,{"stream_name":"stdout","time":5080.789708446,"data":"[GPU1|JUDGE1] Loading weights:  28%|██▊       | 160/579 [00:34\u003c01:14,  5.61it/s]\n"}
+,{"stream_name":"stdout","time":5081.441333811,"data":"[GPU0|JUDGE1] Loading weights:  28%|██▊       | 161/579 [00:34\u003c01:41,  4.10it/s]\n"}
+,{"stream_name":"stdout","time":5081.44265229,"data":"[GPU1|JUDGE1] Loading weights:  28%|██▊       | 161/579 [00:34\u003c01:42,  4.10it/s]\n"}
+,{"stream_name":"stdout","time":5081.689788189,"data":"[GPU1|JUDGE1] Loading weights:  28%|██▊       | 162/579 [00:35\u003c02:06,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5081.690684338,"data":"[GPU0|JUDGE1] Loading weights:  28%|██▊       | 162/579 [00:35\u003c02:06,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5081.974578343,"data":"[GPU0|JUDGE1] Loading weights:  29%|██▊       | 166/579 [00:35\u003c01:19,  5.18it/s]\n"}
+,{"stream_name":"stdout","time":5081.975733854,"data":"[GPU1|JUDGE1] Loading weights:  29%|██▊       | 166/579 [00:35\u003c01:19,  5.19it/s]\n"}
+,{"stream_name":"stdout","time":5082.614352386,"data":"[GPU0|JUDGE1] Loading weights:  29%|██▉       | 168/579 [00:36\u003c01:13,  5.56it/s]\n"}
+,{"stream_name":"stdout","time":5082.615207354,"data":"[GPU1|JUDGE1] Loading weights:  29%|██▉       | 168/579 [00:36\u003c01:13,  5.56it/s]\n"}
+,{"stream_name":"stdout","time":5083.181024138,"data":"[GPU0|JUDGE1] Loading weights:  30%|██▉       | 172/579 [00:36\u003c01:09,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5083.181061871,"data":"[GPU1|JUDGE1] Loading weights:  30%|██▉       | 172/579 [00:36\u003c01:09,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5083.823735395,"data":"[GPU0|JUDGE1] Loading weights:  30%|██▉       | 173/579 [00:37\u003c01:30,  4.48it/s]\n"}
+,{"stream_name":"stdout","time":5083.825400912,"data":"[GPU1|JUDGE1] Loading weights:  30%|██▉       | 173/579 [00:37\u003c01:30,  4.48it/s]\n"}
+,{"stream_name":"stdout","time":5084.097855592,"data":"[GPU0|JUDGE1] Loading weights:  30%|███       | 174/579 [00:37\u003c01:56,  3.46it/s]\n"}
+,{"stream_name":"stdout","time":5084.099002273,"data":"[GPU1|JUDGE1] Loading weights:  30%|███       | 174/579 [00:37\u003c01:57,  3.46it/s]\n"}
+,{"stream_name":"stdout","time":5084.327841372,"data":"[GPU0|JUDGE1] Loading weights:  31%|███       | 178/579 [00:38\u003c01:14,  5.42it/s]\n"}
+,{"stream_name":"stdout","time":5084.329071384,"data":"[GPU1|JUDGE1] Loading weights:  31%|███       | 178/579 [00:38\u003c01:14,  5.41it/s]\n"}
+,{"stream_name":"stdout","time":5085.014890556,"data":"[GPU1|JUDGE1] Loading weights:  31%|███       | 180/579 [00:38\u003c01:06,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":5085.01608085,"data":"[GPU0|JUDGE1] Loading weights:  31%|███       | 180/579 [00:38\u003c01:06,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":5085.612740402,"data":"[GPU0|JUDGE1] Loading weights:  32%|███▏      | 184/579 [00:39\u003c01:06,  5.91it/s]\n"}
+,{"stream_name":"stdout","time":5085.614077844,"data":"[GPU1|JUDGE1] Loading weights:  32%|███▏      | 184/579 [00:39\u003c01:06,  5.92it/s]\n"}
+,{"stream_name":"stdout","time":5086.144093274,"data":"[GPU0|JUDGE1] Loading weights:  32%|███▏      | 185/579 [00:39\u003c01:28,  4.45it/s]\n"}
+,{"stream_name":"stdout","time":5086.147077689,"data":"[GPU1|JUDGE1] Loading weights:  32%|███▏      | 185/579 [00:39\u003c01:28,  4.44it/s]\n"}
+,{"stream_name":"stdout","time":5086.328759837,"data":"[GPU0|JUDGE1] Loading weights:  32%|███▏      | 186/579 [00:40\u003c01:47,  3.66it/s]\n"}
+,{"stream_name":"stdout","time":5086.32979962,"data":"[GPU1|JUDGE1] Loading weights:  32%|███▏      | 186/579 [00:40\u003c01:47,  3.66it/s]\n"}
+,{"stream_name":"stdout","time":5086.473146456,"data":"[GPU1|JUDGE1] Loading weights:  33%|███▎      | 190/579 [00:40\u003c01:04,  6.04it/s]\n"}
+,{"stream_name":"stdout","time":5086.476185765,"data":"[GPU0|JUDGE1] Loading weights:  33%|███▎      | 190/579 [00:40\u003c01:04,  6.04it/s]\n"}
+,{"stream_name":"stdout","time":5086.776282152,"data":"[GPU0|JUDGE1] Loading weights:  33%|███▎      | 192/579 [00:40\u003c00:55,  7.03it/s]\n"}
+,{"stream_name":"stdout","time":5086.780552606,"data":"[GPU1|JUDGE1] Loading weights:  33%|███▎      | 192/579 [00:40\u003c00:54,  7.04it/s]\n"}
+,{"stream_name":"stdout","time":5087.303216122,"data":"[GPU0|JUDGE1] Loading weights:  34%|███▍      | 196/579 [00:40\u003c00:43,  8.76it/s]\n"}
+,{"stream_name":"stdout","time":5087.308009903,"data":"[GPU1|JUDGE1] Loading weights:  34%|███▍      | 196/579 [00:40\u003c00:43,  8.74it/s]\n"}
+,{"stream_name":"stdout","time":5087.406756683,"data":"[GPU0|JUDGE1] Loading weights:  34%|███▍      | 198/579 [00:41\u003c00:56,  6.74it/s]\n"}
+,{"stream_name":"stdout","time":5087.409439027,"data":"[GPU1|JUDGE1] Loading weights:  34%|███▍      | 198/579 [00:41\u003c00:56,  6.74it/s]\n"}
+,{"stream_name":"stdout","time":5087.507010949,"data":"[GPU0|JUDGE1] Loading weights:  35%|███▍      | 202/579 [00:41\u003c00:37,  9.99it/s]\n"}
+,{"stream_name":"stdout","time":5087.534387816,"data":"[GPU1|JUDGE1] Loading weights:  35%|███▍      | 202/579 [00:41\u003c00:37, 10.00it/s]\n"}
+,{"stream_name":"stdout","time":5087.834016789,"data":"[GPU0|JUDGE1] Loading weights:  35%|███▌      | 205/579 [00:41\u003c00:29, 12.48it/s]\n"}
+,{"stream_name":"stdout","time":5088.486489397,"data":"[GPU1|JUDGE1] Loading weights:  36%|███▌      | 206/579 [00:41\u003c00:28, 13.27it/s]\n"}
+,{"stream_name":"stdout","time":5089.129775496,"data":"[GPU1|JUDGE1] Loading weights:  36%|███▌      | 209/579 [00:42\u003c00:52,  7.00it/s]\n"}
+,{"stream_name":"stdout","time":5089.131803349,"data":"[GPU0|JUDGE1] Loading weights:  36%|███▌      | 208/579 [00:41\u003c00:32, 11.26it/s]\n"}
+,{"stream_name":"stdout","time":5089.450221669,"data":"[GPU1|JUDGE1] Loading weights:  36%|███▋      | 211/579 [00:43\u003c01:06,  5.54it/s]\n"}
+,{"stream_name":"stdout","time":5089.451089388,"data":"[GPU0|JUDGE1] Loading weights:  36%|███▋      | 210/579 [00:43\u003c01:18,  4.70it/s]\n"}
+,{"stream_name":"stdout","time":5089.716713643,"data":"[GPU0|JUDGE1] Loading weights:  37%|███▋      | 214/579 [00:43\u003c00:58,  6.20it/s]\n"}
+,{"stream_name":"stdout","time":5089.716758054,"data":"[GPU1|JUDGE1] Loading weights:  37%|███▋      | 214/579 [00:43\u003c00:57,  6.35it/s]\n"}
+,{"stream_name":"stdout","time":5090.451501046,"data":"[GPU0|JUDGE1] Loading weights:  37%|███▋      | 216/579 [00:43\u003c00:56,  6.45it/s]\n"}
+,{"stream_name":"stdout","time":5090.454800263,"data":"[GPU1|JUDGE1] Loading weights:  37%|███▋      | 216/579 [00:43\u003c00:55,  6.58it/s]\n"}
+,{"stream_name":"stdout","time":5091.143644892,"data":"[GPU0|JUDGE1] Loading weights:  38%|███▊      | 220/579 [00:44\u003c00:59,  6.02it/s]\n"}
+,{"stream_name":"stdout","time":5091.144752512,"data":"[GPU1|JUDGE1] Loading weights:  38%|███▊      | 220/579 [00:44\u003c00:59,  6.06it/s]\n"}
+,{"stream_name":"stdout","time":5091.834038148,"data":"[GPU0|JUDGE1] Loading weights:  38%|███▊      | 221/579 [00:45\u003c01:22,  4.36it/s]\n"}
+,{"stream_name":"stdout","time":5091.836547858,"data":"[GPU1|JUDGE1] Loading weights:  38%|███▊      | 221/579 [00:45\u003c01:22,  4.35it/s]\n"}
+,{"stream_name":"stdout","time":5092.130539723,"data":"[GPU1|JUDGE1] Loading weights:  38%|███▊      | 222/579 [00:45\u003c01:46,  3.35it/s]\n"}
+,{"stream_name":"stdout","time":5092.131592029,"data":"[GPU0|JUDGE1] Loading weights:  38%|███▊      | 222/579 [00:45\u003c01:45,  3.37it/s]\n"}
+,{"stream_name":"stdout","time":5092.409432597,"data":"[GPU0|JUDGE1] Loading weights:  39%|███▉      | 226/579 [00:46\u003c01:09,  5.11it/s]\n"}
+,{"stream_name":"stdout","time":5092.409520367,"data":"[GPU1|JUDGE1] Loading weights:  39%|███▉      | 226/579 [00:46\u003c01:08,  5.13it/s]\n"}
+,{"stream_name":"stdout","time":5093.125092253,"data":"[GPU1|JUDGE1] Loading weights:  39%|███▉      | 228/579 [00:46\u003c01:03,  5.52it/s]\n"}
+,{"stream_name":"stdout","time":5093.125145756,"data":"[GPU0|JUDGE1] Loading weights:  39%|███▉      | 228/579 [00:46\u003c01:03,  5.51it/s]\n"}
+,{"stream_name":"stdout","time":5093.800118237,"data":"[GPU0|JUDGE1] Loading weights:  40%|████      | 232/579 [00:47\u003c01:02,  5.54it/s]\n"}
+,{"stream_name":"stdout","time":5093.802393274,"data":"[GPU1|JUDGE1] Loading weights:  40%|████      | 232/579 [00:47\u003c01:02,  5.55it/s]\n"}
+,{"stream_name":"stdout","time":5094.409811562,"data":"[GPU0|JUDGE1] Loading weights:  40%|████      | 233/579 [00:47\u003c01:24,  4.10it/s]\n"}
+,{"stream_name":"stdout","time":5094.410921363,"data":"[GPU1|JUDGE1] Loading weights:  40%|████      | 233/579 [00:47\u003c01:24,  4.09it/s]\n"}
+,{"stream_name":"stdout","time":5094.677906341,"data":"[GPU1|JUDGE1] Loading weights:  40%|████      | 234/579 [00:48\u003c01:43,  3.32it/s]\n"}
+,{"stream_name":"stdout","time":5094.67903959,"data":"[GPU0|JUDGE1] Loading weights:  40%|████      | 234/579 [00:48\u003c01:43,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5094.9124823,"data":"[GPU0|JUDGE1] Loading weights:  41%|████      | 238/579 [00:48\u003c01:05,  5.23it/s]\n"}
+,{"stream_name":"stdout","time":5094.913442851,"data":"[GPU1|JUDGE1] Loading weights:  41%|████      | 238/579 [00:48\u003c01:05,  5.24it/s]\n"}
+,{"stream_name":"stdout","time":5095.629379035,"data":"[GPU0|JUDGE1] Loading weights:  41%|████▏     | 240/579 [00:49\u003c00:58,  5.80it/s]\n"}
+,{"stream_name":"stdout","time":5095.631081193,"data":"[GPU1|JUDGE1] Loading weights:  41%|████▏     | 240/579 [00:49\u003c00:58,  5.80it/s]\n"}
+,{"stream_name":"stdout","time":5096.266303704,"data":"[GPU1|JUDGE1] Loading weights:  42%|████▏     | 244/579 [00:49\u003c00:58,  5.71it/s]\n"}
+,{"stream_name":"stdout","time":5096.267271643,"data":"[GPU0|JUDGE1] Loading weights:  42%|████▏     | 244/579 [00:49\u003c00:58,  5.71it/s]\n"}
+,{"stream_name":"stdout","time":5096.89501019,"data":"[GPU0|JUDGE1] Loading weights:  42%|████▏     | 245/579 [00:50\u003c01:18,  4.25it/s]\n"}
+,{"stream_name":"stdout","time":5096.895952585,"data":"[GPU1|JUDGE1] Loading weights:  42%|████▏     | 245/579 [00:50\u003c01:18,  4.25it/s]\n"}
+,{"stream_name":"stdout","time":5097.165230944,"data":"[GPU0|JUDGE1] Loading weights:  42%|████▏     | 246/579 [00:50\u003c01:38,  3.37it/s]\n"}
+,{"stream_name":"stdout","time":5097.169239852,"data":"[GPU1|JUDGE1] Loading weights:  42%|████▏     | 246/579 [00:50\u003c01:38,  3.37it/s]\n"}
+,{"stream_name":"stdout","time":5097.431010509,"data":"[GPU1|JUDGE1] Loading weights:  43%|████▎     | 250/579 [00:51\u003c01:02,  5.29it/s]\n"}
+,{"stream_name":"stdout","time":5097.431042505,"data":"[GPU0|JUDGE1] Loading weights:  43%|████▎     | 250/579 [00:51\u003c01:02,  5.30it/s]\n"}
+,{"stream_name":"stdout","time":5098.162392327,"data":"[GPU0|JUDGE1] Loading weights:  44%|████▎     | 252/579 [00:51\u003c00:57,  5.73it/s]\n"}
+,{"stream_name":"stdout","time":5098.16322452,"data":"[GPU1|JUDGE1] Loading weights:  44%|████▎     | 252/579 [00:51\u003c00:57,  5.73it/s]\n"}
+,{"stream_name":"stdout","time":5098.83277275,"data":"[GPU1|JUDGE1] Loading weights:  44%|████▍     | 256/579 [00:52\u003c00:57,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5098.833881071,"data":"[GPU0|JUDGE1] Loading weights:  44%|████▍     | 256/579 [00:52\u003c00:57,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5099.438905413,"data":"[GPU0|JUDGE1] Loading weights:  44%|████▍     | 257/579 [00:52\u003c01:17,  4.13it/s]\n"}
+,{"stream_name":"stdout","time":5099.440813871,"data":"[GPU1|JUDGE1] Loading weights:  44%|████▍     | 257/579 [00:52\u003c01:17,  4.13it/s]\n"}
+,{"stream_name":"stdout","time":5099.73278414,"data":"[GPU1|JUDGE1] Loading weights:  45%|████▍     | 258/579 [00:53\u003c01:36,  3.34it/s]\n"}
+,{"stream_name":"stdout","time":5099.734181192,"data":"[GPU0|JUDGE1] Loading weights:  45%|████▍     | 258/579 [00:53\u003c01:36,  3.34it/s]\n"}
+,{"stream_name":"stdout","time":5099.970250783,"data":"[GPU0|JUDGE1] Loading weights:  45%|████▌     | 262/579 [00:53\u003c01:01,  5.19it/s]\n"}
+,{"stream_name":"stdout","time":5099.971931991,"data":"[GPU1|JUDGE1] Loading weights:  45%|████▌     | 262/579 [00:53\u003c01:00,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5100.68152538,"data":"[GPU1|JUDGE1] Loading weights:  46%|████▌     | 264/579 [00:54\u003c00:54,  5.74it/s]\n"}
+,{"stream_name":"stdout","time":5100.682534752,"data":"[GPU0|JUDGE1] Loading weights:  46%|████▌     | 264/579 [00:54\u003c00:54,  5.76it/s]\n"}
+,{"stream_name":"stdout","time":5101.331901184,"data":"[GPU0|JUDGE1] Loading weights:  46%|████▋     | 268/579 [00:54\u003c00:54,  5.69it/s]\n"}
+,{"stream_name":"stdout","time":5101.333053481,"data":"[GPU1|JUDGE1] Loading weights:  46%|████▋     | 268/579 [00:54\u003c00:54,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":5102.022214584,"data":"[GPU0|JUDGE1] Loading weights:  46%|████▋     | 269/579 [00:55\u003c01:13,  4.21it/s]\n"}
+,{"stream_name":"stdout","time":5102.022248333,"data":"[GPU1|JUDGE1] Loading weights:  46%|████▋     | 269/579 [00:55\u003c01:13,  4.22it/s]\n"}
+,{"stream_name":"stdout","time":5102.354900446,"data":"[GPU1|JUDGE1] Loading weights:  47%|████▋     | 270/579 [00:56\u003c01:35,  3.24it/s]\n"}
+,{"stream_name":"stdout","time":5102.35589326,"data":"[GPU0|JUDGE1] Loading weights:  47%|████▋     | 270/579 [00:56\u003c01:35,  3.24it/s]\n"}
+,{"stream_name":"stdout","time":5102.605709248,"data":"[GPU1|JUDGE1] Loading weights:  47%|████▋     | 274/579 [00:56\u003c01:01,  4.95it/s]\n"}
+,{"stream_name":"stdout","time":5102.606808414,"data":"[GPU0|JUDGE1] Loading weights:  47%|████▋     | 274/579 [00:56\u003c01:01,  4.95it/s]\n"}
+,{"stream_name":"stdout","time":5103.246521399,"data":"[GPU1|JUDGE1] Loading weights:  48%|████▊     | 276/579 [00:56\u003c00:55,  5.48it/s]\n"}
+,{"stream_name":"stdout","time":5103.247614389,"data":"[GPU0|JUDGE1] Loading weights:  48%|████▊     | 276/579 [00:56\u003c00:55,  5.48it/s]\n"}
+,{"stream_name":"stdout","time":5103.859281444,"data":"[GPU1|JUDGE1] Loading weights:  48%|████▊     | 280/579 [00:57\u003c00:51,  5.78it/s]\n"}
+,{"stream_name":"stdout","time":5103.860221172,"data":"[GPU0|JUDGE1] Loading weights:  48%|████▊     | 280/579 [00:57\u003c00:51,  5.77it/s]\n"}
+,{"stream_name":"stdout","time":5104.558241496,"data":"[GPU0|JUDGE1] Loading weights:  49%|████▊     | 281/579 [00:57\u003c01:08,  4.34it/s]\n"}
+,{"stream_name":"stdout","time":5104.559396256,"data":"[GPU1|JUDGE1] Loading weights:  49%|████▊     | 281/579 [00:57\u003c01:08,  4.34it/s]\n"}
+,{"stream_name":"stdout","time":5104.87471781,"data":"[GPU0|JUDGE1] Loading weights:  49%|████▊     | 282/579 [00:58\u003c01:30,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5104.874752253,"data":"[GPU1|JUDGE1] Loading weights:  49%|████▊     | 282/579 [00:58\u003c01:30,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5105.128008905,"data":"[GPU1|JUDGE1] Loading weights:  49%|████▉     | 286/579 [00:58\u003c00:57,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5105.129081083,"data":"[GPU0|JUDGE1] Loading weights:  49%|████▉     | 286/579 [00:58\u003c00:57,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5105.881952001,"data":"[GPU0|JUDGE1] Loading weights:  50%|████▉     | 288/579 [00:59\u003c00:52,  5.56it/s]\n"}
+,{"stream_name":"stdout","time":5105.883589983,"data":"[GPU1|JUDGE1] Loading weights:  50%|████▉     | 288/579 [00:59\u003c00:52,  5.56it/s]\n"}
+,{"stream_name":"stdout","time":5106.490566724,"data":"[GPU1|JUDGE1] Loading weights:  50%|█████     | 292/579 [00:59\u003c00:52,  5.45it/s]\n"}
+,{"stream_name":"stdout","time":5106.491516022,"data":"[GPU0|JUDGE1] Loading weights:  50%|█████     | 292/579 [00:59\u003c00:52,  5.45it/s]\n"}
+,{"stream_name":"stdout","time":5107.120091199,"data":"[GPU1|JUDGE1] Loading weights:  51%|█████     | 293/579 [01:00\u003c01:08,  4.19it/s]\n"}
+,{"stream_name":"stdout","time":5107.121001698,"data":"[GPU0|JUDGE1] Loading weights:  51%|█████     | 293/579 [01:00\u003c01:08,  4.19it/s]\n"}
+,{"stream_name":"stdout","time":5107.408325554,"data":"[GPU1|JUDGE1] Loading weights:  51%|█████     | 294/579 [01:01\u003c01:25,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5107.408840625,"data":"[GPU0|JUDGE1] Loading weights:  51%|█████     | 294/579 [01:01\u003c01:25,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5107.668097122,"data":"[GPU0|JUDGE1] Loading weights:  51%|█████▏    | 298/579 [01:01\u003c00:54,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5107.669100462,"data":"[GPU1|JUDGE1] Loading weights:  51%|█████▏    | 298/579 [01:01\u003c00:54,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5108.422146082,"data":"[GPU0|JUDGE1] Loading weights:  52%|█████▏    | 300/579 [01:01\u003c00:49,  5.67it/s]\n"}
+,{"stream_name":"stdout","time":5108.423181349,"data":"[GPU1|JUDGE1] Loading weights:  52%|█████▏    | 300/579 [01:01\u003c00:49,  5.66it/s]\n"}
+,{"stream_name":"stdout","time":5109.065570026,"data":"[GPU0|JUDGE1] Loading weights:  53%|█████▎    | 304/579 [01:02\u003c00:49,  5.51it/s]\n"}
+,{"stream_name":"stdout","time":5109.066715677,"data":"[GPU1|JUDGE1] Loading weights:  53%|█████▎    | 304/579 [01:02\u003c00:49,  5.51it/s]\n"}
+,{"stream_name":"stdout","time":5109.716570606,"data":"[GPU0|JUDGE1] Loading weights:  53%|█████▎    | 305/579 [01:03\u003c01:06,  4.14it/s]\n"}
+,{"stream_name":"stdout","time":5109.717619234,"data":"[GPU1|JUDGE1] Loading weights:  53%|█████▎    | 305/579 [01:03\u003c01:06,  4.13it/s]\n"}
+,{"stream_name":"stdout","time":5109.993463266,"data":"[GPU0|JUDGE1] Loading weights:  53%|█████▎    | 306/579 [01:03\u003c01:23,  3.27it/s]\n"}
+,{"stream_name":"stdout","time":5109.994836916,"data":"[GPU1|JUDGE1] Loading weights:  53%|█████▎    | 306/579 [01:03\u003c01:23,  3.27it/s]\n"}
+,{"stream_name":"stdout","time":5110.23603369,"data":"[GPU1|JUDGE1] Loading weights:  54%|█████▎    | 310/579 [01:04\u003c00:52,  5.16it/s]\n"}
+,{"stream_name":"stdout","time":5110.237016566,"data":"[GPU0|JUDGE1] Loading weights:  54%|█████▎    | 310/579 [01:04\u003c00:52,  5.16it/s]\n"}
+,{"stream_name":"stdout","time":5110.945275552,"data":"[GPU1|JUDGE1] Loading weights:  54%|█████▍    | 312/579 [01:04\u003c00:46,  5.69it/s]\n"}
+,{"stream_name":"stdout","time":5110.946247624,"data":"[GPU0|JUDGE1] Loading weights:  54%|█████▍    | 312/579 [01:04\u003c00:46,  5.69it/s]\n"}
+,{"stream_name":"stdout","time":5111.616741786,"data":"[GPU1|JUDGE1] Loading weights:  55%|█████▍    | 316/579 [01:05\u003c00:46,  5.67it/s]\n"}
+,{"stream_name":"stdout","time":5111.617837616,"data":"[GPU0|JUDGE1] Loading weights:  55%|█████▍    | 316/579 [01:05\u003c00:46,  5.67it/s]\n"}
+,{"stream_name":"stdout","time":5112.224058636,"data":"[GPU0|JUDGE1] Loading weights:  55%|█████▍    | 317/579 [01:05\u003c01:02,  4.22it/s]\n"}
+,{"stream_name":"stdout","time":5112.225179226,"data":"[GPU1|JUDGE1] Loading weights:  55%|█████▍    | 317/579 [01:05\u003c01:01,  4.23it/s]\n"}
+,{"stream_name":"stdout","time":5112.513427266,"data":"[GPU1|JUDGE1] Loading weights:  55%|█████▍    | 318/579 [01:06\u003c01:18,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5112.514505066,"data":"[GPU0|JUDGE1] Loading weights:  55%|█████▍    | 318/579 [01:06\u003c01:18,  3.34it/s]\n"}
+,{"stream_name":"stdout","time":5112.766811692,"data":"[GPU0|JUDGE1] Loading weights:  56%|█████▌    | 322/579 [01:06\u003c00:49,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5112.767818158,"data":"[GPU1|JUDGE1] Loading weights:  56%|█████▌    | 322/579 [01:06\u003c00:49,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5113.461746273,"data":"[GPU1|JUDGE1] Loading weights:  56%|█████▌    | 324/579 [01:06\u003c00:44,  5.69it/s]\n"}
+,{"stream_name":"stdout","time":5113.463907468,"data":"[GPU0|JUDGE1] Loading weights:  56%|█████▌    | 324/579 [01:06\u003c00:44,  5.69it/s]\n"}
+,{"stream_name":"stdout","time":5114.083343993,"data":"[GPU1|JUDGE1] Loading weights:  57%|█████▋    | 328/579 [01:07\u003c00:43,  5.72it/s]\n"}
+,{"stream_name":"stdout","time":5114.084571757,"data":"[GPU0|JUDGE1] Loading weights:  57%|█████▋    | 328/579 [01:07\u003c00:43,  5.71it/s]\n"}
+,{"stream_name":"stdout","time":5114.741265076,"data":"[GPU0|JUDGE1] Loading weights:  57%|█████▋    | 329/579 [01:08\u003c00:58,  4.29it/s]\n"}
+,{"stream_name":"stdout","time":5114.742156938,"data":"[GPU1|JUDGE1] Loading weights:  57%|█████▋    | 329/579 [01:08\u003c00:58,  4.29it/s]\n"}
+,{"stream_name":"stdout","time":5115.033051748,"data":"[GPU0|JUDGE1] Loading weights:  57%|█████▋    | 330/579 [01:08\u003c01:14,  3.34it/s]\n"}
+,{"stream_name":"stdout","time":5115.033985722,"data":"[GPU1|JUDGE1] Loading weights:  57%|█████▋    | 330/579 [01:08\u003c01:14,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5115.281938252,"data":"[GPU1|JUDGE1] Loading weights:  58%|█████▊    | 334/579 [01:09\u003c00:47,  5.19it/s]\n"}
+,{"stream_name":"stdout","time":5115.28376346,"data":"[GPU0|JUDGE1] Loading weights:  58%|█████▊    | 334/579 [01:09\u003c00:47,  5.20it/s]\n"}
+,{"stream_name":"stdout","time":5115.996104377,"data":"[GPU1|JUDGE1] Loading weights:  58%|█████▊    | 336/579 [01:09\u003c00:42,  5.71it/s]\n"}
+,{"stream_name":"stdout","time":5115.996152084,"data":"[GPU0|JUDGE1] Loading weights:  58%|█████▊    | 336/579 [01:09\u003c00:42,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":5116.640148212,"data":"[GPU0|JUDGE1] Loading weights:  59%|█████▊    | 340/579 [01:10\u003c00:42,  5.66it/s]\n"}
+,{"stream_name":"stdout","time":5116.641025725,"data":"[GPU1|JUDGE1] Loading weights:  59%|█████▊    | 340/579 [01:10\u003c00:42,  5.66it/s]\n"}
+,{"stream_name":"stdout","time":5117.312999415,"data":"[GPU0|JUDGE1] Loading weights:  59%|█████▉    | 341/579 [01:10\u003c00:56,  4.21it/s]\n"}
+,{"stream_name":"stdout","time":5117.313032812,"data":"[GPU1|JUDGE1] Loading weights:  59%|█████▉    | 341/579 [01:10\u003c00:56,  4.21it/s]\n"}
+,{"stream_name":"stdout","time":5117.620908392,"data":"[GPU0|JUDGE1] Loading weights:  59%|█████▉    | 342/579 [01:11\u003c01:12,  3.27it/s]\n"}
+,{"stream_name":"stdout","time":5117.620943512,"data":"[GPU1|JUDGE1] Loading weights:  59%|█████▉    | 342/579 [01:11\u003c01:12,  3.27it/s]\n"}
+,{"stream_name":"stdout","time":5117.878210702,"data":"[GPU1|JUDGE1] Loading weights:  60%|█████▉    | 346/579 [01:11\u003c00:46,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5117.879056995,"data":"[GPU0|JUDGE1] Loading weights:  60%|█████▉    | 346/579 [01:11\u003c00:46,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5118.571745548,"data":"[GPU1|JUDGE1] Loading weights:  60%|██████    | 348/579 [01:11\u003c00:41,  5.55it/s]\n"}
+,{"stream_name":"stdout","time":5118.573888719,"data":"[GPU0|JUDGE1] Loading weights:  60%|██████    | 348/579 [01:11\u003c00:41,  5.54it/s]\n"}
+,{"stream_name":"stdout","time":5119.237437857,"data":"[GPU0|JUDGE1] Loading weights:  61%|██████    | 352/579 [01:12\u003c00:40,  5.63it/s]\n"}
+,{"stream_name":"stdout","time":5119.238600842,"data":"[GPU1|JUDGE1] Loading weights:  61%|██████    | 352/579 [01:12\u003c00:40,  5.64it/s]\n"}
+,{"stream_name":"stdout","time":5119.888443018,"data":"[GPU1|JUDGE1] Loading weights:  61%|██████    | 353/579 [01:13\u003c00:54,  4.15it/s]\n"}
+,{"stream_name":"stdout","time":5119.888477458,"data":"[GPU0|JUDGE1] Loading weights:  61%|██████    | 353/579 [01:13\u003c00:54,  4.15it/s]\n"}
+,{"stream_name":"stdout","time":5120.194107037,"data":"[GPU0|JUDGE1] Loading weights:  61%|██████    | 354/579 [01:13\u003c01:08,  3.28it/s]\n"}
+,{"stream_name":"stdout","time":5120.194997181,"data":"[GPU1|JUDGE1] Loading weights:  61%|██████    | 354/579 [01:13\u003c01:08,  3.28it/s]\n"}
+,{"stream_name":"stdout","time":5120.417959685,"data":"[GPU0|JUDGE1] Loading weights:  62%|██████▏   | 358/579 [01:14\u003c00:43,  5.07it/s]\n"}
+,{"stream_name":"stdout","time":5120.422562394,"data":"[GPU1|JUDGE1] Loading weights:  62%|██████▏   | 358/579 [01:14\u003c00:43,  5.07it/s]\n"}
+,{"stream_name":"stdout","time":5121.076206036,"data":"[GPU0|JUDGE1] Loading weights:  62%|██████▏   | 360/579 [01:14\u003c00:38,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":5121.077451943,"data":"[GPU1|JUDGE1] Loading weights:  62%|██████▏   | 360/579 [01:14\u003c00:38,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":5121.751766355,"data":"[GPU0|JUDGE1] Loading weights:  63%|██████▎   | 364/579 [01:15\u003c00:36,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5121.754054189,"data":"[GPU1|JUDGE1] Loading weights:  63%|██████▎   | 364/579 [01:15\u003c00:36,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5122.408261811,"data":"[GPU1|JUDGE1] Loading weights:  63%|██████▎   | 365/579 [01:15\u003c00:50,  4.23it/s]\n"}
+,{"stream_name":"stdout","time":5122.409152463,"data":"[GPU0|JUDGE1] Loading weights:  63%|██████▎   | 365/579 [01:15\u003c00:50,  4.23it/s]\n"}
+,{"stream_name":"stdout","time":5122.730583267,"data":"[GPU1|JUDGE1] Loading weights:  63%|██████▎   | 366/579 [01:16\u003c01:04,  3.31it/s]\n"}
+,{"stream_name":"stdout","time":5122.730627688,"data":"[GPU0|JUDGE1] Loading weights:  63%|██████▎   | 366/579 [01:16\u003c01:04,  3.30it/s]\n"}
+,{"stream_name":"stdout","time":5122.992910895,"data":"[GPU0|JUDGE1] Loading weights:  64%|██████▍   | 370/579 [01:16\u003c00:41,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5122.995751582,"data":"[GPU1|JUDGE1] Loading weights:  64%|██████▍   | 370/579 [01:16\u003c00:41,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5123.712998274,"data":"[GPU1|JUDGE1] Loading weights:  64%|██████▍   | 372/579 [01:17\u003c00:37,  5.52it/s]\n"}
+,{"stream_name":"stdout","time":5123.713092237,"data":"[GPU0|JUDGE1] Loading weights:  64%|██████▍   | 372/579 [01:17\u003c00:37,  5.53it/s]\n"}
+,{"stream_name":"stdout","time":5124.37786048,"data":"[GPU1|JUDGE1] Loading weights:  65%|██████▍   | 376/579 [01:17\u003c00:36,  5.54it/s]\n"}
+,{"stream_name":"stdout","time":5124.377896215,"data":"[GPU0|JUDGE1] Loading weights:  65%|██████▍   | 376/579 [01:17\u003c00:36,  5.54it/s]\n"}
+,{"stream_name":"stdout","time":5124.965626212,"data":"[GPU1|JUDGE1] Loading weights:  65%|██████▌   | 377/579 [01:18\u003c00:49,  4.11it/s]\n"}
+,{"stream_name":"stdout","time":5124.966591405,"data":"[GPU0|JUDGE1] Loading weights:  65%|██████▌   | 377/579 [01:18\u003c00:49,  4.11it/s]\n"}
+,{"stream_name":"stdout","time":5125.253529163,"data":"[GPU1|JUDGE1] Loading weights:  65%|██████▌   | 378/579 [01:19\u003c00:59,  3.36it/s]\n"}
+,{"stream_name":"stdout","time":5125.254675512,"data":"[GPU0|JUDGE1] Loading weights:  65%|██████▌   | 378/579 [01:19\u003c00:59,  3.36it/s]\n"}
+,{"stream_name":"stdout","time":5125.499214242,"data":"[GPU0|JUDGE1] Loading weights:  66%|██████▌   | 382/579 [01:19\u003c00:37,  5.24it/s]\n"}
+,{"stream_name":"stdout","time":5125.499249599,"data":"[GPU1|JUDGE1] Loading weights:  66%|██████▌   | 382/579 [01:19\u003c00:37,  5.24it/s]\n"}
+,{"stream_name":"stdout","time":5126.178230167,"data":"[GPU0|JUDGE1] Loading weights:  66%|██████▋   | 384/579 [01:19\u003c00:33,  5.76it/s]\n"}
+,{"stream_name":"stdout","time":5126.179050663,"data":"[GPU1|JUDGE1] Loading weights:  66%|██████▋   | 384/579 [01:19\u003c00:33,  5.76it/s]\n"}
+,{"stream_name":"stdout","time":5126.814655553,"data":"[GPU0|JUDGE1] Loading weights:  67%|██████▋   | 388/579 [01:20\u003c00:32,  5.81it/s]\n"}
+,{"stream_name":"stdout","time":5126.815620503,"data":"[GPU1|JUDGE1] Loading weights:  67%|██████▋   | 388/579 [01:20\u003c00:32,  5.81it/s]\n"}
+,{"stream_name":"stdout","time":5127.46121733,"data":"[GPU1|JUDGE1] Loading weights:  67%|██████▋   | 389/579 [01:20\u003c00:44,  4.30it/s]\n"}
+,{"stream_name":"stdout","time":5127.462066414,"data":"[GPU0|JUDGE1] Loading weights:  67%|██████▋   | 389/579 [01:20\u003c00:44,  4.30it/s]\n"}
+,{"stream_name":"stdout","time":5127.745674441,"data":"[GPU1|JUDGE1] Loading weights:  67%|██████▋   | 390/579 [01:21\u003c00:56,  3.36it/s]\n"}
+,{"stream_name":"stdout","time":5127.746842688,"data":"[GPU0|JUDGE1] Loading weights:  67%|██████▋   | 390/579 [01:21\u003c00:56,  3.36it/s]\n"}
+,{"stream_name":"stdout","time":5127.984604656,"data":"[GPU1|JUDGE1] Loading weights:  68%|██████▊   | 394/579 [01:21\u003c00:35,  5.25it/s]\n"}
+,{"stream_name":"stdout","time":5127.985726783,"data":"[GPU0|JUDGE1] Loading weights:  68%|██████▊   | 394/579 [01:21\u003c00:35,  5.25it/s]\n"}
+,{"stream_name":"stdout","time":5128.725171164,"data":"[GPU0|JUDGE1] Loading weights:  68%|██████▊   | 396/579 [01:22\u003c00:31,  5.79it/s]\n"}
+,{"stream_name":"stdout","time":5128.726248732,"data":"[GPU1|JUDGE1] Loading weights:  68%|██████▊   | 396/579 [01:22\u003c00:31,  5.79it/s]\n"}
+,{"stream_name":"stdout","time":5129.398636513,"data":"[GPU1|JUDGE1] Loading weights:  69%|██████▉   | 400/579 [01:22\u003c00:31,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5129.399880351,"data":"[GPU0|JUDGE1] Loading weights:  69%|██████▉   | 400/579 [01:22\u003c00:31,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5130.067822767,"data":"[GPU1|JUDGE1] Loading weights:  69%|██████▉   | 401/579 [01:23\u003c00:43,  4.13it/s]\n"}
+,{"stream_name":"stdout","time":5130.078135117,"data":"[GPU0|JUDGE1] Loading weights:  69%|██████▉   | 401/579 [01:23\u003c00:43,  4.12it/s]\n"}
+,{"stream_name":"stdout","time":5130.350878884,"data":"[GPU0|JUDGE1] Loading weights:  69%|██████▉   | 402/579 [01:24\u003c00:55,  3.22it/s]\n"}
+,{"stream_name":"stdout","time":5130.351823092,"data":"[GPU1|JUDGE1] Loading weights:  69%|██████▉   | 402/579 [01:24\u003c00:54,  3.23it/s]\n"}
+,{"stream_name":"stdout","time":5130.58822189,"data":"[GPU0|JUDGE1] Loading weights:  70%|███████   | 406/579 [01:24\u003c00:33,  5.10it/s]\n"}
+,{"stream_name":"stdout","time":5130.588255454,"data":"[GPU1|JUDGE1] Loading weights:  70%|███████   | 406/579 [01:24\u003c00:34,  5.09it/s]\n"}
+,{"stream_name":"stdout","time":5131.269084908,"data":"[GPU0|JUDGE1] Loading weights:  70%|███████   | 408/579 [01:24\u003c00:30,  5.66it/s]\n"}
+,{"stream_name":"stdout","time":5131.270267353,"data":"[GPU1|JUDGE1] Loading weights:  70%|███████   | 408/579 [01:24\u003c00:30,  5.65it/s]\n"}
+,{"stream_name":"stdout","time":5131.915069407,"data":"[GPU0|JUDGE1] Loading weights:  71%|███████   | 412/579 [01:25\u003c00:29,  5.75it/s]\n"}
+,{"stream_name":"stdout","time":5131.920536886,"data":"[GPU1|JUDGE1] Loading weights:  71%|███████   | 412/579 [01:25\u003c00:29,  5.74it/s]\n"}
+,{"stream_name":"stdout","time":5132.593783001,"data":"[GPU0|JUDGE1] Loading weights:  71%|███████▏  | 413/579 [01:26\u003c00:39,  4.25it/s]\n"}
+,{"stream_name":"stdout","time":5132.594802531,"data":"[GPU1|JUDGE1] Loading weights:  71%|███████▏  | 413/579 [01:26\u003c00:39,  4.23it/s]\n"}
+,{"stream_name":"stdout","time":5132.89108578,"data":"[GPU0|JUDGE1] Loading weights:  72%|███████▏  | 414/579 [01:26\u003c00:50,  3.28it/s]\n"}
+,{"stream_name":"stdout","time":5132.893411095,"data":"[GPU1|JUDGE1] Loading weights:  72%|███████▏  | 414/579 [01:26\u003c00:50,  3.28it/s]\n"}
+,{"stream_name":"stdout","time":5133.137675743,"data":"[GPU1|JUDGE1] Loading weights:  72%|███████▏  | 418/579 [01:26\u003c00:31,  5.10it/s]\n"}
+,{"stream_name":"stdout","time":5133.138875498,"data":"[GPU0|JUDGE1] Loading weights:  72%|███████▏  | 418/579 [01:26\u003c00:31,  5.10it/s]\n"}
+,{"stream_name":"stdout","time":5133.790722864,"data":"[GPU0|JUDGE1] Loading weights:  73%|███████▎  | 420/579 [01:27\u003c00:28,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5133.790762813,"data":"[GPU1|JUDGE1] Loading weights:  73%|███████▎  | 420/579 [01:27\u003c00:28,  5.64it/s]\n"}
+,{"stream_name":"stdout","time":5134.451284404,"data":"[GPU0|JUDGE1] Loading weights:  73%|███████▎  | 424/579 [01:27\u003c00:26,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5134.452546895,"data":"[GPU1|JUDGE1] Loading weights:  73%|███████▎  | 424/579 [01:27\u003c00:26,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5135.139947239,"data":"[GPU1|JUDGE1] Loading weights:  73%|███████▎  | 425/579 [01:28\u003c00:36,  4.25it/s]\n"}
+,{"stream_name":"stdout","time":5135.141250801,"data":"[GPU0|JUDGE1] Loading weights:  73%|███████▎  | 425/579 [01:28\u003c00:36,  4.25it/s]\n"}
+,{"stream_name":"stdout","time":5135.44366319,"data":"[GPU0|JUDGE1] Loading weights:  74%|███████▎  | 426/579 [01:29\u003c00:46,  3.26it/s]\n"}
+,{"stream_name":"stdout","time":5135.444704338,"data":"[GPU1|JUDGE1] Loading weights:  74%|███████▎  | 426/579 [01:29\u003c00:46,  3.27it/s]\n"}
+,{"stream_name":"stdout","time":5135.686644251,"data":"[GPU0|JUDGE1] Loading weights:  74%|███████▍  | 430/579 [01:29\u003c00:29,  5.07it/s]\n"}
+,{"stream_name":"stdout","time":5135.687934334,"data":"[GPU1|JUDGE1] Loading weights:  74%|███████▍  | 430/579 [01:29\u003c00:29,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5136.411063979,"data":"[GPU0|JUDGE1] Loading weights:  75%|███████▍  | 432/579 [01:29\u003c00:26,  5.61it/s]\n"}
+,{"stream_name":"stdout","time":5136.411117341,"data":"[GPU1|JUDGE1] Loading weights:  75%|███████▍  | 432/579 [01:29\u003c00:26,  5.61it/s]\n"}
+,{"stream_name":"stdout","time":5137.086566234,"data":"[GPU1|JUDGE1] Loading weights:  75%|███████▌  | 436/579 [01:30\u003c00:25,  5.57it/s]\n"}
+,{"stream_name":"stdout","time":5137.086599606,"data":"[GPU0|JUDGE1] Loading weights:  75%|███████▌  | 436/579 [01:30\u003c00:25,  5.57it/s]\n"}
+,{"stream_name":"stdout","time":5137.774436564,"data":"[GPU1|JUDGE1] Loading weights:  75%|███████▌  | 437/579 [01:31\u003c00:34,  4.10it/s]\n"}
+,{"stream_name":"stdout","time":5137.775527992,"data":"[GPU0|JUDGE1] Loading weights:  75%|███████▌  | 437/579 [01:31\u003c00:34,  4.10it/s]\n"}
+,{"stream_name":"stdout","time":5138.082922176,"data":"[GPU1|JUDGE1] Loading weights:  76%|███████▌  | 438/579 [01:31\u003c00:44,  3.19it/s]\n"}
+,{"stream_name":"stdout","time":5138.082956024,"data":"[GPU0|JUDGE1] Loading weights:  76%|███████▌  | 438/579 [01:31\u003c00:44,  3.19it/s]\n"}
+,{"stream_name":"stdout","time":5138.334706617,"data":"[GPU1|JUDGE1] Loading weights:  76%|███████▋  | 442/579 [01:32\u003c00:27,  4.95it/s]\n"}
+,{"stream_name":"stdout","time":5138.334752498,"data":"[GPU0|JUDGE1] Loading weights:  76%|███████▋  | 442/579 [01:32\u003c00:27,  4.95it/s]\n"}
+,{"stream_name":"stdout","time":5139.055825267,"data":"[GPU1|JUDGE1] Loading weights:  77%|███████▋  | 444/579 [01:32\u003c00:24,  5.47it/s]\n"}
+,{"stream_name":"stdout","time":5139.055859329,"data":"[GPU0|JUDGE1] Loading weights:  77%|███████▋  | 444/579 [01:32\u003c00:24,  5.47it/s]\n"}
+,{"stream_name":"stdout","time":5139.743631392,"data":"[GPU1|JUDGE1] Loading weights:  77%|███████▋  | 448/579 [01:33\u003c00:23,  5.50it/s]\n"}
+,{"stream_name":"stdout","time":5139.744838344,"data":"[GPU0|JUDGE1] Loading weights:  77%|███████▋  | 448/579 [01:33\u003c00:23,  5.50it/s]\n"}
+,{"stream_name":"stdout","time":5140.346983661,"data":"[GPU1|JUDGE1] Loading weights:  78%|███████▊  | 449/579 [01:33\u003c00:32,  4.04it/s]\n"}
+,{"stream_name":"stdout","time":5140.347019131,"data":"[GPU0|JUDGE1] Loading weights:  78%|███████▊  | 449/579 [01:33\u003c00:32,  4.04it/s]\n"}
+,{"stream_name":"stdout","time":5140.668518794,"data":"[GPU0|JUDGE1] Loading weights:  78%|███████▊  | 450/579 [01:34\u003c00:39,  3.30it/s]\n"}
+,{"stream_name":"stdout","time":5140.669456251,"data":"[GPU1|JUDGE1] Loading weights:  78%|███████▊  | 450/579 [01:34\u003c00:39,  3.30it/s]\n"}
+,{"stream_name":"stdout","time":5140.943925107,"data":"[GPU0|JUDGE1] Loading weights:  78%|███████▊  | 454/579 [01:34\u003c00:24,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":5140.947566136,"data":"[GPU1|JUDGE1] Loading weights:  78%|███████▊  | 454/579 [01:34\u003c00:24,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":5141.739862667,"data":"[GPU1|JUDGE1] Loading weights:  79%|███████▉  | 456/579 [01:35\u003c00:22,  5.46it/s]\n"}
+,{"stream_name":"stdout","time":5141.741668652,"data":"[GPU0|JUDGE1] Loading weights:  79%|███████▉  | 456/579 [01:35\u003c00:22,  5.47it/s]\n"}
+,{"stream_name":"stdout","time":5142.333913901,"data":"[GPU1|JUDGE1] Loading weights:  79%|███████▉  | 460/579 [01:35\u003c00:21,  5.41it/s]\n"}
+,{"stream_name":"stdout","time":5142.336344783,"data":"[GPU0|JUDGE1] Loading weights:  79%|███████▉  | 460/579 [01:35\u003c00:22,  5.40it/s]\n"}
+,{"stream_name":"stdout","time":5143.006598829,"data":"[GPU0|JUDGE1] Loading weights:  80%|███████▉  | 461/579 [01:36\u003c00:28,  4.10it/s]\n"}
+,{"stream_name":"stdout","time":5143.006638223,"data":"[GPU1|JUDGE1] Loading weights:  80%|███████▉  | 461/579 [01:36\u003c00:28,  4.10it/s]\n"}
+,{"stream_name":"stdout","time":5143.301934593,"data":"[GPU1|JUDGE1] Loading weights:  80%|███████▉  | 462/579 [01:37\u003c00:36,  3.22it/s]\n"}
+,{"stream_name":"stdout","time":5143.302849737,"data":"[GPU0|JUDGE1] Loading weights:  80%|███████▉  | 462/579 [01:37\u003c00:36,  3.22it/s]\n"}
+,{"stream_name":"stdout","time":5143.5721305,"data":"[GPU1|JUDGE1] Loading weights:  80%|████████  | 466/579 [01:37\u003c00:22,  5.03it/s]\n"}
+,{"stream_name":"stdout","time":5143.573251721,"data":"[GPU0|JUDGE1] Loading weights:  80%|████████  | 466/579 [01:37\u003c00:22,  5.03it/s]\n"}
+,{"stream_name":"stdout","time":5144.308310271,"data":"[GPU1|JUDGE1] Loading weights:  81%|████████  | 468/579 [01:37\u003c00:20,  5.47it/s]\n"}
+,{"stream_name":"stdout","time":5144.309892542,"data":"[GPU0|JUDGE1] Loading weights:  81%|████████  | 468/579 [01:37\u003c00:20,  5.47it/s]\n"}
+,{"stream_name":"stdout","time":5144.976071241,"data":"[GPU1|JUDGE1] Loading weights:  82%|████████▏ | 472/579 [01:38\u003c00:19,  5.46it/s]\n"}
+,{"stream_name":"stdout","time":5144.977237568,"data":"[GPU0|JUDGE1] Loading weights:  82%|████████▏ | 472/579 [01:38\u003c00:19,  5.45it/s]\n"}
+,{"stream_name":"stdout","time":5145.635659703,"data":"[GPU0|JUDGE1] Loading weights:  82%|████████▏ | 473/579 [01:39\u003c00:26,  4.06it/s]\n"}
+,{"stream_name":"stdout","time":5145.636610915,"data":"[GPU1|JUDGE1] Loading weights:  82%|████████▏ | 473/579 [01:39\u003c00:26,  4.06it/s]\n"}
+,{"stream_name":"stdout","time":5145.920396336,"data":"[GPU1|JUDGE1] Loading weights:  82%|████████▏ | 474/579 [01:39\u003c00:32,  3.21it/s]\n"}
+,{"stream_name":"stdout","time":5145.922726079,"data":"[GPU0|JUDGE1] Loading weights:  82%|████████▏ | 474/579 [01:39\u003c00:32,  3.22it/s]\n"}
+,{"stream_name":"stdout","time":5146.138433113,"data":"[GPU0|JUDGE1] Loading weights:  83%|████████▎ | 478/579 [01:40\u003c00:20,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":5146.139479622,"data":"[GPU1|JUDGE1] Loading weights:  83%|████████▎ | 478/579 [01:40\u003c00:19,  5.06it/s]\n"}
+,{"stream_name":"stdout","time":5146.864092423,"data":"[GPU0|JUDGE1] Loading weights:  83%|████████▎ | 480/579 [01:40\u003c00:17,  5.71it/s]\n"}
+,{"stream_name":"stdout","time":5146.864142078,"data":"[GPU1|JUDGE1] Loading weights:  83%|████████▎ | 480/579 [01:40\u003c00:17,  5.70it/s]\n"}
+,{"stream_name":"stdout","time":5147.504692808,"data":"[GPU1|JUDGE1] Loading weights:  84%|████████▎ | 484/579 [01:40\u003c00:16,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5147.506599867,"data":"[GPU0|JUDGE1] Loading weights:  84%|████████▎ | 484/579 [01:40\u003c00:16,  5.62it/s]\n"}
+,{"stream_name":"stdout","time":5148.137501042,"data":"[GPU1|JUDGE1] Loading weights:  84%|████████▍ | 485/579 [01:41\u003c00:22,  4.20it/s]\n"}
+,{"stream_name":"stdout","time":5148.138832623,"data":"[GPU0|JUDGE1] Loading weights:  84%|████████▍ | 485/579 [01:41\u003c00:22,  4.20it/s]\n"}
+,{"stream_name":"stdout","time":5148.41287238,"data":"[GPU1|JUDGE1] Loading weights:  84%|████████▍ | 486/579 [01:42\u003c00:27,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5148.412917565,"data":"[GPU0|JUDGE1] Loading weights:  84%|████████▍ | 486/579 [01:42\u003c00:27,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5148.683179638,"data":"[GPU1|JUDGE1] Loading weights:  85%|████████▍ | 490/579 [01:42\u003c00:16,  5.24it/s]\n"}
+,{"stream_name":"stdout","time":5148.683214484,"data":"[GPU0|JUDGE1] Loading weights:  85%|████████▍ | 490/579 [01:42\u003c00:16,  5.24it/s]\n"}
+,{"stream_name":"stdout","time":5149.3829939,"data":"[GPU0|JUDGE1] Loading weights:  85%|████████▍ | 492/579 [01:42\u003c00:15,  5.66it/s]\n"}
+,{"stream_name":"stdout","time":5149.384941259,"data":"[GPU1|JUDGE1] Loading weights:  85%|████████▍ | 492/579 [01:42\u003c00:15,  5.66it/s]\n"}
+,{"stream_name":"stdout","time":5149.99189137,"data":"[GPU1|JUDGE1] Loading weights:  86%|████████▌ | 496/579 [01:43\u003c00:14,  5.67it/s]\n"}
+,{"stream_name":"stdout","time":5149.993813385,"data":"[GPU0|JUDGE1] Loading weights:  86%|████████▌ | 496/579 [01:43\u003c00:14,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":5150.673430905,"data":"[GPU0|JUDGE1] Loading weights:  86%|████████▌ | 497/579 [01:44\u003c00:19,  4.30it/s]\n"}
+,{"stream_name":"stdout","time":5150.674273013,"data":"[GPU1|JUDGE1] Loading weights:  86%|████████▌ | 497/579 [01:44\u003c00:19,  4.31it/s]\n"}
+,{"stream_name":"stdout","time":5150.945749243,"data":"[GPU1|JUDGE1] Loading weights:  86%|████████▌ | 498/579 [01:44\u003c00:24,  3.30it/s]\n"}
+,{"stream_name":"stdout","time":5150.946707662,"data":"[GPU0|JUDGE1] Loading weights:  86%|████████▌ | 498/579 [01:44\u003c00:24,  3.31it/s]\n"}
+,{"stream_name":"stdout","time":5151.171157969,"data":"[GPU1|JUDGE1] Loading weights:  87%|████████▋ | 502/579 [01:45\u003c00:14,  5.22it/s]\n"}
+,{"stream_name":"stdout","time":5151.172155796,"data":"[GPU0|JUDGE1] Loading weights:  87%|████████▋ | 502/579 [01:45\u003c00:14,  5.21it/s]\n"}
+,{"stream_name":"stdout","time":5151.896195291,"data":"[GPU0|JUDGE1] Loading weights:  87%|████████▋ | 504/579 [01:45\u003c00:12,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5151.898105594,"data":"[GPU1|JUDGE1] Loading weights:  87%|████████▋ | 504/579 [01:45\u003c00:12,  5.83it/s]\n"}
+,{"stream_name":"stdout","time":5152.578026185,"data":"[GPU1|JUDGE1] Loading weights:  88%|████████▊ | 508/579 [01:45\u003c00:12,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":5152.579010495,"data":"[GPU0|JUDGE1] Loading weights:  88%|████████▊ | 508/579 [01:45\u003c00:12,  5.69it/s]\n"}
+,{"stream_name":"stdout","time":5153.166878833,"data":"[GPU0|JUDGE1] Loading weights:  88%|████████▊ | 509/579 [01:46\u003c00:16,  4.13it/s]\n"}
+,{"stream_name":"stdout","time":5153.16793807,"data":"[GPU1|JUDGE1] Loading weights:  88%|████████▊ | 509/579 [01:46\u003c00:16,  4.14it/s]\n"}
+,{"stream_name":"stdout","time":5153.451374341,"data":"[GPU1|JUDGE1] Loading weights:  88%|████████▊ | 510/579 [01:47\u003c00:20,  3.38it/s]\n"}
+,{"stream_name":"stdout","time":5153.453656215,"data":"[GPU0|JUDGE1] Loading weights:  88%|████████▊ | 510/579 [01:47\u003c00:20,  3.38it/s]\n"}
+,{"stream_name":"stdout","time":5153.681918314,"data":"[GPU1|JUDGE1] Loading weights:  89%|████████▉ | 514/579 [01:47\u003c00:12,  5.27it/s]\n"}
+,{"stream_name":"stdout","time":5153.682821203,"data":"[GPU0|JUDGE1] Loading weights:  89%|████████▉ | 514/579 [01:47\u003c00:12,  5.27it/s]\n"}
+,{"stream_name":"stdout","time":5154.330272994,"data":"[GPU0|JUDGE1] Loading weights:  89%|████████▉ | 516/579 [01:47\u003c00:10,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5154.331351804,"data":"[GPU1|JUDGE1] Loading weights:  89%|████████▉ | 516/579 [01:47\u003c00:10,  5.85it/s]\n"}
+,{"stream_name":"stdout","time":5154.991453663,"data":"[GPU0|JUDGE1] Loading weights:  90%|████████▉ | 520/579 [01:48\u003c00:09,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":5154.992675093,"data":"[GPU1|JUDGE1] Loading weights:  90%|████████▉ | 520/579 [01:48\u003c00:09,  5.98it/s]\n"}
+,{"stream_name":"stdout","time":5155.629604298,"data":"[GPU1|JUDGE1] Loading weights:  90%|████████▉ | 521/579 [01:49\u003c00:13,  4.32it/s]\n"}
+,{"stream_name":"stdout","time":5155.630705693,"data":"[GPU0|JUDGE1] Loading weights:  90%|████████▉ | 521/579 [01:49\u003c00:13,  4.32it/s]\n"}
+,{"stream_name":"stdout","time":5155.92116037,"data":"[GPU0|JUDGE1] Loading weights:  90%|█████████ | 522/579 [01:49\u003c00:16,  3.38it/s]\n"}
+,{"stream_name":"stdout","time":5155.924033453,"data":"[GPU1|JUDGE1] Loading weights:  90%|█████████ | 522/579 [01:49\u003c00:16,  3.39it/s]\n"}
+,{"stream_name":"stdout","time":5156.189853503,"data":"[GPU0|JUDGE1] Loading weights:  91%|█████████ | 526/579 [01:50\u003c00:10,  5.26it/s]\n"}
+,{"stream_name":"stdout","time":5156.190810011,"data":"[GPU1|JUDGE1] Loading weights:  91%|█████████ | 526/579 [01:50\u003c00:10,  5.25it/s]\n"}
+,{"stream_name":"stdout","time":5156.881779307,"data":"[GPU1|JUDGE1] Loading weights:  91%|█████████ | 528/579 [01:50\u003c00:08,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":5156.882893846,"data":"[GPU0|JUDGE1] Loading weights:  91%|█████████ | 528/579 [01:50\u003c00:08,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":5157.489426351,"data":"[GPU1|JUDGE1] Loading weights:  92%|█████████▏| 532/579 [01:50\u003c00:08,  5.72it/s]\n"}
+,{"stream_name":"stdout","time":5157.490552995,"data":"[GPU0|JUDGE1] Loading weights:  92%|█████████▏| 532/579 [01:50\u003c00:08,  5.72it/s]\n"}
+,{"stream_name":"stdout","time":5158.117021575,"data":"[GPU1|JUDGE1] Loading weights:  92%|█████████▏| 533/579 [01:51\u003c00:10,  4.33it/s]\n"}
+,{"stream_name":"stdout","time":5158.118924119,"data":"[GPU0|JUDGE1] Loading weights:  92%|█████████▏| 533/579 [01:51\u003c00:10,  4.33it/s]\n"}
+,{"stream_name":"stdout","time":5158.395382206,"data":"[GPU1|JUDGE1] Loading weights:  92%|█████████▏| 534/579 [01:52\u003c00:13,  3.41it/s]\n"}
+,{"stream_name":"stdout","time":5158.396981297,"data":"[GPU0|JUDGE1] Loading weights:  92%|█████████▏| 534/579 [01:52\u003c00:13,  3.41it/s]\n"}
+,{"stream_name":"stdout","time":5158.628388221,"data":"[GPU1|JUDGE1] Loading weights:  93%|█████████▎| 538/579 [01:52\u003c00:07,  5.33it/s]\n"}
+,{"stream_name":"stdout","time":5158.62842091,"data":"[GPU0|JUDGE1] Loading weights:  93%|█████████▎| 538/579 [01:52\u003c00:07,  5.33it/s]\n"}
+,{"stream_name":"stdout","time":5159.377407507,"data":"[GPU0|JUDGE1] Loading weights:  93%|█████████▎| 540/579 [01:52\u003c00:06,  5.90it/s]\n"}
+,{"stream_name":"stdout","time":5159.379743157,"data":"[GPU1|JUDGE1] Loading weights:  93%|█████████▎| 540/579 [01:52\u003c00:06,  5.90it/s]\n"}
+,{"stream_name":"stdout","time":5160.023642852,"data":"[GPU1|JUDGE1] Loading weights:  94%|█████████▍| 544/579 [01:53\u003c00:06,  5.64it/s]\n"}
+,{"stream_name":"stdout","time":5160.02480749,"data":"[GPU0|JUDGE1] Loading weights:  94%|█████████▍| 544/579 [01:53\u003c00:06,  5.65it/s]\n"}
+,{"stream_name":"stdout","time":5160.686071056,"data":"[GPU0|JUDGE1] Loading weights:  94%|█████████▍| 545/579 [01:54\u003c00:08,  4.20it/s]\n"}
+,{"stream_name":"stdout","time":5160.686132376,"data":"[GPU1|JUDGE1] Loading weights:  94%|█████████▍| 545/579 [01:54\u003c00:08,  4.20it/s]\n"}
+,{"stream_name":"stdout","time":5160.991382897,"data":"[GPU1|JUDGE1] Loading weights:  94%|█████████▍| 546/579 [01:54\u003c00:10,  3.28it/s]\n"}
+,{"stream_name":"stdout","time":5160.991416785,"data":"[GPU0|JUDGE1] Loading weights:  94%|█████████▍| 546/579 [01:54\u003c00:10,  3.28it/s]\n"}
+,{"stream_name":"stdout","time":5161.24941107,"data":"[GPU0|JUDGE1] Loading weights:  95%|█████████▍| 550/579 [01:55\u003c00:05,  5.08it/s]\n"}
+,{"stream_name":"stdout","time":5161.250928779,"data":"[GPU1|JUDGE1] Loading weights:  95%|█████████▍| 550/579 [01:55\u003c00:05,  5.08it/s]\n"}
+,{"stream_name":"stdout","time":5161.932924803,"data":"[GPU0|JUDGE1] Loading weights:  95%|█████████▌| 552/579 [01:55\u003c00:04,  5.57it/s]\n"}
+,{"stream_name":"stdout","time":5161.933770014,"data":"[GPU1|JUDGE1] Loading weights:  95%|█████████▌| 552/579 [01:55\u003c00:04,  5.56it/s]\n"}
+,{"stream_name":"stdout","time":5162.566890938,"data":"[GPU0|JUDGE1] Loading weights:  96%|█████████▌| 556/579 [01:56\u003c00:04,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":5162.570670523,"data":"[GPU1|JUDGE1] Loading weights:  96%|█████████▌| 556/579 [01:56\u003c00:04,  5.68it/s]\n"}
+,{"stream_name":"stdout","time":5163.242289222,"data":"[GPU1|JUDGE1] Loading weights:  96%|█████████▌| 557/579 [01:56\u003c00:05,  4.24it/s]\n"}
+,{"stream_name":"stdout","time":5163.243585384,"data":"[GPU0|JUDGE1] Loading weights:  96%|█████████▌| 557/579 [01:56\u003c00:05,  4.25it/s]\n"}
+,{"stream_name":"stdout","time":5163.560879779,"data":"[GPU0|JUDGE1] Loading weights:  96%|█████████▋| 558/579 [01:57\u003c00:06,  3.28it/s]\n"}
+,{"stream_name":"stdout","time":5163.562199031,"data":"[GPU1|JUDGE1] Loading weights:  96%|█████████▋| 558/579 [01:57\u003c00:06,  3.29it/s]\n"}
+,{"stream_name":"stdout","time":5163.827955011,"data":"[GPU0|JUDGE1] Loading weights:  97%|█████████▋| 562/579 [01:57\u003c00:03,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":5163.828893541,"data":"[GPU1|JUDGE1] Loading weights:  97%|█████████▋| 562/579 [01:57\u003c00:03,  5.05it/s]\n"}
+,{"stream_name":"stdout","time":5164.543298418,"data":"[GPU0|JUDGE1] Loading weights:  97%|█████████▋| 564/579 [01:57\u003c00:02,  5.50it/s]\n"}
+,{"stream_name":"stdout","time":5164.544443916,"data":"[GPU1|JUDGE1] Loading weights:  97%|█████████▋| 564/579 [01:57\u003c00:02,  5.50it/s]\n"}
+,{"stream_name":"stdout","time":5165.160207266,"data":"[GPU0|JUDGE1] Loading weights:  98%|█████████▊| 568/579 [01:58\u003c00:01,  5.54it/s]\n"}
+,{"stream_name":"stdout","time":5165.160675256,"data":"[GPU1|JUDGE1] Loading weights:  98%|█████████▊| 568/579 [01:58\u003c00:01,  5.54it/s]\n"}
+,{"stream_name":"stdout","time":5165.79584491,"data":"[GPU0|JUDGE1] Loading weights:  98%|█████████▊| 569/579 [01:59\u003c00:02,  4.22it/s]\n"}
+,{"stream_name":"stdout","time":5165.796874319,"data":"[GPU1|JUDGE1] Loading weights:  98%|█████████▊| 569/579 [01:59\u003c00:02,  4.22it/s]\n"}
+,{"stream_name":"stdout","time":5166.075320281,"data":"[GPU0|JUDGE1] Loading weights:  98%|█████████▊| 570/579 [01:59\u003c00:02,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5166.076230721,"data":"[GPU1|JUDGE1] Loading weights:  98%|█████████▊| 570/579 [01:59\u003c00:02,  3.33it/s]\n"}
+,{"stream_name":"stdout","time":5166.309995006,"data":"[GPU1|JUDGE1] Loading weights:  99%|█████████▉| 574/579 [02:00\u003c00:00,  5.23it/s]\n"}
+,{"stream_name":"stdout","time":5166.310863308,"data":"[GPU0|JUDGE1] Loading weights:  99%|█████████▉| 574/579 [02:00\u003c00:00,  5.23it/s]\n"}
+,{"stream_name":"stdout","time":5166.35807803,"data":"[GPU0|JUDGE1] Loading weights:  99%|█████████▉| 576/579 [02:00\u003c00:00,  5.79it/s]\n"}
+,{"stream_name":"stdout","time":5166.358104819,"data":"[GPU1|JUDGE1] Loading weights:  99%|█████████▉| 576/579 [02:00\u003c00:00,  5.80it/s]\n"}
+,{"stream_name":"stdout","time":5166.361708057,"data":"[GPU0|JUDGE1] Loading weights: 100%|██████████| 579/579 [02:00\u003c00:00,  4.81it/s]\n"}
+,{"stream_name":"stdout","time":5166.361729906,"data":"[GPU1|JUDGE1] Loading weights: 100%|██████████| 579/579 [02:00\u003c00:00,  4.81it/s]\n"}
+,{"stream_name":"stdout","time":5166.703434631,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] Model loaded in 140.6s | digits=[16, 17, 18, 19, 20]\n"}
+,{"stream_name":"stdout","time":5166.70346856,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] Model loaded in 140.5s | digits=[16, 17, 18, 19, 20]\n"}
+,{"stream_name":"stdout","time":5339.215213673,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 01/26 (100 prompts, 172.4s = 1.72s/prompt) | done 1/27 | est_rem_2gpu~37.4m\n"}
+,{"stream_name":"stdout","time":5365.59807788,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 00/26 (100 prompts, 198.9s = 1.99s/prompt) | done 2/27 | est_rem_2gpu~41.4m\n"}
+,{"stream_name":"stdout","time":5525.171531489,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 02/26 (100 prompts, 186.0s = 1.86s/prompt) | done 3/27 | est_rem_2gpu~37.2m\n"}
+,{"stream_name":"stdout","time":5574.147020367,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 03/26 (100 prompts, 208.5s = 2.08s/prompt) | done 4/27 | est_rem_2gpu~40.0m\n"}
+,{"stream_name":"stdout","time":5708.220571641,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 04/26 (100 prompts, 183.1s = 1.83s/prompt) | done 5/27 | est_rem_2gpu~33.6m\n"}
+,{"stream_name":"stdout","time":5759.800849735,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 05/26 (100 prompts, 185.6s = 1.86s/prompt) | done 6/27 | est_rem_2gpu~32.5m\n"}
+,{"stream_name":"stdout","time":5897.790218944,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 06/26 (100 prompts, 189.6s = 1.90s/prompt) | done 7/27 | est_rem_2gpu~31.6m\n"}
+,{"stream_name":"stdout","time":5962.007283738,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 07/26 (100 prompts, 202.2s = 2.02s/prompt) | done 8/27 | est_rem_2gpu~32.0m\n"}
+,{"stream_name":"stdout","time":6082.802005838,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 08/26 (100 prompts, 185.0s = 1.85s/prompt) | done 9/27 | est_rem_2gpu~27.8m\n"}
+,{"stream_name":"stdout","time":6145.059242122,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 09/26 (100 prompts, 183.1s = 1.83s/prompt) | done 10/27 | est_rem_2gpu~25.9m\n"}
+,{"stream_name":"stdout","time":6267.64065302,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 10/26 (100 prompts, 184.8s = 1.85s/prompt) | done 11/27 | est_rem_2gpu~24.6m\n"}
+,{"stream_name":"stdout","time":6346.212046224,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 11/26 (100 prompts, 201.2s = 2.01s/prompt) | done 12/27 | est_rem_2gpu~25.1m\n"}
+,{"stream_name":"stdout","time":6455.419161641,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 12/26 (100 prompts, 187.8s = 1.88s/prompt) | done 13/27 | est_rem_2gpu~21.9m\n"}
+,{"stream_name":"stdout","time":6525.098824503,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 13/26 (100 prompts, 178.9s = 1.79s/prompt) | done 14/27 | est_rem_2gpu~19.4m\n"}
+,{"stream_name":"stdout","time":6639.367767009,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 14/26 (100 prompts, 184.0s = 1.84s/prompt) | done 15/27 | est_rem_2gpu~18.4m\n"}
+,{"stream_name":"stdout","time":6731.332757447,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 15/26 (100 prompts, 206.2s = 2.06s/prompt) | done 16/27 | est_rem_2gpu~18.9m\n"}
+,{"stream_name":"stdout","time":6822.984977927,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 16/26 (100 prompts, 183.6s = 1.84s/prompt) | done 17/27 | est_rem_2gpu~15.3m\n"}
+,{"stream_name":"stdout","time":6911.303265148,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 17/26 (100 prompts, 180.0s = 1.80s/prompt) | done 18/27 | est_rem_2gpu~13.5m\n"}
+,{"stream_name":"stdout","time":7014.118301292,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 18/26 (100 prompts, 191.1s = 1.91s/prompt) | done 19/27 | est_rem_2gpu~12.7m\n"}
+,{"stream_name":"stdout","time":7116.634418443,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 19/26 (100 prompts, 205.3s = 2.05s/prompt) | done 20/27 | est_rem_2gpu~12.0m\n"}
+,{"stream_name":"stdout","time":7199.340045767,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 20/26 (100 prompts, 185.3s = 1.85s/prompt) | done 21/27 | est_rem_2gpu~9.3m\n"}
+,{"stream_name":"stdout","time":7313.115843415,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 21/26 (100 prompts, 196.5s = 1.96s/prompt) | done 22/27 | est_rem_2gpu~8.2m\n"}
+,{"stream_name":"stdout","time":7388.113614707,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 22/26 (100 prompts, 188.7s = 1.89s/prompt) | done 23/27 | est_rem_2gpu~6.3m\n"}
+,{"stream_name":"stdout","time":7512.759894124,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 23/26 (100 prompts, 199.6s = 2.00s/prompt) | done 24/27 | est_rem_2gpu~5.0m\n"}
+,{"stream_name":"stdout","time":7573.324394186,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 24/26 (100 prompts, 185.2s = 1.85s/prompt) | done 25/27 | est_rem_2gpu~3.1m\n"}
+,{"stream_name":"stdout","time":7635.909969783,"data":"[GPU1|JUDGE1] [JUDGE judge_p1] shard 26/26 (34 prompts, 62.6s = 1.84s/prompt) | done 26/27 | est_rem_2gpu~0.5m\n"}
+,{"stream_name":"stdout","time":7710.888590928,"data":"[GPU0|JUDGE1] [JUDGE judge_p1] shard 25/26 (100 prompts, 198.1s = 1.98s/prompt) | done 27/27 | est_rem_2gpu~0.0m\n"}
+,{"stream_name":"stdout","time":7712.466221227,"data":"Judge P1 workers: {'GPU0|JUDGE1': 0, 'GPU1|JUDGE1': 0}\n"}
+,{"stream_name":"stdout","time":7715.191406448,"data":"[GATE JUDGE] Seed-0 AUC=0.6163 | FixedT55=0.56140 | threshold=0.750 -\u003e FAIL\n"}
+,{"stream_name":"stdout","time":7715.394336981,"data":"[GATE JUDGE] Seed-0 AUC=0.6163 | FixedT55=0.56140 | threshold=0.750 -\u003e FAIL\n"}
+,{"stream_name":"stdout","time":7717.063516211,"data":"[ASSEMBLE JUDGE] complete_seeds=[0] (2038 OOF + 596 Test) | AUC=0.6163 | FixedT55=0.56140\n"}
+,{"stream_name":"stdout","time":7717.265987764,"data":"[ASSEMBLE JUDGE] complete_seeds=[0] (2038 OOF + 596 Test) | AUC=0.6163 | FixedT55=0.56140\n"}
+,{"stream_name":"stdout","time":7718.713529107,"data":"\n"}
+,{"stream_name":"stdout","time":7718.713572794,"data":"=== STAGE 2: Downloading Qwen/Qwen3-Reranker-4B ===\n"}
+,{"stream_name":"stdout","time":7763.75367201,"data":"\n"}
+,{"stream_name":"stdout","time":7763.753707596,"data":"--- Contrastive Reranker Phase 1 (Seed 0 + Test = 2,634 pairs) ---\n"}
+,{"stream_name":"stdout","time":7781.969284079,"data":"[GPU0|RR1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":7781.974218895,"data":"[GPU1|RR1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":7782.904266492,"data":"[GPU0|RR1] [transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":7782.905870247,"data":"[GPU1|RR1] [transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stdout","time":7784.574869071,"data":"[GPU0|RR1] \n"}
+,{"stream_name":"stdout","time":7784.650982012,"data":"[GPU1|RR1] \n"}
+,{"stream_name":"stdout","time":7786.813767989,"data":"[GPU0|RR1] Loading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":7786.862173381,"data":"[GPU1|RR1] Loading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":7787.068215775,"data":"[GPU1|RR1] Loading weights:   0%|          | 1/398 [00:02\u003c14:40,  2.22s/it]\n"}
+,{"stream_name":"stdout","time":7787.115735994,"data":"[GPU0|RR1] Loading weights:   0%|          | 1/398 [00:02\u003c14:57,  2.26s/it]\n"}
+,{"stream_name":"stdout","time":7787.385968421,"data":"[GPU0|RR1] Loading weights:  20%|██        | 80/398 [00:02\u003c00:07, 42.43it/s]\n"}
+,{"stream_name":"stdout","time":7787.459725207,"data":"[GPU1|RR1] Loading weights:  21%|██        | 82/398 [00:02\u003c00:06, 46.36it/s]\n"}
+,{"stream_name":"stdout","time":7787.540100089,"data":"[GPU0|RR1] Loading weights:  24%|██▍       | 96/398 [00:02\u003c00:06, 45.26it/s]\n"}
+,{"stream_name":"stdout","time":7787.615957925,"data":"[GPU1|RR1] Loading weights:  26%|██▋       | 105/398 [00:02\u003c00:05, 49.31it/s]\n"}
+,{"stream_name":"stdout","time":7787.820927828,"data":"[GPU0|RR1] Loading weights:  27%|██▋       | 108/398 [00:02\u003c00:05, 49.16it/s]\n"}
+,{"stream_name":"stdout","time":7787.90307654,"data":"[GPU1|RR1] Loading weights:  30%|███       | 121/398 [00:02\u003c00:04, 55.78it/s]\n"}
+,{"stream_name":"stdout","time":7788.064960526,"data":"[GPU0|RR1] Loading weights:  30%|██▉       | 118/398 [00:03\u003c00:06, 45.94it/s]\n"}
+,{"stream_name":"stdout","time":7788.135069514,"data":"[GPU1|RR1] Loading weights:  34%|███▍      | 135/398 [00:03\u003c00:04, 54.17it/s]\n"}
+,{"stream_name":"stdout","time":7788.174578916,"data":"[GPU0|RR1] Loading weights:  32%|███▏      | 126/398 [00:03\u003c00:06, 42.83it/s]\n"}
+,{"stream_name":"stdout","time":7788.244299448,"data":"[GPU1|RR1] Loading weights:  37%|███▋      | 146/398 [00:03\u003c00:04, 52.65it/s]\n"}
+,{"stream_name":"stdout","time":7788.422806915,"data":"[GPU1|RR1] Loading weights:  39%|███▉      | 155/398 [00:03\u003c00:04, 56.68it/s]\n"}
+,{"stream_name":"stdout","time":7788.457206863,"data":"[GPU0|RR1] Loading weights:  34%|███▍      | 135/398 [00:03\u003c00:05, 47.75it/s]\n"}
+,{"stream_name":"stdout","time":7788.677296432,"data":"[GPU0|RR1] Loading weights:  37%|███▋      | 146/398 [00:03\u003c00:05, 45.18it/s]\n"}
+,{"stream_name":"stdout","time":7788.723757952,"data":"[GPU1|RR1] Loading weights:  41%|████      | 164/398 [00:03\u003c00:04, 54.84it/s]\n"}
+,{"stream_name":"stdout","time":7788.860946315,"data":"[GPU1|RR1] Loading weights:  43%|████▎     | 172/398 [00:04\u003c00:05, 44.93it/s]\n"}
+,{"stream_name":"stdout","time":7788.945432091,"data":"[GPU0|RR1] Loading weights:  39%|███▉      | 157/398 [00:04\u003c00:05, 46.22it/s]\n"}
+,{"stream_name":"stdout","time":7789.058236187,"data":"[GPU1|RR1] Loading weights:  45%|████▌     | 180/398 [00:04\u003c00:04, 47.87it/s]\n"}
+,{"stream_name":"stdout","time":7789.230462421,"data":"[GPU0|RR1] Loading weights:  42%|████▏     | 168/398 [00:04\u003c00:05, 44.54it/s]\n"}
+,{"stream_name":"stdout","time":7789.305265384,"data":"[GPU1|RR1] Loading weights:  48%|████▊     | 190/398 [00:04\u003c00:04, 48.08it/s]\n"}
+,{"stream_name":"stdout","time":7789.325264065,"data":"[GPU0|RR1] Loading weights:  45%|████▍     | 179/398 [00:04\u003c00:05, 42.91it/s]\n"}
+,{"stream_name":"stdout","time":7789.517944048,"data":"[GPU1|RR1] Loading weights:  51%|█████     | 201/398 [00:04\u003c00:04, 47.22it/s]\n"}
+,{"stream_name":"stdout","time":7789.534100444,"data":"[GPU0|RR1] Loading weights:  48%|████▊     | 191/398 [00:04\u003c00:03, 53.63it/s]\n"}
+,{"stream_name":"stdout","time":7789.756774813,"data":"[GPU1|RR1] Loading weights:  53%|█████▎    | 212/398 [00:04\u003c00:03, 48.12it/s]\n"}
+,{"stream_name":"stdout","time":7789.76076023,"data":"[GPU0|RR1] Loading weights:  51%|█████     | 201/398 [00:04\u003c00:03, 52.37it/s]\n"}
+,{"stream_name":"stdout","time":7789.890882874,"data":"[GPU0|RR1] Loading weights:  53%|█████▎    | 212/398 [00:05\u003c00:03, 51.06it/s]\n"}
+,{"stream_name":"stdout","time":7789.932092484,"data":"[GPU1|RR1] Loading weights:  56%|█████▌    | 223/398 [00:05\u003c00:03, 47.70it/s]\n"}
+,{"stream_name":"stdout","time":7790.066878529,"data":"[GPU0|RR1] Loading weights:  55%|█████▍    | 218/398 [00:05\u003c00:03, 50.41it/s]\n"}
+,{"stream_name":"stdout","time":7790.12316137,"data":"[GPU1|RR1] Loading weights:  59%|█████▉    | 234/398 [00:05\u003c00:03, 51.84it/s]\n"}
+,{"stream_name":"stdout","time":7790.243099691,"data":"[GPU0|RR1] Loading weights:  56%|█████▋    | 224/398 [00:05\u003c00:03, 45.89it/s]\n"}
+,{"stream_name":"stdout","time":7790.252729284,"data":"[GPU1|RR1] Loading weights:  62%|██████▏   | 245/398 [00:05\u003c00:02, 52.98it/s]\n"}
+,{"stream_name":"stdout","time":7790.367860232,"data":"[GPU0|RR1] Loading weights:  59%|█████▉    | 234/398 [00:05\u003c00:03, 48.88it/s]\n"}
+,{"stream_name":"stdout","time":7790.416655395,"data":"[GPU1|RR1] Loading weights:  63%|██████▎   | 251/398 [00:05\u003c00:02, 51.60it/s]\n"}
+,{"stream_name":"stdout","time":7790.559183437,"data":"[GPU0|RR1] Loading weights:  60%|██████    | 240/398 [00:05\u003c00:03, 47.96it/s]\n"}
+,{"stream_name":"stdout","time":7790.643997096,"data":"[GPU1|RR1] Loading weights:  65%|██████▍   | 257/398 [00:05\u003c00:02, 48.95it/s]\n"}
+,{"stream_name":"stdout","time":7790.678772749,"data":"[GPU0|RR1] Loading weights:  62%|██████▏   | 247/398 [00:05\u003c00:03, 44.73it/s]\n"}
+,{"stream_name":"stdout","time":7790.801423034,"data":"[GPU1|RR1] Loading weights:  67%|██████▋   | 267/398 [00:06\u003c00:02, 45.63it/s]\n"}
+,{"stream_name":"stdout","time":7790.844095275,"data":"[GPU0|RR1] Loading weights:  64%|██████▍   | 256/398 [00:06\u003c00:02, 51.06it/s]\n"}
+,{"stream_name":"stdout","time":7791.005437583,"data":"[GPU0|RR1] Loading weights:  67%|██████▋   | 267/398 [00:06\u003c00:02, 55.90it/s]\n"}
+,{"stream_name":"stdout","time":7791.074735856,"data":"[GPU1|RR1] Loading weights:  70%|██████▉   | 278/398 [00:06\u003c00:02, 52.62it/s]\n"}
+,{"stream_name":"stdout","time":7791.134154376,"data":"[GPU0|RR1] Loading weights:  69%|██████▊   | 273/398 [00:06\u003c00:02, 51.03it/s]\n"}
+,{"stream_name":"stdout","time":7791.281146644,"data":"[GPU0|RR1] Loading weights:  70%|███████   | 280/398 [00:06\u003c00:02, 51.08it/s]\n"}
+,{"stream_name":"stdout","time":7791.37020348,"data":"[GPU1|RR1] Loading weights:  73%|███████▎  | 289/398 [00:06\u003c00:02, 47.56it/s]\n"}
+,{"stream_name":"stdout","time":7791.473679427,"data":"[GPU0|RR1] Loading weights:  73%|███████▎  | 289/398 [00:06\u003c00:02, 53.94it/s]\n"}
+,{"stream_name":"stdout","time":7791.541683187,"data":"[GPU1|RR1] Loading weights:  75%|███████▌  | 300/398 [00:06\u003c00:02, 43.65it/s]\n"}
+,{"stream_name":"stdout","time":7791.582966503,"data":"[GPU0|RR1] Loading weights:  75%|███████▌  | 300/398 [00:06\u003c00:01, 55.74it/s]\n"}
+,{"stream_name":"stdout","time":7791.748212596,"data":"[GPU0|RR1] Loading weights:  77%|███████▋  | 306/398 [00:07\u003c00:01, 55.66it/s]\n"}
+,{"stream_name":"stdout","time":7791.849341495,"data":"[GPU1|RR1] Loading weights:  78%|███████▊  | 311/398 [00:06\u003c00:01, 48.16it/s]\n"}
+,{"stream_name":"stdout","time":7792.018656064,"data":"[GPU1|RR1] Loading weights:  81%|████████  | 322/398 [00:07\u003c00:01, 43.67it/s]\n"}
+,{"stream_name":"stdout","time":7792.020591711,"data":"[GPU0|RR1] Loading weights:  78%|███████▊  | 312/398 [00:07\u003c00:01, 48.67it/s]\n"}
+,{"stream_name":"stdout","time":7792.212190111,"data":"[GPU0|RR1] Loading weights:  81%|████████  | 322/398 [00:07\u003c00:01, 43.58it/s]\n"}
+,{"stream_name":"stdout","time":7792.277593438,"data":"[GPU1|RR1] Loading weights:  84%|████████▎ | 333/398 [00:07\u003c00:01, 48.33it/s]\n"}
+,{"stream_name":"stdout","time":7792.342192584,"data":"[GPU0|RR1] Loading weights:  84%|████████▎ | 333/398 [00:07\u003c00:01, 48.25it/s]\n"}
+,{"stream_name":"stdout","time":7792.410087977,"data":"[GPU1|RR1] Loading weights:  86%|████████▋ | 344/398 [00:07\u003c00:01, 46.37it/s]\n"}
+,{"stream_name":"stdout","time":7792.489313658,"data":"[GPU0|RR1] Loading weights:  85%|████████▍ | 338/398 [00:07\u003c00:01, 45.81it/s]\n"}
+,{"stream_name":"stdout","time":7792.546081561,"data":"[GPU1|RR1] Loading weights:  89%|████████▉ | 355/398 [00:07\u003c00:00, 53.75it/s]\n"}
+,{"stream_name":"stdout","time":7792.629646812,"data":"[GPU0|RR1] Loading weights:  87%|████████▋ | 346/398 [00:07\u003c00:01, 47.90it/s]\n"}
+,{"stream_name":"stdout","time":7792.73826072,"data":"[GPU0|RR1] Loading weights:  89%|████████▉ | 355/398 [00:08\u003c00:00, 52.68it/s]\n"}
+,{"stream_name":"stdout","time":7792.801917532,"data":"[GPU1|RR1] Loading weights:  91%|█████████ | 361/398 [00:07\u003c00:00, 51.38it/s]\n"}
+,{"stream_name":"stdout","time":7792.914435291,"data":"[GPU1|RR1] Loading weights:  92%|█████████▏| 367/398 [00:08\u003c00:00, 41.42it/s]\n"}
+,{"stream_name":"stdout","time":7792.941293486,"data":"[GPU0|RR1] Loading weights:  91%|█████████ | 363/398 [00:08\u003c00:00, 57.10it/s]\n"}
+,{"stream_name":"stdout","time":7793.114992446,"data":"[GPU0|RR1] Loading weights:  93%|█████████▎| 369/398 [00:08\u003c00:00, 46.49it/s]\n"}
+,{"stream_name":"stdout","time":7793.137074668,"data":"[GPU1|RR1] Loading weights:  95%|█████████▍| 378/398 [00:08\u003c00:00, 51.59it/s]\n"}
+,{"stream_name":"stdout","time":7793.218290571,"data":"[GPU1|RR1] Loading weights:  97%|█████████▋| 388/398 [00:08\u003c00:00, 49.21it/s]\n"}
+,{"stream_name":"stdout","time":7793.225350063,"data":"[GPU1|RR1] Loading weights: 100%|██████████| 398/398 [00:08\u003c00:00, 46.43it/s]\n"}
+,{"stream_name":"stdout","time":7793.298318636,"data":"[GPU0|RR1] Loading weights:  95%|█████████▍| 377/398 [00:08\u003c00:00, 46.25it/s]\n"}
+,{"stream_name":"stdout","time":7793.299554865,"data":"[GPU0|RR1] Loading weights:  97%|█████████▋| 388/398 [00:08\u003c00:00, 50.61it/s]\n"}
+,{"stream_name":"stdout","time":7793.300482375,"data":"[GPU0|RR1] Loading weights: 100%|██████████| 398/398 [00:08\u003c00:00, 45.50it/s]\n"}
+,{"stream_name":"stdout","time":7793.302583351,"data":"[GPU1|RR1] [RERANKER rr_p1] Loaded in 27.8s | yes=9693, no=2152\n"}
+,{"stream_name":"stdout","time":7793.378357493,"data":"[GPU0|RR1] [RERANKER rr_p1] Loaded in 27.9s | yes=9693, no=2152\n"}
+,{"stream_name":"stdout","time":7867.204050773,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 01/26 (100 pairs, 73.7s = 0.74s/pair) | done 1/27 | est_rem_2gpu~16.0m\n"}
+,{"stream_name":"stdout","time":7868.747326901,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 00/26 (100 pairs, 75.4s = 0.75s/pair) | done 2/27 | est_rem_2gpu~15.7m\n"}
+,{"stream_name":"stdout","time":7950.499184566,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 03/26 (100 pairs, 81.7s = 0.82s/pair) | done 3/27 | est_rem_2gpu~16.3m\n"}
+,{"stream_name":"stdout","time":7950.654240095,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 02/26 (100 pairs, 83.5s = 0.84s/pair) | done 4/27 | est_rem_2gpu~16.0m\n"}
+,{"stream_name":"stdout","time":8027.467967501,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 05/26 (100 pairs, 76.8s = 0.77s/pair) | done 5/27 | est_rem_2gpu~14.1m\n"}
+,{"stream_name":"stdout","time":8028.070627318,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 04/26 (100 pairs, 77.6s = 0.78s/pair) | done 6/27 | est_rem_2gpu~13.6m\n"}
+,{"stream_name":"stdout","time":8108.149578905,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 07/26 (100 pairs, 80.0s = 0.80s/pair) | done 7/27 | est_rem_2gpu~13.3m\n"}
+,{"stream_name":"stdout","time":8113.802968314,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 06/26 (100 pairs, 86.4s = 0.86s/pair) | done 8/27 | est_rem_2gpu~13.7m\n"}
+,{"stream_name":"stdout","time":8186.738285115,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 08/26 (100 pairs, 78.6s = 0.79s/pair) | done 9/27 | est_rem_2gpu~11.8m\n"}
+,{"stream_name":"stdout","time":8187.492420147,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 09/26 (100 pairs, 73.7s = 0.74s/pair) | done 10/27 | est_rem_2gpu~10.4m\n"}
+,{"stream_name":"stdout","time":8264.259911157,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 10/26 (100 pairs, 77.5s = 0.78s/pair) | done 11/27 | est_rem_2gpu~10.3m\n"}
+,{"stream_name":"stdout","time":8272.859756765,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 11/26 (100 pairs, 85.4s = 0.85s/pair) | done 12/27 | est_rem_2gpu~10.7m\n"}
+,{"stream_name":"stdout","time":8344.602099675,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 12/26 (100 pairs, 80.3s = 0.80s/pair) | done 13/27 | est_rem_2gpu~9.4m\n"}
+,{"stream_name":"stdout","time":8345.854460699,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 13/26 (100 pairs, 73.0s = 0.73s/pair) | done 14/27 | est_rem_2gpu~7.9m\n"}
+,{"stream_name":"stdout","time":8422.380745957,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 14/26 (100 pairs, 77.8s = 0.78s/pair) | done 15/27 | est_rem_2gpu~7.8m\n"}
+,{"stream_name":"stdout","time":8433.902871851,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 15/26 (100 pairs, 88.0s = 0.88s/pair) | done 16/27 | est_rem_2gpu~8.1m\n"}
+,{"stream_name":"stdout","time":8499.398906431,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 16/26 (100 pairs, 77.0s = 0.77s/pair) | done 17/27 | est_rem_2gpu~6.4m\n"}
+,{"stream_name":"stdout","time":8506.358892017,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 17/26 (100 pairs, 72.5s = 0.72s/pair) | done 18/27 | est_rem_2gpu~5.4m\n"}
+,{"stream_name":"stdout","time":8580.668784342,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 18/26 (100 pairs, 81.3s = 0.81s/pair) | done 19/27 | est_rem_2gpu~5.4m\n"}
+,{"stream_name":"stdout","time":8594.343767425,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 19/26 (100 pairs, 88.0s = 0.88s/pair) | done 20/27 | est_rem_2gpu~5.1m\n"}
+,{"stream_name":"stdout","time":8659.010211434,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 20/26 (100 pairs, 78.3s = 0.78s/pair) | done 21/27 | est_rem_2gpu~3.9m\n"}
+,{"stream_name":"stdout","time":8676.4980212,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 21/26 (100 pairs, 82.2s = 0.82s/pair) | done 22/27 | est_rem_2gpu~3.4m\n"}
+,{"stream_name":"stdout","time":8738.828925941,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 22/26 (100 pairs, 79.8s = 0.80s/pair) | done 23/27 | est_rem_2gpu~2.7m\n"}
+,{"stream_name":"stdout","time":8761.567886487,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 23/26 (100 pairs, 85.1s = 0.85s/pair) | done 24/27 | est_rem_2gpu~2.1m\n"}
+,{"stream_name":"stdout","time":8816.529471598,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 24/26 (100 pairs, 77.7s = 0.78s/pair) | done 25/27 | est_rem_2gpu~1.3m\n"}
+,{"stream_name":"stdout","time":8842.758318961,"data":"[GPU1|RR1] [RERANKER rr_p1] shard 26/26 (34 pairs, 26.3s = 0.77s/pair) | done 26/27 | est_rem_2gpu~0.2m\n"}
+,{"stream_name":"stdout","time":8846.455330991,"data":"[GPU0|RR1] [RERANKER rr_p1] shard 25/26 (100 pairs, 84.9s = 0.85s/pair) | done 27/27 | est_rem_2gpu~0.0m\n"}
+,{"stream_name":"stdout","time":8847.859057739,"data":"Reranker P1 workers: {'GPU0|RR1': 0, 'GPU1|RR1': 0}\n"}
+,{"stream_name":"stdout","time":8849.10215342,"data":"[GATE RERANKER] Seed-0 AUC_diff=0.6428, AUC_pos=0.6150 | FixedT55=0.42570 -\u003e FAIL\n"}
+,{"stream_name":"stdout","time":8849.304458186,"data":"[GATE RERANKER] Seed-0 AUC_diff=0.6428, AUC_pos=0.6150 | FixedT55=0.42570 -\u003e FAIL\n"}
+,{"stream_name":"stdout","time":8850.948442799,"data":"[ASSEMBLE RERANKER] complete_seeds=[0] (2038 OOF + 596 Test) | AUC=0.6428 | FixedT55=0.42570\n"}
+,{"stream_name":"stdout","time":8851.151618372,"data":"[ASSEMBLE RERANKER] complete_seeds=[0] (2038 OOF + 596 Test) | AUC=0.6428 | FixedT55=0.42570\n"}
+,{"stream_name":"stdout","time":8851.589242424,"data":"\n"}
+,{"stream_name":"stdout","time":8851.589284114,"data":"=== EXP-012 FINALIZE (elapsed 147.4 min) ===\n"}
+,{"stream_name":"stdout","time":8853.220006789,"data":"[FINALIZE] Summary:\n"}
+,{"stream_name":"stdout","time":8853.220041323,"data":"{\n"}
+,{"stream_name":"stdout","time":8853.220126861,"data":"  \"outputs\": {\n"}
+,{"stream_name":"stdout","time":8853.220136101,"data":"    \"tape\": {\n"}
+,{"stream_name":"stdout","time":8853.220143569,"data":"      \"rows\": 3090,\n"}
+,{"stream_name":"stdout","time":8853.220149733,"data":"      \"cols\": 17\n"}
+,{"stream_name":"stdout","time":8853.220155155,"data":"    },\n"}
+,{"stream_name":"stdout","time":8853.22016046,"data":"    \"qwen14b_knn_icl\": {\n"}
+,{"stream_name":"stdout","time":8853.220166209,"data":"      \"oof_rows\": 2038,\n"}
+,{"stream_name":"stdout","time":8853.22017164,"data":"      \"seeds\": [\n"}
+,{"stream_name":"stdout","time":8853.220201534,"data":"        0\n"}
+,{"stream_name":"stdout","time":8853.220205783,"data":"      ],\n"}
+,{"stream_name":"stdout","time":8853.220209863,"data":"      \"auc_all\": 0.61625,\n"}
+,{"stream_name":"stdout","time":8853.220214171,"data":"      \"fixed_t55\": 0.5614,\n"}
+,{"stream_name":"stdout","time":8853.220218332,"data":"      \"test_pb_mean\": 0.94846\n"}
+,{"stream_name":"stdout","time":8853.22022246,"data":"    },\n"}
+,{"stream_name":"stdout","time":8853.220226406,"data":"    \"qwen3_reranker\": {\n"}
+,{"stream_name":"stdout","time":8853.220230414,"data":"      \"oof_rows\": 2038,\n"}
+,{"stream_name":"stdout","time":8853.220234721,"data":"      \"seeds\": [\n"}
+,{"stream_name":"stdout","time":8853.220239033,"data":"        0\n"}
+,{"stream_name":"stdout","time":8853.220243342,"data":"      ],\n"}
+,{"stream_name":"stdout","time":8853.220247493,"data":"      \"auc_all\": 0.64277,\n"}
+,{"stream_name":"stdout","time":8853.220251674,"data":"      \"fixed_t55\": 0.4257,\n"}
+,{"stream_name":"stdout","time":8853.220256104,"data":"      \"test_pb_mean\": 0.3984\n"}
+,{"stream_name":"stdout","time":8853.220260505,"data":"    }\n"}
+,{"stream_name":"stdout","time":8853.220264936,"data":"  }\n"}
+,{"stream_name":"stdout","time":8853.220268936,"data":"}\n"}
+,{"stream_name":"stdout","time":8853.407799806,"data":"[FINALIZE] Summary:\n"}
+,{"stream_name":"stdout","time":8853.407832673,"data":"{\n"}
+,{"stream_name":"stdout","time":8853.40783826,"data":"  \"outputs\": {\n"}
+,{"stream_name":"stdout","time":8853.40784217,"data":"    \"tape\": {\n"}
+,{"stream_name":"stdout","time":8853.407846253,"data":"      \"rows\": 3090,\n"}
+,{"stream_name":"stdout","time":8853.40785038,"data":"      \"cols\": 17\n"}
+,{"stream_name":"stdout","time":8853.407854306,"data":"    },\n"}
+,{"stream_name":"stdout","time":8853.407857905,"data":"    \"qwen14b_knn_icl\": {\n"}
+,{"stream_name":"stdout","time":8853.40786184,"data":"      \"oof_rows\": 2038,\n"}
+,{"stream_name":"stdout","time":8853.407865823,"data":"      \"seeds\": [\n"}
+,{"stream_name":"stdout","time":8853.407869715,"data":"        0\n"}
+,{"stream_name":"stdout","time":8853.407873212,"data":"      ],\n"}
+,{"stream_name":"stdout","time":8853.407876931,"data":"      \"auc_all\": 0.61625,\n"}
+,{"stream_name":"stdout","time":8853.407880934,"data":"      \"fixed_t55\": 0.5614,\n"}
+,{"stream_name":"stdout","time":8853.407884821,"data":"      \"test_pb_mean\": 0.94846\n"}
+,{"stream_name":"stdout","time":8853.407888713,"data":"    },\n"}
+,{"stream_name":"stdout","time":8853.407892451,"data":"    \"qwen3_reranker\": {\n"}
+,{"stream_name":"stdout","time":8853.407897003,"data":"      \"oof_rows\": 2038,\n"}
+,{"stream_name":"stdout","time":8853.407900921,"data":"      \"seeds\": [\n"}
+,{"stream_name":"stdout","time":8853.407904742,"data":"        0\n"}
+,{"stream_name":"stdout","time":8853.407908621,"data":"      ],\n"}
+,{"stream_name":"stdout","time":8853.40791232,"data":"      \"auc_all\": 0.64277,\n"}
+,{"stream_name":"stdout","time":8853.407916257,"data":"      \"fixed_t55\": 0.4257,\n"}
+,{"stream_name":"stdout","time":8853.407920266,"data":"      \"test_pb_mean\": 0.3984\n"}
+,{"stream_name":"stdout","time":8853.407924383,"data":"    }\n"}
+,{"stream_name":"stdout","time":8853.407928233,"data":"  }\n"}
+,{"stream_name":"stdout","time":8853.407931912,"data":"}\n"}
+,{"stream_name":"stdout","time":8853.407935305,"data":"\n"}
+,{"stream_name":"stdout","time":8853.407938733,"data":"Output files:\n"}
+,{"stream_name":"stdout","time":8853.407942566,"data":"  exp012_kaggle_summary.json                        0.4 KB\n"}
+,{"stream_name":"stdout","time":8853.407959105,"data":"  exp012_tape_concepts.csv                        374.8 KB\n"}
+,{"stream_name":"stdout","time":8853.407963151,"data":"  gate_judge.json                                   0.1 KB\n"}
+,{"stream_name":"stdout","time":8853.407966953,"data":"  gate_reranker.json                                0.2 KB\n"}
+,{"stream_name":"stdout","time":8853.407970684,"data":"  oof_exp012_qwen14b_knn_icl.csv                  183.9 KB\n"}
+,{"stream_name":"stdout","time":8853.4079742,"data":"  oof_exp012_qwen3_reranker.csv                   139.9 KB\n"}
+,{"stream_name":"stdout","time":8853.407977653,"data":"  test_pred_exp012_qwen14b_knn_icl.npz             46.1 KB\n"}
+,{"stream_name":"stdout","time":8853.407981913,"data":"  test_pred_exp012_qwen3_reranker.npz              39.2 KB\n"}
+,{"stream_name":"stderr","time":8857.962604179,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8857.962634939,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8858.174135307,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8858.174168065,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8859.006735246,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":8859.233605261,"data":"[NbConvertApp] Writing 193514 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":8862.106375884,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8862.932666338,"data":"[NbConvertApp] Writing 478139 bytes to __results__.html\n"}
+]

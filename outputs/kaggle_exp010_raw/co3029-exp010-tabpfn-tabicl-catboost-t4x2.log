@@ -1,0 +1,681 @@
+[{"stream_name":"stderr","time":7.019174806,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.019219892,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.019226825,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.019230569,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.579902154,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.579930987,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.57993624,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.579941754,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.654592843,"data":"0, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":8.65462202,"data":"1, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":8.857375521,"data":"0, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":8.857401948,"data":"1, Tesla T4, 15360 MiB, 14912 MiB\n"}
+,{"stream_name":"stdout","time":9.234197677,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":9.316419494,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":9.436655846,"data":"Found existing installation: torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":9.436677639,"data":"Uninstalling torchao-0.10.0:\n"}
+,{"stream_name":"stdout","time":9.630600366,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":9.69484726,"data":"  Successfully uninstalled torchao-0.10.0\n"}
+,{"stream_name":"stdout","time":9.694873008,"data":"Installing packages: ['tabpfn', 'tabicl']\n"}
+,{"stream_name":"stdout","time":25.865491996,"data":"Python=3.13.16 | torch=2.11.0+cu130 | CUDA=True | GPUs=2\n"}
+,{"stream_name":"stdout","time":25.865522939,"data":"tabpfn=10.3.0 | tabicl=? | catboost=1.2.10\n"}
+,{"stream_name":"stdout","time":25.865527929,"data":"  GPU 0: Tesla T4 (14.6 GB, cc=7.5)\n"}
+,{"stream_name":"stdout","time":25.865531499,"data":"  GPU 1: Tesla T4 (14.6 GB, cc=7.5)\n"}
+,{"stream_name":"stdout","time":25.865535111,"data":"[Disk] /tmp: 2513.0 GB free / 8156.9 GB total\n"}
+,{"stream_name":"stdout","time":25.865538504,"data":"[Disk] /kaggle/working: 19.5 GB free / 19.5 GB total\n"}
+,{"stream_name":"stdout","time":26.233653751,"data":"Found code_root: /kaggle/input/datasets/namphmhong1/co3029-exp010-tabpfn-data\n"}
+,{"stream_name":"stdout","time":29.179650297,"data":"PASS T1: score=1.000000 Q=1.000000 R=1.000000\n"}
+,{"stream_name":"stdout","time":29.17967553,"data":"PASS T2: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":29.179679896,"data":"PASS T3: score=0.550823 Q=0.613147 R=0.500000\n"}
+,{"stream_name":"stdout","time":29.179683178,"data":"PASS T4: score=0.436209 Q=0.386853 R=0.500000\n"}
+,{"stream_name":"stdout","time":29.179686702,"data":"PASS T5: score=0.612403 Q=0.441340 R=1.000000\n"}
+,{"stream_name":"stdout","time":29.179689883,"data":"PASS T6: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":29.17969298,"data":"PASS T7: harmonic mean(0.80, 0.60) = 0.685714\n"}
+,{"stream_name":"stdout","time":29.179696499,"data":"PASS T8: tie-break order ['10', '1000', '713', '9']\n"}
+,{"stream_name":"stdout","time":29.179718214,"data":"PASS T9: negative priority rejected\n"}
+,{"stream_name":"stdout","time":29.179721604,"data":"ALL PASS\n"}
+,{"stream_name":"stdout","time":29.179724656,"data":"Pack loaded OK: Xa_tr_s0_f0=(1995, 247), Xb_tr_s0_f0=(1632, 43), Xa_full_tr=(2494, 247), Xb_full_tr=(2038, 43), te=(596,)\n"}
+,{"stream_name":"stdout","time":29.382254381,"data":"PASS T1: score=1.000000 Q=1.000000 R=1.000000\n"}
+,{"stream_name":"stdout","time":29.382279928,"data":"PASS T2: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":29.382284643,"data":"PASS T3: score=0.550823 Q=0.613147 R=0.500000\n"}
+,{"stream_name":"stdout","time":29.382288228,"data":"PASS T4: score=0.436209 Q=0.386853 R=0.500000\n"}
+,{"stream_name":"stdout","time":29.382291754,"data":"PASS T5: score=0.612403 Q=0.441340 R=1.000000\n"}
+,{"stream_name":"stdout","time":29.382295292,"data":"PASS T6: score=0.000000 Q=0.000000 R=0.000000\n"}
+,{"stream_name":"stdout","time":29.382298779,"data":"PASS T7: harmonic mean(0.80, 0.60) = 0.685714\n"}
+,{"stream_name":"stdout","time":29.38230236,"data":"PASS T8: tie-break order ['10', '1000', '713', '9']\n"}
+,{"stream_name":"stdout","time":29.382305833,"data":"PASS T9: negative priority rejected\n"}
+,{"stream_name":"stdout","time":29.38230932,"data":"ALL PASS\n"}
+,{"stream_name":"stdout","time":29.382312904,"data":"Pack loaded OK: Xa_tr_s0_f0=(1995, 247), Xb_tr_s0_f0=(1632, 43), Xa_full_tr=(2494, 247), Xb_full_tr=(2038, 43), te=(596,)\n"}
+,{"stream_name":"stderr","time":30.857524092,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":31.059871222,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":31.059894564,"data":"\n"}
+,{"stream_name":"stderr","time":31.059897599,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":36.755926715,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.755968696,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.755974374,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.75597971,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.75598327,"data":"\n"}
+,{"stream_name":"stderr","time":36.75598623,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.78022674,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.780272184,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.780278629,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.780307129,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.780311234,"data":"\n"}
+,{"stream_name":"stderr","time":36.780314398,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.80484809,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.804875094,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.804880988,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.804886611,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.804891048,"data":"\n"}
+,{"stream_name":"stderr","time":36.804894292,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.828965116,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.829002035,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.829007792,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.829012032,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.829016225,"data":"\n"}
+,{"stream_name":"stderr","time":36.829019784,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.852367938,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.852386127,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.852408257,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.852413348,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.852417337,"data":"\n"}
+,{"stream_name":"stderr","time":36.852421102,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.880581293,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.880596905,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.880601624,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.880616008,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.880620313,"data":"\n"}
+,{"stream_name":"stderr","time":36.880623981,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.914156891,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.914180417,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.914185606,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.914190217,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.914196205,"data":"\n"}
+,{"stream_name":"stderr","time":36.91419993,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.949153704,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.949199945,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.949206745,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.949212414,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.949217354,"data":"\n"}
+,{"stream_name":"stderr","time":36.949221599,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958655487,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958683779,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958690578,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958695258,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958699379,"data":"\n"}
+,{"stream_name":"stderr","time":36.958703196,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958707491,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958711646,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958716191,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958731628,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958736121,"data":"\n"}
+,{"stream_name":"stderr","time":36.958740294,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958744242,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958748585,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958753031,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958758153,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958762527,"data":"\n"}
+,{"stream_name":"stderr","time":36.9587665,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958770778,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958777124,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958781862,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958786614,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958790742,"data":"\n"}
+,{"stream_name":"stderr","time":36.958794842,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958798584,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958802791,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958807432,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958812043,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958816299,"data":"\n"}
+,{"stream_name":"stderr","time":36.958820133,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958824135,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.95882857,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.95883322,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958846117,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958851406,"data":"\n"}
+,{"stream_name":"stderr","time":36.958855657,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.95886046,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958865902,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958871677,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958876627,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958881033,"data":"\n"}
+,{"stream_name":"stderr","time":36.95888508,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958889342,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958894018,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958898942,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958903769,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.95890841,"data":"\n"}
+,{"stream_name":"stderr","time":36.958912323,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958916275,"data":"\n"}
+,{"stream_name":"stderr","time":36.95892023,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958924689,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958929317,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.95893429,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958938922,"data":"\n"}
+,{"stream_name":"stderr","time":36.958943145,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958947116,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958951513,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958956192,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958966055,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.958971094,"data":"\n"}
+,{"stream_name":"stderr","time":36.95897592,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.958981934,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.958986858,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.958992055,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.958997327,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.95900218,"data":"\n"}
+,{"stream_name":"stderr","time":36.959006577,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.959011093,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.959015453,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.959020112,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.959025569,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.95903019,"data":"\n"}
+,{"stream_name":"stderr","time":36.959034372,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.959038846,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.959043298,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.959048151,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.95905305,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.959057332,"data":"\n"}
+,{"stream_name":"stderr","time":36.959061242,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.959065378,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.959070843,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.959075697,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.959089395,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.959094213,"data":"\n"}
+,{"stream_name":"stderr","time":36.959098125,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.959102179,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.959106049,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.95911083,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.959115589,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.959119575,"data":"\n"}
+,{"stream_name":"stderr","time":36.959123361,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":36.959127088,"data":"/usr/local/lib/python3.13/dist-packages/sklearn/compose/_column_transformer.py:1667: FutureWarning: \n"}
+,{"stream_name":"stderr","time":36.959131563,"data":"The format of the columns of the 'remainder' transformer in ColumnTransformer.transformers_ will change in version 1.7 to match the format of the other transformers.\n"}
+,{"stream_name":"stderr","time":36.959136414,"data":"At the moment the remainder columns are stored as indices (of type int). With the same ColumnTransformer configuration, in the future they will be stored as a different type depending on the ColumnTransformer inputs.\n"}
+,{"stream_name":"stderr","time":36.959141357,"data":"To use the new behavior now and suppress this warning, use ColumnTransformer(force_int_remainder_cols=False).\n"}
+,{"stream_name":"stderr","time":36.959146123,"data":"\n"}
+,{"stream_name":"stderr","time":36.95915066,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":37.663306008,"data":"TabPFN v2 dummy OK (8.5s) | pb_mean=0.852\n"}
+,{"stream_name":"stdout","time":37.865408146,"data":"TabPFN v2 dummy OK (8.5s) | pb_mean=0.852\n"}
+,{"stream_name":"stdout","time":42.977498048,"data":"INFO: You are downloading 'tabicl-classifier-v2-20260212.ckpt', the latest best-performing version, used in our TabICLv2 paper.\n"}
+,{"stream_name":"stdout","time":42.977533545,"data":"\n"}
+,{"stream_name":"stdout","time":42.977538132,"data":"Checkpoint 'tabicl-classifier-v2-20260212.ckpt' not cached.\n"}
+,{"stream_name":"stdout","time":42.977541452,"data":" Downloading from Hugging Face Hub (jingang/TabICL).\n"}
+,{"stream_name":"stdout","time":42.977544419,"data":"\n"}
+,{"stream_name":"stdout","time":42.977547167,"data":"Checkpoint 'tabicl-regressor-v2-20260212.ckpt' not cached.\n"}
+,{"stream_name":"stdout","time":42.977550094,"data":" Downloading from Hugging Face Hub (jingang/TabICL).\n"}
+,{"stream_name":"stdout","time":42.977553001,"data":"\n"}
+,{"stream_name":"stdout","time":42.977556442,"data":"TabICL dummy OK (5.3s) | pb_mean=0.882\n"}
+,{"stream_name":"stdout","time":43.180173538,"data":"INFO: You are downloading 'tabicl-classifier-v2-20260212.ckpt', the latest best-performing version, used in our TabICLv2 paper.\n"}
+,{"stream_name":"stdout","time":43.180225879,"data":"\n"}
+,{"stream_name":"stdout","time":43.180246007,"data":"Checkpoint 'tabicl-classifier-v2-20260212.ckpt' not cached.\n"}
+,{"stream_name":"stdout","time":43.180250984,"data":" Downloading from Hugging Face Hub (jingang/TabICL).\n"}
+,{"stream_name":"stdout","time":43.180255356,"data":"\n"}
+,{"stream_name":"stdout","time":43.180258758,"data":"Checkpoint 'tabicl-regressor-v2-20260212.ckpt' not cached.\n"}
+,{"stream_name":"stdout","time":43.180262118,"data":" Downloading from Hugging Face Hub (jingang/TabICL).\n"}
+,{"stream_name":"stdout","time":43.180265452,"data":"\n"}
+,{"stream_name":"stdout","time":43.180268599,"data":"TabICL dummy OK (5.3s) | pb_mean=0.882\n"}
+,{"stream_name":"stdout","time":55.886628136,"data":"CatBoost dummy OK (12.9s) | pb_mean=0.882\n"}
+,{"stream_name":"stdout","time":56.092840667,"data":"CatBoost dummy OK (12.9s) | pb_mean=0.882\n"}
+,{"stream_name":"stdout","time":59.365451734,"data":"=== EXP-010 TRAINING: GPU0=TabPFN v2 | GPU1=TabICL + CatBoost ===\n"}
+,{"stream_name":"stdout","time":62.186620502,"data":"[GPU0|TabPFN] \n"}
+,{"stream_name":"stdout","time":62.188201547,"data":"[GPU0|TabPFN] [tabpfn] Starting view=feat_all (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":62.221417622,"data":"[GPU1|TabICL+CB] \n"}
+,{"stream_name":"stdout","time":62.222837868,"data":"[GPU1|TabICL+CB] [tabicl] Starting view=feat_all (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":96.353586817,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s0_f0 Xtr=(1995, 247) Xva=(406, 247) fold_AUC=0.7846 (34.1s)\n"}
+,{"stream_name":"stdout","time":129.083848387,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s0_f1 Xtr=(1995, 247) Xva=(417, 247) fold_AUC=0.8179 (32.7s)\n"}
+,{"stream_name":"stdout","time":166.083083155,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s0_f2 Xtr=(1995, 247) Xva=(403, 247) fold_AUC=0.7984 (37.0s)\n"}
+,{"stream_name":"stdout","time":195.987628013,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":195.988862053,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":200.608743968,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s0_f3 Xtr=(1995, 247) Xva=(405, 247) fold_AUC=0.7926 (34.5s)\n"}
+,{"stream_name":"stdout","time":235.588094456,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s0_f4 Xtr=(1996, 247) Xva=(407, 247) fold_AUC=0.7705 (35.0s)\n"}
+,{"stream_name":"stdout","time":253.457184081,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s0_f0 Xtr=(1995, 247) Xva=(406, 247) fold_AUC=0.7863 (191.3s)\n"}
+,{"stream_name":"stdout","time":271.577844427,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s1_f0 Xtr=(1995, 247) Xva=(401, 247) fold_AUC=0.7953 (35.9s)\n"}
+,{"stream_name":"stdout","time":305.872925778,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s1_f1 Xtr=(1995, 247) Xva=(409, 247) fold_AUC=0.8048 (34.3s)\n"}
+,{"stream_name":"stdout","time":341.186996973,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s1_f2 Xtr=(1995, 247) Xva=(406, 247) fold_AUC=0.7579 (35.3s)\n"}
+,{"stream_name":"stdout","time":375.456319322,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s1_f3 Xtr=(1995, 247) Xva=(413, 247) fold_AUC=0.8165 (34.3s)\n"}
+,{"stream_name":"stdout","time":386.217308056,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":386.217381127,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":411.58510299,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s1_f4 Xtr=(1996, 247) Xva=(409, 247) fold_AUC=0.7951 (36.1s)\n"}
+,{"stream_name":"stdout","time":444.093764819,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s0_f1 Xtr=(1995, 247) Xva=(417, 247) fold_AUC=0.8096 (190.6s)\n"}
+,{"stream_name":"stdout","time":446.115843494,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s2_f0 Xtr=(1995, 247) Xva=(409, 247) fold_AUC=0.8170 (34.4s)\n"}
+,{"stream_name":"stdout","time":482.221906883,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s2_f1 Xtr=(1995, 247) Xva=(405, 247) fold_AUC=0.7627 (36.1s)\n"}
+,{"stream_name":"stdout","time":516.419718837,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s2_f2 Xtr=(1995, 247) Xva=(400, 247) fold_AUC=0.7885 (34.2s)\n"}
+,{"stream_name":"stdout","time":552.274152075,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s2_f3 Xtr=(1995, 247) Xva=(419, 247) fold_AUC=0.7930 (35.9s)\n"}
+,{"stream_name":"stdout","time":578.043697812,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":578.043826785,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":586.81970603,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_all] s2_f4 Xtr=(1996, 247) Xva=(405, 247) fold_AUC=0.7932 (34.5s)\n"}
+,{"stream_name":"stdout","time":587.005577208,"data":"[GPU1|TabICL+CB] [DONE OOF] exp010_tabicl_feat_all | AUC=0.7911 (abs1=0.7538) | venues={'cav': 0.7755, 'kr': 0.7764, 'lics': 0.7164, 'lpnmr': 0.895} (524.8s)\n"}
+,{"stream_name":"stdout","time":635.737611059,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s0_f2 Xtr=(1995, 247) Xva=(403, 247) fold_AUC=0.8001 (191.6s)\n"}
+,{"stream_name":"stdout","time":717.356653936,"data":"[GPU1|TabICL+CB] \n"}
+,{"stream_name":"stdout","time":717.357636379,"data":"[GPU1|TabICL+CB] [tabicl] Starting view=feat_noq10 (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":748.893078247,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s0_f0 Xtr=(1995, 218) Xva=(406, 218) fold_AUC=0.7904 (31.5s)\n"}
+,{"stream_name":"stdout","time":770.020003542,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":770.021954558,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":780.246174034,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s0_f1 Xtr=(1995, 218) Xva=(417, 218) fold_AUC=0.8194 (31.4s)\n"}
+,{"stream_name":"stdout","time":811.806414836,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s0_f2 Xtr=(1995, 218) Xva=(403, 218) fold_AUC=0.7990 (31.6s)\n"}
+,{"stream_name":"stdout","time":827.250921737,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s0_f3 Xtr=(1995, 247) Xva=(405, 247) fold_AUC=0.7917 (191.5s)\n"}
+,{"stream_name":"stdout","time":843.735367373,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s0_f3 Xtr=(1995, 218) Xva=(405, 218) fold_AUC=0.7802 (31.9s)\n"}
+,{"stream_name":"stdout","time":875.29937775,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s0_f4 Xtr=(1996, 218) Xva=(407, 218) fold_AUC=0.7637 (31.6s)\n"}
+,{"stream_name":"stdout","time":906.836718576,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s1_f0 Xtr=(1995, 218) Xva=(401, 218) fold_AUC=0.7903 (31.4s)\n"}
+,{"stream_name":"stdout","time":938.318268222,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s1_f1 Xtr=(1995, 218) Xva=(409, 218) fold_AUC=0.7974 (31.5s)\n"}
+,{"stream_name":"stdout","time":963.050878465,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":963.051797125,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":968.920648376,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s1_f2 Xtr=(1995, 218) Xva=(406, 218) fold_AUC=0.7577 (30.6s)\n"}
+,{"stream_name":"stdout","time":1000.424692348,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s1_f3 Xtr=(1995, 218) Xva=(413, 218) fold_AUC=0.8104 (31.5s)\n"}
+,{"stream_name":"stdout","time":1018.866159389,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s0_f4 Xtr=(1996, 247) Xva=(407, 247) fold_AUC=0.7790 (191.6s)\n"}
+,{"stream_name":"stdout","time":1032.20055974,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s1_f4 Xtr=(1996, 218) Xva=(409, 218) fold_AUC=0.7993 (31.8s)\n"}
+,{"stream_name":"stdout","time":1064.074957974,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s2_f0 Xtr=(1995, 218) Xva=(409, 218) fold_AUC=0.8152 (31.6s)\n"}
+,{"stream_name":"stdout","time":1094.509108257,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s2_f1 Xtr=(1995, 218) Xva=(405, 218) fold_AUC=0.7586 (30.4s)\n"}
+,{"stream_name":"stdout","time":1125.72082503,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s2_f2 Xtr=(1995, 218) Xva=(400, 218) fold_AUC=0.7822 (31.2s)\n"}
+,{"stream_name":"stdout","time":1152.005498395,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":1152.006354383,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":1156.507633366,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s2_f3 Xtr=(1995, 218) Xva=(419, 218) fold_AUC=0.7854 (30.8s)\n"}
+,{"stream_name":"stdout","time":1187.918272893,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_feat_noq10] s2_f4 Xtr=(1996, 218) Xva=(405, 218) fold_AUC=0.7873 (31.4s)\n"}
+,{"stream_name":"stdout","time":1188.063669872,"data":"[GPU1|TabICL+CB] [DONE OOF] exp010_tabicl_feat_noq10 | AUC=0.7878 (abs1=0.7485) | venues={'cav': 0.7739, 'kr': 0.7701, 'lics': 0.7085, 'lpnmr': 0.9029} (470.7s)\n"}
+,{"stream_name":"stdout","time":1208.358108999,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s1_f0 Xtr=(1995, 247) Xva=(401, 247) fold_AUC=0.7941 (189.3s)\n"}
+,{"stream_name":"stdout","time":1306.325722336,"data":"[GPU1|TabICL+CB] \n"}
+,{"stream_name":"stdout","time":1306.326992983,"data":"[GPU1|TabICL+CB] [tabicl] Starting view=meta (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":1313.526281454,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s0_f0 Xtr=(1632, 43) Xva=(406, 43) fold_AUC=0.8433 (7.2s)\n"}
+,{"stream_name":"stdout","time":1320.684212646,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s0_f1 Xtr=(1621, 43) Xva=(417, 43) fold_AUC=0.8326 (7.2s)\n"}
+,{"stream_name":"stdout","time":1328.086590321,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s0_f2 Xtr=(1635, 43) Xva=(403, 43) fold_AUC=0.8262 (7.4s)\n"}
+,{"stream_name":"stdout","time":1335.428838934,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s0_f3 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.8109 (7.3s)\n"}
+,{"stream_name":"stdout","time":1342.587701995,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s0_f4 Xtr=(1631, 43) Xva=(407, 43) fold_AUC=0.8131 (7.2s)\n"}
+,{"stream_name":"stdout","time":1343.09745192,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":1343.099424722,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":1351.236660485,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s1_f0 Xtr=(1637, 43) Xva=(401, 43) fold_AUC=0.8184 (8.5s)\n"}
+,{"stream_name":"stdout","time":1360.049503846,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s1_f1 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8120 (8.8s)\n"}
+,{"stream_name":"stdout","time":1367.059605506,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s1_f2 Xtr=(1632, 43) Xva=(406, 43) fold_AUC=0.8042 (7.0s)\n"}
+,{"stream_name":"stdout","time":1374.328066235,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s1_f3 Xtr=(1625, 43) Xva=(413, 43) fold_AUC=0.8469 (7.3s)\n"}
+,{"stream_name":"stdout","time":1381.702724743,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s1_f4 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8327 (7.4s)\n"}
+,{"stream_name":"stdout","time":1389.316771983,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s2_f0 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8419 (7.5s)\n"}
+,{"stream_name":"stdout","time":1396.833361439,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s2_f1 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.7983 (7.5s)\n"}
+,{"stream_name":"stdout","time":1402.21441409,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s1_f1 Xtr=(1995, 247) Xva=(409, 247) fold_AUC=0.8003 (193.9s)\n"}
+,{"stream_name":"stdout","time":1404.258584054,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s2_f2 Xtr=(1638, 43) Xva=(400, 43) fold_AUC=0.8072 (7.4s)\n"}
+,{"stream_name":"stdout","time":1412.962105811,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s2_f3 Xtr=(1619, 43) Xva=(419, 43) fold_AUC=0.8290 (8.7s)\n"}
+,{"stream_name":"stdout","time":1422.10599296,"data":"[GPU1|TabICL+CB]   [exp010_tabicl_meta] s2_f4 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.8305 (9.2s)\n"}
+,{"stream_name":"stdout","time":1422.305651997,"data":"[GPU1|TabICL+CB] [DONE OOF] exp010_tabicl_meta | AUC=0.8220 (abs1=0.7901) | venues={'cav': 0.8078, 'kr': 0.8162, 'lics': 0.7645, 'lpnmr': 0.9275} (116.0s)\n"}
+,{"stream_name":"stdout","time":1448.939607709,"data":"[GPU1|TabICL+CB] \n"}
+,{"stream_name":"stdout","time":1448.940747871,"data":"[GPU1|TabICL+CB] [catboost] Starting view=feat_all (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":1471.802602281,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s0_f0 Xtr=(1995, 247) Xva=(406, 247) fold_AUC=0.7789 (22.9s)\n"}
+,{"stream_name":"stdout","time":1504.060393109,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s0_f1 Xtr=(1995, 247) Xva=(417, 247) fold_AUC=0.8078 (32.3s)\n"}
+,{"stream_name":"stdout","time":1526.647206392,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s0_f2 Xtr=(1995, 247) Xva=(403, 247) fold_AUC=0.7949 (22.6s)\n"}
+,{"stream_name":"stdout","time":1536.955585579,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":1536.955619279,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":1558.552132215,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s0_f3 Xtr=(1995, 247) Xva=(405, 247) fold_AUC=0.7781 (31.9s)\n"}
+,{"stream_name":"stdout","time":1581.521185308,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s0_f4 Xtr=(1996, 247) Xva=(407, 247) fold_AUC=0.7640 (23.0s)\n"}
+,{"stream_name":"stdout","time":1595.224367776,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s1_f2 Xtr=(1995, 247) Xva=(406, 247) fold_AUC=0.7563 (193.0s)\n"}
+,{"stream_name":"stdout","time":1615.928110318,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s1_f0 Xtr=(1995, 247) Xva=(401, 247) fold_AUC=0.7920 (34.3s)\n"}
+,{"stream_name":"stdout","time":1638.212917711,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s1_f1 Xtr=(1995, 247) Xva=(409, 247) fold_AUC=0.7932 (22.3s)\n"}
+,{"stream_name":"stdout","time":1661.397598313,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s1_f2 Xtr=(1995, 247) Xva=(406, 247) fold_AUC=0.7499 (23.2s)\n"}
+,{"stream_name":"stdout","time":1697.944684028,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s1_f3 Xtr=(1995, 247) Xva=(413, 247) fold_AUC=0.8111 (36.5s)\n"}
+,{"stream_name":"stdout","time":1720.595897594,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s1_f4 Xtr=(1996, 247) Xva=(409, 247) fold_AUC=0.7836 (22.7s)\n"}
+,{"stream_name":"stdout","time":1732.296592506,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":1732.296625447,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":1752.205531789,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s2_f0 Xtr=(1995, 247) Xva=(409, 247) fold_AUC=0.8117 (31.4s)\n"}
+,{"stream_name":"stdout","time":1774.265910631,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s2_f1 Xtr=(1995, 247) Xva=(405, 247) fold_AUC=0.7586 (22.1s)\n"}
+,{"stream_name":"stdout","time":1790.664643531,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s1_f3 Xtr=(1995, 247) Xva=(413, 247) fold_AUC=0.8142 (195.4s)\n"}
+,{"stream_name":"stdout","time":1810.624018721,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s2_f2 Xtr=(1995, 247) Xva=(400, 247) fold_AUC=0.7904 (36.4s)\n"}
+,{"stream_name":"stdout","time":1833.347013575,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s2_f3 Xtr=(1995, 247) Xva=(419, 247) fold_AUC=0.7868 (22.7s)\n"}
+,{"stream_name":"stdout","time":1856.253467558,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_all] s2_f4 Xtr=(1996, 247) Xva=(405, 247) fold_AUC=0.7948 (22.9s)\n"}
+,{"stream_name":"stdout","time":1856.427557022,"data":"[GPU1|TabICL+CB] [DONE OOF] exp010_catboost_feat_all | AUC=0.7852 (abs1=0.7475) | venues={'cav': 0.7644, 'kr': 0.7757, 'lics': 0.7098, 'lpnmr': 0.8886} (407.5s)\n"}
+,{"stream_name":"stdout","time":1928.780330724,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":1928.781979419,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":1947.367291863,"data":"[GPU1|TabICL+CB] \n"}
+,{"stream_name":"stdout","time":1947.370527675,"data":"[GPU1|TabICL+CB] [catboost] Starting view=feat_noq10 (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":1969.259515233,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s0_f0 Xtr=(1995, 218) Xva=(406, 218) fold_AUC=0.7722 (21.9s)\n"}
+,{"stream_name":"stdout","time":1987.313578921,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s1_f4 Xtr=(1996, 247) Xva=(409, 247) fold_AUC=0.7950 (196.6s)\n"}
+,{"stream_name":"stdout","time":1998.855941507,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s0_f1 Xtr=(1995, 218) Xva=(417, 218) fold_AUC=0.8081 (29.6s)\n"}
+,{"stream_name":"stdout","time":2024.575211571,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s0_f2 Xtr=(1995, 218) Xva=(403, 218) fold_AUC=0.7993 (25.7s)\n"}
+,{"stream_name":"stdout","time":2046.172432998,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s0_f3 Xtr=(1995, 218) Xva=(405, 218) fold_AUC=0.7703 (21.6s)\n"}
+,{"stream_name":"stdout","time":2079.347105725,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s0_f4 Xtr=(1996, 218) Xva=(407, 218) fold_AUC=0.7638 (33.2s)\n"}
+,{"stream_name":"stdout","time":2101.349170699,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s1_f0 Xtr=(1995, 218) Xva=(401, 218) fold_AUC=0.7871 (21.9s)\n"}
+,{"stream_name":"stdout","time":2120.870273418,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":2120.870328017,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":2128.346020136,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s1_f1 Xtr=(1995, 218) Xva=(409, 218) fold_AUC=0.7873 (27.0s)\n"}
+,{"stream_name":"stdout","time":2156.562406267,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s1_f2 Xtr=(1995, 218) Xva=(406, 218) fold_AUC=0.7522 (28.2s)\n"}
+,{"stream_name":"stdout","time":2178.209568618,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s1_f3 Xtr=(1995, 218) Xva=(413, 218) fold_AUC=0.8005 (21.7s)\n"}
+,{"stream_name":"stdout","time":2181.915480514,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s2_f0 Xtr=(1995, 247) Xva=(409, 247) fold_AUC=0.8221 (194.4s)\n"}
+,{"stream_name":"stdout","time":2211.88952313,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s1_f4 Xtr=(1996, 218) Xva=(409, 218) fold_AUC=0.7895 (33.7s)\n"}
+,{"stream_name":"stdout","time":2233.524273565,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s2_f0 Xtr=(1995, 218) Xva=(409, 218) fold_AUC=0.8053 (21.5s)\n"}
+,{"stream_name":"stdout","time":2266.788766879,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s2_f1 Xtr=(1995, 218) Xva=(405, 218) fold_AUC=0.7532 (33.3s)\n"}
+,{"stream_name":"stdout","time":2288.409942267,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s2_f2 Xtr=(1995, 218) Xva=(400, 218) fold_AUC=0.7873 (21.6s)\n"}
+,{"stream_name":"stdout","time":2310.246391457,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s2_f3 Xtr=(1995, 218) Xva=(419, 218) fold_AUC=0.7782 (21.8s)\n"}
+,{"stream_name":"stdout","time":2315.602804776,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":2315.604944239,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":2342.9747802,"data":"[GPU1|TabICL+CB]   [exp010_catboost_feat_noq10] s2_f4 Xtr=(1996, 218) Xva=(405, 218) fold_AUC=0.7828 (32.7s)\n"}
+,{"stream_name":"stdout","time":2343.150372007,"data":"[GPU1|TabICL+CB] [DONE OOF] exp010_catboost_feat_noq10 | AUC=0.7809 (abs1=0.7429) | venues={'cav': 0.7637, 'kr': 0.7622, 'lics': 0.7069, 'lpnmr': 0.8912} (395.8s)\n"}
+,{"stream_name":"stdout","time":2375.484060506,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s2_f1 Xtr=(1995, 247) Xva=(405, 247) fold_AUC=0.7667 (193.6s)\n"}
+,{"stream_name":"stdout","time":2418.012601282,"data":"[GPU1|TabICL+CB] \n"}
+,{"stream_name":"stdout","time":2418.013151149,"data":"[GPU1|TabICL+CB] [catboost] Starting view=meta (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":2435.018756815,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s0_f0 Xtr=(1632, 43) Xva=(406, 43) fold_AUC=0.8270 (17.0s)\n"}
+,{"stream_name":"stdout","time":2465.598425124,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s0_f1 Xtr=(1621, 43) Xva=(417, 43) fold_AUC=0.8221 (30.6s)\n"}
+,{"stream_name":"stdout","time":2483.603174949,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s0_f2 Xtr=(1635, 43) Xva=(403, 43) fold_AUC=0.8126 (18.0s)\n"}
+,{"stream_name":"stdout","time":2501.727525695,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s0_f3 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.8145 (18.1s)\n"}
+,{"stream_name":"stdout","time":2507.535621439,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":2507.542561481,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":2531.347519792,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s0_f4 Xtr=(1631, 43) Xva=(407, 43) fold_AUC=0.8108 (29.6s)\n"}
+,{"stream_name":"stdout","time":2549.752392388,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s1_f0 Xtr=(1637, 43) Xva=(401, 43) fold_AUC=0.8240 (18.2s)\n"}
+,{"stream_name":"stdout","time":2567.80350875,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s1_f1 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8185 (18.1s)\n"}
+,{"stream_name":"stdout","time":2568.824516054,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s2_f2 Xtr=(1995, 247) Xva=(400, 247) fold_AUC=0.7857 (193.4s)\n"}
+,{"stream_name":"stdout","time":2597.622803139,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s1_f2 Xtr=(1632, 43) Xva=(406, 43) fold_AUC=0.8033 (29.8s)\n"}
+,{"stream_name":"stdout","time":2615.069918105,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s1_f3 Xtr=(1625, 43) Xva=(413, 43) fold_AUC=0.8424 (17.5s)\n"}
+,{"stream_name":"stdout","time":2632.713832272,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s1_f4 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8284 (17.6s)\n"}
+,{"stream_name":"stdout","time":2662.538552637,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s2_f0 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8301 (29.7s)\n"}
+,{"stream_name":"stdout","time":2681.131768164,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s2_f1 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.7960 (18.6s)\n"}
+,{"stream_name":"stdout","time":2699.461172311,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s2_f2 Xtr=(1638, 43) Xva=(400, 43) fold_AUC=0.7980 (18.3s)\n"}
+,{"stream_name":"stdout","time":2704.964227921,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":2704.966707675,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":2727.827365029,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s2_f3 Xtr=(1619, 43) Xva=(419, 43) fold_AUC=0.8122 (28.4s)\n"}
+,{"stream_name":"stdout","time":2745.600784734,"data":"[GPU1|TabICL+CB]   [exp010_catboost_meta] s2_f4 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.8208 (17.8s)\n"}
+,{"stream_name":"stdout","time":2745.782514796,"data":"[GPU1|TabICL+CB] [DONE OOF] exp010_catboost_meta | AUC=0.8161 (abs1=0.7845) | venues={'cav': 0.7966, 'kr': 0.8108, 'lics': 0.7574, 'lpnmr': 0.9179} (327.8s)\n"}
+,{"stream_name":"stdout","time":2764.342301713,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s2_f3 Xtr=(1995, 247) Xva=(419, 247) fold_AUC=0.8000 (195.5s)\n"}
+,{"stream_name":"stdout","time":2894.458575282,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":2894.459026323,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":2944.139499813,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_all] s2_f4 Xtr=(1996, 247) Xva=(405, 247) fold_AUC=0.8034 (179.8s)\n"}
+,{"stream_name":"stdout","time":2944.310566498,"data":"[GPU0|TabPFN] [DONE OOF] exp010_tabpfn_feat_all | AUC=0.7926 (abs1=0.7543) | venues={'cav': 0.772, 'kr': 0.7852, 'lics': 0.7223, 'lpnmr': 0.8962} (2882.1s)\n"}
+,{"stream_name":"stdout","time":3111.003530712,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":3111.004428595,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":3344.138596106,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":3344.139517254,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":3577.634545361,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":3577.635714855,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":3645.05183511,"data":"[GPU0|TabPFN] \n"}
+,{"stream_name":"stdout","time":3645.052746844,"data":"[GPU0|TabPFN] [tabpfn] Starting view=feat_noq10 (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":3748.456608943,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":3748.456961978,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":3796.226429472,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s0_f0 Xtr=(1995, 218) Xva=(406, 218) fold_AUC=0.7864 (151.2s)\n"}
+,{"stream_name":"stdout","time":3899.159654156,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":3899.160027494,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":3946.758152169,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s0_f1 Xtr=(1995, 218) Xva=(417, 218) fold_AUC=0.8067 (150.5s)\n"}
+,{"stream_name":"stdout","time":4049.634630612,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":4049.635509868,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":4097.348807068,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s0_f2 Xtr=(1995, 218) Xva=(403, 218) fold_AUC=0.7972 (150.6s)\n"}
+,{"stream_name":"stdout","time":4200.0556228,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":4200.056215103,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":4247.497987058,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s0_f3 Xtr=(1995, 218) Xva=(405, 218) fold_AUC=0.7881 (150.1s)\n"}
+,{"stream_name":"stdout","time":4350.493852111,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":4350.49507636,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":4397.922099092,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s0_f4 Xtr=(1996, 218) Xva=(407, 218) fold_AUC=0.7694 (150.4s)\n"}
+,{"stream_name":"stdout","time":4501.296588604,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":4501.296977293,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":4548.839953176,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s1_f0 Xtr=(1995, 218) Xva=(401, 218) fold_AUC=0.7897 (150.8s)\n"}
+,{"stream_name":"stdout","time":4651.857629251,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":4651.858124534,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":4699.519179422,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s1_f1 Xtr=(1995, 218) Xva=(409, 218) fold_AUC=0.8036 (150.7s)\n"}
+,{"stream_name":"stdout","time":4802.571659012,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":4802.572665404,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":4850.391233254,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s1_f2 Xtr=(1995, 218) Xva=(406, 218) fold_AUC=0.7581 (150.9s)\n"}
+,{"stream_name":"stdout","time":4953.440722355,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":4953.441613025,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":5001.36587162,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s1_f3 Xtr=(1995, 218) Xva=(413, 218) fold_AUC=0.8072 (150.9s)\n"}
+,{"stream_name":"stdout","time":5104.609179264,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":5104.610402348,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":5152.287846756,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s1_f4 Xtr=(1996, 218) Xva=(409, 218) fold_AUC=0.7947 (151.0s)\n"}
+,{"stream_name":"stdout","time":5255.931162031,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":5255.932306735,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":5303.952524152,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s2_f0 Xtr=(1995, 218) Xva=(409, 218) fold_AUC=0.8207 (151.5s)\n"}
+,{"stream_name":"stdout","time":5407.28248324,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":5407.2833988,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":5454.856942787,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s2_f1 Xtr=(1995, 218) Xva=(405, 218) fold_AUC=0.7617 (150.9s)\n"}
+,{"stream_name":"stdout","time":5557.702998207,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":5557.704074827,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":5605.663247587,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s2_f2 Xtr=(1995, 218) Xva=(400, 218) fold_AUC=0.7789 (150.8s)\n"}
+,{"stream_name":"stdout","time":5709.602610734,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":5709.602668074,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":5758.001824769,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s2_f3 Xtr=(1995, 218) Xva=(419, 218) fold_AUC=0.7957 (152.3s)\n"}
+,{"stream_name":"stdout","time":5861.271555516,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":5861.272774835,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":5908.770542811,"data":"[GPU0|TabPFN]   [exp010_tabpfn_feat_noq10] s2_f4 Xtr=(1996, 218) Xva=(405, 218) fold_AUC=0.7885 (150.8s)\n"}
+,{"stream_name":"stdout","time":5908.944538778,"data":"[GPU0|TabPFN] [DONE OOF] exp010_tabpfn_feat_noq10 | AUC=0.7883 (abs1=0.7491) | venues={'cav': 0.7714, 'kr': 0.7717, 'lics': 0.7189, 'lpnmr': 0.8971} (2263.9s)\n"}
+,{"stream_name":"stdout","time":6053.351611036,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":6053.351709789,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":6261.782569069,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":6261.783436556,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":6470.149646448,"data":"[GPU0|TabPFN] /usr/local/lib/python3.13/dist-packages/tabpfn/preprocessing/ensemble.py:251: UserWarning: Feature subsampling is active, but at least one preprocessing pipeline uses data dependent feature exampnsion (for example one-hot encoding). The subsampling budget is computed without accounting for the additional columns created by this expansion (which depends on training data cardinality). The actual number of features per estimator may exceed `max_features_per_estimator` for those pipelines.\n"}
+,{"stream_name":"stdout","time":6470.150307071,"data":"[GPU0|TabPFN]   self.subsample_feature_indices = _get_subsample_feature_indices(\n"}
+,{"stream_name":"stdout","time":6534.466421777,"data":"[GPU0|TabPFN] \n"}
+,{"stream_name":"stdout","time":6534.467479697,"data":"[GPU0|TabPFN] [tabpfn] Starting view=meta (15 folds + 3-seed Test)...\n"}
+,{"stream_name":"stdout","time":6558.145474322,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s0_f0 Xtr=(1632, 43) Xva=(406, 43) fold_AUC=0.8432 (23.7s)\n"}
+,{"stream_name":"stdout","time":6582.009365529,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s0_f1 Xtr=(1621, 43) Xva=(417, 43) fold_AUC=0.8313 (23.9s)\n"}
+,{"stream_name":"stdout","time":6606.476915098,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s0_f2 Xtr=(1635, 43) Xva=(403, 43) fold_AUC=0.8260 (24.5s)\n"}
+,{"stream_name":"stdout","time":6630.416620382,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s0_f3 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.8113 (23.9s)\n"}
+,{"stream_name":"stdout","time":6654.052865234,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s0_f4 Xtr=(1631, 43) Xva=(407, 43) fold_AUC=0.8126 (23.6s)\n"}
+,{"stream_name":"stdout","time":6678.024080331,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s1_f0 Xtr=(1637, 43) Xva=(401, 43) fold_AUC=0.8197 (23.8s)\n"}
+,{"stream_name":"stdout","time":6702.012690898,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s1_f1 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8130 (24.0s)\n"}
+,{"stream_name":"stdout","time":6725.869932873,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s1_f2 Xtr=(1632, 43) Xva=(406, 43) fold_AUC=0.8066 (23.8s)\n"}
+,{"stream_name":"stdout","time":6749.791751633,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s1_f3 Xtr=(1625, 43) Xva=(413, 43) fold_AUC=0.8466 (23.9s)\n"}
+,{"stream_name":"stdout","time":6773.275238442,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s1_f4 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8311 (23.5s)\n"}
+,{"stream_name":"stdout","time":6797.463423036,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s2_f0 Xtr=(1629, 43) Xva=(409, 43) fold_AUC=0.8446 (24.1s)\n"}
+,{"stream_name":"stdout","time":6821.23129986,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s2_f1 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.7998 (23.8s)\n"}
+,{"stream_name":"stdout","time":6845.110826673,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s2_f2 Xtr=(1638, 43) Xva=(400, 43) fold_AUC=0.8087 (23.9s)\n"}
+,{"stream_name":"stdout","time":6869.129051114,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s2_f3 Xtr=(1619, 43) Xva=(419, 43) fold_AUC=0.8310 (24.0s)\n"}
+,{"stream_name":"stdout","time":6893.203633911,"data":"[GPU0|TabPFN]   [exp010_tabpfn_meta] s2_f4 Xtr=(1633, 43) Xva=(405, 43) fold_AUC=0.8288 (24.1s)\n"}
+,{"stream_name":"stdout","time":6893.370161015,"data":"[GPU0|TabPFN] [DONE OOF] exp010_tabpfn_meta | AUC=0.8223 (abs1=0.7908) | venues={'cav': 0.8072, 'kr': 0.8149, 'lics': 0.767, 'lpnmr': 0.9283} (358.9s)\n"}
+,{"stream_name":"stdout","time":6990.152821747,"data":"Workers exited: {'GPU0|TabPFN': 0, 'GPU1|TabICL+CB': 0} in 115.5 min\n"}
+,{"stream_name":"stdout","time":6992.858072176,"data":"\n"}
+,{"stream_name":"stdout","time":6992.858111799,"data":"Baseline EXP007_v2 FixedT55=0.63768 | AUC=0.8249 (abs1=0.7938)\n"}
+,{"stream_name":"stdout","time":6992.858116842,"data":"\n"}
+,{"stream_name":"stdout","time":6992.858120838,"data":"=== EXP-010 STANDALONE \u0026 BLEND BENCHMARK (15-FOLD FixedT55 vs EXP007_v2) ===\n"}
+,{"stream_name":"stdout","time":6992.858125921,"data":"  exp010_catboost_feat_all     | AUC=0.7852 (abs1=0.7475) corr=0.910 T55=0.61327 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6992.91868458,"data":"  exp010_catboost_feat_noq10   | AUC=0.7809 (abs1=0.7429) corr=0.903 T55=0.61022 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6992.980946787,"data":"  exp010_catboost_meta         | AUC=0.8161 (abs1=0.7845) corr=0.964 T55=0.63301 | best_w=0.05 -\u003e blend=0.63790 d=+0.00022 (10/15) {'0': 0.0005, '1': -0.0002, '2': 0.00037}\n"}
+,{"stream_name":"stdout","time":6993.040275386,"data":"  exp010_tabicl_feat_all       | AUC=0.7911 (abs1=0.7538) corr=0.908 T55=0.61496 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.060613771,"data":"\n"}
+,{"stream_name":"stdout","time":6993.060630902,"data":"Baseline EXP007_v2 FixedT55=0.63768 | AUC=0.8249 (abs1=0.7938)\n"}
+,{"stream_name":"stdout","time":6993.060643425,"data":"\n"}
+,{"stream_name":"stdout","time":6993.060649232,"data":"=== EXP-010 STANDALONE \u0026 BLEND BENCHMARK (15-FOLD FixedT55 vs EXP007_v2) ===\n"}
+,{"stream_name":"stdout","time":6993.060655838,"data":"  exp010_catboost_feat_all     | AUC=0.7852 (abs1=0.7475) corr=0.910 T55=0.61327 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.060661129,"data":"  exp010_catboost_feat_noq10   | AUC=0.7809 (abs1=0.7429) corr=0.903 T55=0.61022 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.060666456,"data":"  exp010_catboost_meta         | AUC=0.8161 (abs1=0.7845) corr=0.964 T55=0.63301 | best_w=0.05 -\u003e blend=0.63790 d=+0.00022 (10/15) {'0': 0.0005, '1': -0.0002, '2': 0.00037}\n"}
+,{"stream_name":"stdout","time":6993.06068455,"data":"  exp010_tabicl_feat_all       | AUC=0.7911 (abs1=0.7538) corr=0.908 T55=0.61496 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.09992822,"data":"  exp010_tabicl_feat_noq10     | AUC=0.7878 (abs1=0.7485) corr=0.905 T55=0.61280 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.159500052,"data":"  exp010_tabicl_meta           | AUC=0.8220 (abs1=0.7901) corr=0.984 T55=0.63384 | best_w=0.05 -\u003e blend=0.63785 d=+0.00018 (10/15) {'0': 0.00064, '1': -9e-05, '2': -2e-05}\n"}
+,{"stream_name":"stdout","time":6993.2187831,"data":"  exp010_tabpfn_feat_all       | AUC=0.7926 (abs1=0.7543) corr=0.914 T55=0.61338 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.277685277,"data":"  exp010_tabpfn_feat_noq10     | AUC=0.7883 (abs1=0.7491) corr=0.909 T55=0.61210 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.302692978,"data":"  exp010_tabicl_feat_noq10     | AUC=0.7878 (abs1=0.7485) corr=0.905 T55=0.61280 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.302711155,"data":"  exp010_tabicl_meta           | AUC=0.8220 (abs1=0.7901) corr=0.984 T55=0.63384 | best_w=0.05 -\u003e blend=0.63785 d=+0.00018 (10/15) {'0': 0.00064, '1': -9e-05, '2': -2e-05}\n"}
+,{"stream_name":"stdout","time":6993.302717539,"data":"  exp010_tabpfn_feat_all       | AUC=0.7926 (abs1=0.7543) corr=0.914 T55=0.61338 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.302722675,"data":"  exp010_tabpfn_feat_noq10     | AUC=0.7883 (abs1=0.7491) corr=0.909 T55=0.61210 | best_w=0.00 -\u003e blend=0.63768 d=+0.00000 ( 0/15) {'0': 0.0, '1': 0.0, '2': 0.0}\n"}
+,{"stream_name":"stdout","time":6993.339157395,"data":"  exp010_tabpfn_meta           | AUC=0.8223 (abs1=0.7908) corr=0.984 T55=0.63412 | best_w=0.05 -\u003e blend=0.63771 d=+0.00003 ( 8/15) {'0': 0.00056, '1': -0.0003, '2': -0.00015}\n"}
+,{"stream_name":"stdout","time":6993.376128565,"data":"\n"}
+,{"stream_name":"stdout","time":6993.376143818,"data":"  Meta ensemble (tabpfn+tabicl+catboost) standalone T55=0.63573, AUC=0.8218\n"}
+,{"stream_name":"stdout","time":6993.376155022,"data":"    (1-0.10)*V2 + 0.10*TabEns -\u003e T55=0.63790 d=+0.00022 ( 8/15) AUC=0.8249\n"}
+,{"stream_name":"stdout","time":6993.376158477,"data":"    (1-0.20)*V2 + 0.20*TabEns -\u003e T55=0.63710 d=-0.00057 ( 5/15) AUC=0.8249\n"}
+,{"stream_name":"stdout","time":6993.37617763,"data":"    (1-0.30)*V2 + 0.30*TabEns -\u003e T55=0.63697 d=-0.00071 ( 7/15) AUC=0.8248\n"}
+,{"stream_name":"stdout","time":6993.376181737,"data":"    (1-0.40)*V2 + 0.40*TabEns -\u003e T55=0.63705 d=-0.00062 ( 7/15) AUC=0.8247\n"}
+,{"stream_name":"stdout","time":6993.376185507,"data":"\n"}
+,{"stream_name":"stdout","time":6993.376189112,"data":"Saved /kaggle/working/exp010_outputs/exp010_kaggle_summary.json\n"}
+,{"stream_name":"stdout","time":6993.542002524,"data":"  exp010_tabpfn_meta           | AUC=0.8223 (abs1=0.7908) corr=0.984 T55=0.63412 | best_w=0.05 -\u003e blend=0.63771 d=+0.00003 ( 8/15) {'0': 0.00056, '1': -0.0003, '2': -0.00015}\n"}
+,{"stream_name":"stdout","time":6993.542038344,"data":"\n"}
+,{"stream_name":"stdout","time":6993.542042089,"data":"  Meta ensemble (tabpfn+tabicl+catboost) standalone T55=0.63573, AUC=0.8218\n"}
+,{"stream_name":"stdout","time":6993.542044902,"data":"    (1-0.10)*V2 + 0.10*TabEns -\u003e T55=0.63790 d=+0.00022 ( 8/15) AUC=0.8249\n"}
+,{"stream_name":"stdout","time":6993.542088557,"data":"    (1-0.20)*V2 + 0.20*TabEns -\u003e T55=0.63710 d=-0.00057 ( 5/15) AUC=0.8249\n"}
+,{"stream_name":"stdout","time":6993.542093924,"data":"    (1-0.30)*V2 + 0.30*TabEns -\u003e T55=0.63697 d=-0.00071 ( 7/15) AUC=0.8248\n"}
+,{"stream_name":"stdout","time":6993.542098254,"data":"    (1-0.40)*V2 + 0.40*TabEns -\u003e T55=0.63705 d=-0.00062 ( 7/15) AUC=0.8247\n"}
+,{"stream_name":"stdout","time":6993.542102124,"data":"\n"}
+,{"stream_name":"stdout","time":6993.542105483,"data":"Saved /kaggle/working/exp010_outputs/exp010_kaggle_summary.json\n"}
+,{"stream_name":"stdout","time":6994.002300815,"data":"\n"}
+,{"stream_name":"stdout","time":6994.00232606,"data":"=== EXP-010 OUTPUT MANIFEST (total elapsed 116.4 min) ===\n"}
+,{"stream_name":"stdout","time":6994.002338779,"data":"  exp010_catboost_feat_all_oof.csv              788.2 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002342429,"data":"  exp010_catboost_feat_noq10_oof.csv            788.0 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002364514,"data":"  exp010_catboost_meta_oof.csv                  790.3 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002369317,"data":"  exp010_kaggle_summary.json                      3.0 KB | \n"}
+,{"stream_name":"stdout","time":6994.002373998,"data":"  exp010_tabicl_feat_all_oof.csv                792.4 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002378283,"data":"  exp010_tabicl_feat_noq10_oof.csv              792.2 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002382398,"data":"  exp010_tabicl_meta_oof.csv                    793.1 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002387048,"data":"  exp010_tabpfn_feat_all_oof.csv                792.6 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.00239166,"data":"  exp010_tabpfn_feat_noq10_oof.csv              792.0 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002395648,"data":"  exp010_tabpfn_meta_oof.csv                    792.9 KB | rows=6114\n"}
+,{"stream_name":"stdout","time":6994.002399619,"data":"  test_pred_exp010_catboost_feat_all.npz         34.2 KB | te_n=596, mean_pb=0.606\n"}
+,{"stream_name":"stdout","time":6994.002403657,"data":"  test_pred_exp010_catboost_feat_noq10.npz       34.2 KB | te_n=596, mean_pb=0.606\n"}
+,{"stream_name":"stdout","time":6994.00240946,"data":"  test_pred_exp010_catboost_meta.npz             34.2 KB | te_n=596, mean_pb=0.602\n"}
+,{"stream_name":"stdout","time":6994.00241837,"data":"  test_pred_exp010_tabicl_feat_all.npz           34.2 KB | te_n=596, mean_pb=0.602\n"}
+,{"stream_name":"stdout","time":6994.002421222,"data":"  test_pred_exp010_tabicl_feat_noq10.npz         34.2 KB | te_n=596, mean_pb=0.605\n"}
+,{"stream_name":"stdout","time":6994.002423953,"data":"  test_pred_exp010_tabicl_meta.npz               34.2 KB | te_n=596, mean_pb=0.594\n"}
+,{"stream_name":"stdout","time":6994.002426835,"data":"  test_pred_exp010_tabpfn_feat_all.npz           34.2 KB | te_n=596, mean_pb=0.594\n"}
+,{"stream_name":"stdout","time":6994.002429688,"data":"  test_pred_exp010_tabpfn_feat_noq10.npz         34.2 KB | te_n=596, mean_pb=0.600\n"}
+,{"stream_name":"stdout","time":6994.002432405,"data":"  test_pred_exp010_tabpfn_meta.npz               34.2 KB | te_n=596, mean_pb=0.593\n"}
+,{"stream_name":"stdout","time":6994.00243529,"data":"\n"}
+,{"stream_name":"stdout","time":6994.002437857,"data":"--- exp010_kaggle_summary.json ---\n"}
+,{"stream_name":"stdout","time":6994.002440529,"data":"{\n"}
+,{"stream_name":"stdout","time":6994.002443104,"data":"  \"baseline_v2\": {\n"}
+,{"stream_name":"stdout","time":6994.002445943,"data":"    \"T55\": 0.63768,\n"}
+,{"stream_name":"stdout","time":6994.002489014,"data":"    \"auc\": 0.8249\n"}
+,{"stream_name":"stdout","time":6994.002498372,"data":"  },\n"}
+,{"stream_name":"stdout","time":6994.002502342,"data":"  \"models\": [\n"}
+,{"stream_name":"stdout","time":6994.002506189,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.002509958,"data":"      \"model\": \"exp010_catboost_feat_all\",\n"}
+,{"stream_name":"stdout","time":6994.002514106,"data":"      \"auc\": 0.7852,\n"}
+,{"stream_name":"stdout","time":6994.002517963,"data":"      \"auc_abs1\": 0.7475,\n"}
+,{"stream_name":"stdout","time":6994.002524049,"data":"      \"standalone_T55\": 0.61327,\n"}
+,{"stream_name":"stdout","time":6994.002532256,"data":"      \"corr_v2\": 0.9095,\n"}
+,{"stream_name":"stdout","time":6994.002535002,"data":"      \"best_w\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002537608,"data":"      \"blend_T55\": 0.63768,\n"}
+,{"stream_name":"stdout","time":6994.002540217,"data":"      \"delta_vs_v2\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002542864,"data":"      \"wins_15\": 0,\n"}
+,{"stream_name":"stdout","time":6994.002545551,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.00254812,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002550771,"data":"        \"1\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002553362,"data":"        \"2\": 0.0\n"}
+,{"stream_name":"stdout","time":6994.00255607,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.002558752,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.002581598,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.00258618,"data":"      \"model\": \"exp010_catboost_feat_noq10\",\n"}
+,{"stream_name":"stdout","time":6994.002591432,"data":"      \"auc\": 0.7809,\n"}
+,{"stream_name":"stdout","time":6994.002595748,"data":"      \"auc_abs1\": 0.7429,\n"}
+,{"stream_name":"stdout","time":6994.002602143,"data":"      \"standalone_T55\": 0.61022,\n"}
+,{"stream_name":"stdout","time":6994.002606684,"data":"      \"corr_v2\": 0.9028,\n"}
+,{"stream_name":"stdout","time":6994.002611426,"data":"      \"best_w\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002615679,"data":"      \"blend_T55\": 0.63768,\n"}
+,{"stream_name":"stdout","time":6994.002619693,"data":"      \"delta_vs_v2\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002623737,"data":"      \"wins_15\": 0,\n"}
+,{"stream_name":"stdout","time":6994.002627651,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.002631393,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.00263524,"data":"        \"1\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002639802,"data":"        \"2\": 0.0\n"}
+,{"stream_name":"stdout","time":6994.002644509,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.002648074,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.002651466,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.00265501,"data":"      \"model\": \"exp010_catboost_meta\",\n"}
+,{"stream_name":"stdout","time":6994.002659048,"data":"      \"auc\": 0.8161,\n"}
+,{"stream_name":"stdout","time":6994.002662637,"data":"      \"auc_abs1\": 0.7845,\n"}
+,{"stream_name":"stdout","time":6994.002666401,"data":"      \"standalone_T55\": 0.63301,\n"}
+,{"stream_name":"stdout","time":6994.00267015,"data":"      \"corr_v2\": 0.9639,\n"}
+,{"stream_name":"stdout","time":6994.002673918,"data":"      \"best_w\": 0.05,\n"}
+,{"stream_name":"stdout","time":6994.002678069,"data":"      \"blend_T55\": 0.6379,\n"}
+,{"stream_name":"stdout","time":6994.002681854,"data":"      \"delta_vs_v2\": 0.00022,\n"}
+,{"stream_name":"stdout","time":6994.00269277,"data":"      \"wins_15\": 10,\n"}
+,{"stream_name":"stdout","time":6994.002697057,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.002700875,"data":"        \"0\": 0.0005,\n"}
+,{"stream_name":"stdout","time":6994.002704786,"data":"        \"1\": -0.0002,\n"}
+,{"stream_name":"stdout","time":6994.002709237,"data":"        \"2\": 0.00037\n"}
+,{"stream_name":"stdout","time":6994.002714093,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.002718157,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.002722074,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.00272637,"data":"      \"model\": \"exp010_tabicl_feat_all\",\n"}
+,{"stream_name":"stdout","time":6994.002730637,"data":"      \"auc\": 0.7911,\n"}
+,{"stream_name":"stdout","time":6994.00273445,"data":"      \"auc_abs1\": 0.7538,\n"}
+,{"stream_name":"stdout","time":6994.002738334,"data":"      \"standalone_T55\": 0.61496,\n"}
+,{"stream_name":"stdout","time":6994.00274226,"data":"      \"corr_v2\": 0.9083,\n"}
+,{"stream_name":"stdout","time":6994.002746171,"data":"      \"best_w\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002749973,"data":"      \"blend_T55\": 0.63768,\n"}
+,{"stream_name":"stdout","time":6994.002753812,"data":"      \"delta_vs_v2\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002757605,"data":"      \"wins_15\": 0,\n"}
+,{"stream_name":"stdout","time":6994.002761437,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.002765189,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002769017,"data":"        \"1\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002774775,"data":"        \"2\": 0.0\n"}
+,{"stream_name":"stdout","time":6994.002778798,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.002782475,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.002788149,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.002793145,"data":"      \"model\": \"exp010_tabicl_feat_noq10\",\n"}
+,{"stream_name":"stdout","time":6994.00279812,"data":"      \"auc\": 0.7878,\n"}
+,{"stream_name":"stdout","time":6994.002802946,"data":"      \"auc_abs1\": 0.7485,\n"}
+,{"stream_name":"stdout","time":6994.002807229,"data":"      \"standalone_T55\": 0.6128,\n"}
+,{"stream_name":"stdout","time":6994.00281112,"data":"      \"corr_v2\": 0.9046,\n"}
+,{"stream_name":"stdout","time":6994.002814941,"data":"      \"best_w\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.0028195,"data":"      \"blend_T55\": 0.63768,\n"}
+,{"stream_name":"stdout","time":6994.002824469,"data":"      \"delta_vs_v2\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002829237,"data":"      \"wins_15\": 0,\n"}
+,{"stream_name":"stdout","time":6994.002833818,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.002838728,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002843574,"data":"        \"1\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.00284824,"data":"        \"2\": 0.0\n"}
+,{"stream_name":"stdout","time":6994.00285302,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.002857678,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.002861195,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.002864973,"data":"      \"model\": \"exp010_tabicl_meta\",\n"}
+,{"stream_name":"stdout","time":6994.002868896,"data":"      \"auc\": 0.822,\n"}
+,{"stream_name":"stdout","time":6994.002873014,"data":"      \"auc_abs1\": 0.7901,\n"}
+,{"stream_name":"stdout","time":6994.002877937,"data":"      \"standalone_T55\": 0.63384,\n"}
+,{"stream_name":"stdout","time":6994.002887404,"data":"      \"corr_v2\": 0.9838,\n"}
+,{"stream_name":"stdout","time":6994.002892348,"data":"      \"best_w\": 0.05,\n"}
+,{"stream_name":"stdout","time":6994.002896252,"data":"      \"blend_T55\": 0.63785,\n"}
+,{"stream_name":"stdout","time":6994.002900281,"data":"      \"delta_vs_v2\": 0.00018,\n"}
+,{"stream_name":"stdout","time":6994.002904331,"data":"      \"wins_15\": 10,\n"}
+,{"stream_name":"stdout","time":6994.002908721,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.002913237,"data":"        \"0\": 0.00064,\n"}
+,{"stream_name":"stdout","time":6994.002917194,"data":"        \"1\": -9e-05,\n"}
+,{"stream_name":"stdout","time":6994.002921024,"data":"        \"2\": -2e-05\n"}
+,{"stream_name":"stdout","time":6994.002925455,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.002930209,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.00293494,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.002939255,"data":"      \"model\": \"exp010_tabpfn_feat_all\",\n"}
+,{"stream_name":"stdout","time":6994.002943464,"data":"      \"auc\": 0.7926,\n"}
+,{"stream_name":"stdout","time":6994.002948051,"data":"      \"auc_abs1\": 0.7543,\n"}
+,{"stream_name":"stdout","time":6994.002952255,"data":"      \"standalone_T55\": 0.61338,\n"}
+,{"stream_name":"stdout","time":6994.002956665,"data":"      \"corr_v2\": 0.914,\n"}
+,{"stream_name":"stdout","time":6994.002960483,"data":"      \"best_w\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002964881,"data":"      \"blend_T55\": 0.63768,\n"}
+,{"stream_name":"stdout","time":6994.002969438,"data":"      \"delta_vs_v2\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002973916,"data":"      \"wins_15\": 0,\n"}
+,{"stream_name":"stdout","time":6994.002977752,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.002981506,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002985255,"data":"        \"1\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.002989059,"data":"        \"2\": 0.0\n"}
+,{"stream_name":"stdout","time":6994.002992945,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.002996719,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.003000265,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.003004136,"data":"      \"model\": \"exp010_tabpfn_feat_noq10\",\n"}
+,{"stream_name":"stdout","time":6994.003007837,"data":"      \"auc\": 0.7883,\n"}
+,{"stream_name":"stdout","time":6994.003014046,"data":"      \"auc_abs1\": 0.7491,\n"}
+,{"stream_name":"stdout","time":6994.003018173,"data":"      \"standalone_T55\": 0.6121,\n"}
+,{"stream_name":"stdout","time":6994.003024944,"data":"      \"corr_v2\": 0.9092,\n"}
+,{"stream_name":"stdout","time":6994.003029048,"data":"      \"best_w\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.003032995,"data":"      \"blend_T55\": 0.63768,\n"}
+,{"stream_name":"stdout","time":6994.003036736,"data":"      \"delta_vs_v2\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.003040626,"data":"      \"wins_15\": 0,\n"}
+,{"stream_name":"stdout","time":6994.003044633,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.003048458,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.003052697,"data":"        \"1\": 0.0,\n"}
+,{"stream_name":"stdout","time":6994.003057578,"data":"        \"2\": 0.0\n"}
+,{"stream_name":"stdout","time":6994.003061257,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.003064955,"data":"    },\n"}
+,{"stream_name":"stdout","time":6994.003068776,"data":"    {\n"}
+,{"stream_name":"stdout","time":6994.003072627,"data":"      \"model\": \"exp010_tabpfn_meta\",\n"}
+,{"stream_name":"stdout","time":6994.00308344,"data":"      \"auc\": 0.8223,\n"}
+,{"stream_name":"stdout","time":6994.003087576,"data":"      \"auc_abs1\": 0.7908,\n"}
+,{"stream_name":"stdout","time":6994.003091617,"data":"      \"standalone_T55\": 0.63412,\n"}
+,{"stream_name":"stdout","time":6994.003095472,"data":"      \"corr_v2\": 0.9842,\n"}
+,{"stream_name":"stdout","time":6994.003099358,"data":"      \"best_w\": 0.05,\n"}
+,{"stream_name":"stdout","time":6994.00310325,"data":"      \"blend_T55\": 0.63771,\n"}
+,{"stream_name":"stdout","time":6994.003107138,"data":"      \"delta_vs_v2\": 3e-05,\n"}
+,{"stream_name":"stdout","time":6994.003111024,"data":"      \"wins_15\": 8,\n"}
+,{"stream_name":"stdout","time":6994.00311499,"data":"      \"seed_d\": {\n"}
+,{"stream_name":"stdout","time":6994.003119099,"data":"        \"0\": 0.00056,\n"}
+,{"stream_name":"stdout","time":6994.003123116,"data":"        \"1\": -0.0003,\n"}
+,{"stream_name":"stdout","time":6994.003127065,"data":"        \"2\": -0.00015\n"}
+,{"stream_name":"stdout","time":6994.003131064,"data":"      }\n"}
+,{"stream_name":"stdout","time":6994.003135579,"data":"    }\n"}
+,{"stream_name":"stdout","time":6994.00313955,"data":"  ]\n"}
+,{"stream_name":"stdout","time":6994.00314353,"data":"}\n"}
+,{"stream_name":"stderr","time":6997.465732869,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6997.465759251,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6997.602840929,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6997.602864052,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6998.33311652,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6998.43384441,"data":"[NbConvertApp] Writing 69151 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":7000.98921065,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7001.532729893,"data":"[NbConvertApp] Writing 362557 bytes to __results__.html\n"}
+]

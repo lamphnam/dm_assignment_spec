@@ -1,0 +1,17 @@
+{
+  "kept": [
+    [
+      "joint_specter2",
+      0.8018
+    ],
+    [
+      "joint_bge_large",
+      0.8016
+    ],
+    [
+      "joint_e5_large",
+      0.8021
+    ]
+  ],
+  "mean_full_pb": 0.6302
+}

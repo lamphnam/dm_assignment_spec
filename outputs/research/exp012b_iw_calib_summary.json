@@ -1,0 +1,105 @@
+{
+  "iw_ablation": {
+    "unweighted": {
+      "auc": 0.804,
+      "T55": 0.62456,
+      "TestW_T55": 0.61831
+    },
+    "importance_weighted": {
+      "auc": 0.8043,
+      "T55": 0.62509,
+      "TestW_T55": 0.61901
+    },
+    "saved_iw": true
+  },
+  "calibration_audit": [
+    {
+      "base": "EXP007_v2",
+      "cal": "Raw",
+      "T55": 0.63768,
+      "P0": 0.63581,
+      "P3": 0.63493,
+      "TestW_T55": 0.63321,
+      "ECE": 0.0409,
+      "Brier": 0.1657,
+      "wr298_vs_raw": 0.0
+    },
+    {
+      "base": "EXP007_v2",
+      "cal": "Platt_az_b",
+      "T55": 0.63481,
+      "P0": 0.63533,
+      "P3": 0.63521,
+      "TestW_T55": 0.6292,
+      "ECE": 0.0155,
+      "Brier": 0.1642,
+      "wr298_vs_raw": 0.2714
+    },
+    {
+      "base": "EXP007_v2",
+      "cal": "PureShift_b",
+      "T55": 0.63425,
+      "P0": 0.635,
+      "P3": 0.63516,
+      "TestW_T55": 0.62838,
+      "ECE": 0.0347,
+      "Brier": 0.1655,
+      "wr298_vs_raw": 0.2619
+    },
+    {
+      "base": "EXP007_v2",
+      "cal": "FixedPrior_-0.14",
+      "T55": 0.63572,
+      "P0": 0.6358,
+      "P3": 0.63485,
+      "TestW_T55": 0.63028,
+      "ECE": 0.0354,
+      "Brier": 0.1652,
+      "wr298_vs_raw": 0.3048
+    },
+    {
+      "base": "CleanHyb_v3_EqV2",
+      "cal": "Raw",
+      "T55": 0.63794,
+      "P0": 0.63704,
+      "P3": 0.63498,
+      "TestW_T55": 0.63349,
+      "ECE": 0.0399,
+      "Brier": 0.1657,
+      "wr298_vs_raw": 0.0
+    },
+    {
+      "base": "CleanHyb_v3_EqV2",
+      "cal": "Platt_az_b",
+      "T55": 0.63479,
+      "P0": 0.63542,
+      "P3": 0.63503,
+      "TestW_T55": 0.62927,
+      "ECE": 0.0163,
+      "Brier": 0.1642,
+      "wr298_vs_raw": 0.2286
+    },
+    {
+      "base": "CleanHyb_v3_EqV2",
+      "cal": "PureShift_b",
+      "T55": 0.63406,
+      "P0": 0.63486,
+      "P3": 0.63498,
+      "TestW_T55": 0.62822,
+      "ECE": 0.0353,
+      "Brier": 0.1655,
+      "wr298_vs_raw": 0.1952
+    },
+    {
+      "base": "CleanHyb_v3_EqV2",
+      "cal": "FixedPrior_-0.14",
+      "T55": 0.63556,
+      "P0": 0.6351,
+      "P3": 0.63497,
+      "TestW_T55": 0.63024,
+      "ECE": 0.0354,
+      "Brier": 0.1652,
+      "wr298_vs_raw": 0.2476
+    }
+  ]
+}

@@ -485,3 +485,30 @@ Xác nhận 15 fold (seeds 0, 1, 2):
   - So với `submissions/exp006_v1.csv` (`356` bài): chung `349`, bỏ `7` (`1013, 1042, 1581, 1992, 2460, 2501, 2514`), thêm `5` (`885, 937, 1851, 1910, 2381`), tổng khác `12` (`Jaccard 0.967`), Spearman `0.988`, Kendall tau-b `0.910`, `Top-25 overlap = 0.92`. Cứu lại toàn bộ 4 bài lõi từng bị `exp007_v1` loại oan (`1723, 1908, 2854, 2265`) và loại toàn bộ 4 bài nhiễu từng bị `exp007_v1` thêm nhầm (`1032, 1931, 2052, 2900`).
 - **File:** `submissions/exp007_v2.csv`, SHA-256 `3341aac6c0167b738b01ba69489ddafe2c09d8f1a9e7ca5fdaa0ac74418c3cf7`, validator `VALID`. `outputs/exp007_v2/report.json`.
 - **Có nộp không?** Có, lượt #7 (sinh viên tự nộp, 2026-12-03 ~14:06 UTC, dùng hết 3/3 quota ngày UTC 2026-12-03). **Public `0.67489`** (**Personal best**, **`+0.00203`** so với `exp006_v1` `0.67286` — đòn bẩy `1.26×` từ `+0.00161` clean CV; **`+0.00216`** so với `exp007_v1` `0.67273`), giữ **hạng 5** (sát #4 Nhóm 7 `0.67610`, #3 Data Hiding `0.67698`, #2 B.F.S `0.67700`). CV lệch LB `+0.0372`. Kiểm toán lỗi 15 fold: nút thắt chính nằm ở nhóm `has_abs=1` (`AUC 0.7938`, `lics 0.7685`, `cav 0.8130`), khoảng trống chọn bài `+0.1041` so với thứ tự `+0.0185`.
+
+---
+
+## EXP-011 — `joint_text` 5-Encoder Suite + Hybrid Ordinal-RankNet + Fold-Isolated Soft Pseudo-Labeling (`Kaggle GPU T4 x2`)
+- **Kernel:** `namphmhong1/co3029-exp011-joint-pl-t4x2` (chạy sạch `36,009s ≈ 10h00m` trên 2× T4).
+- **Stage 1 (`joint_text`, LLRD `0.92`, 5× MSD Cosine Head, Ordinal + `0.25*RankNet`):**
+  - `joint_specter2`: `AUC=0.8018`, `T55=0.62144`; `joint_scincl`: `AUC=0.7881`, `T55=0.61603`; `joint_bge_large`: `AUC=0.8016`, `T55=0.62251`; `joint_e5_large`: `AUC=0.8021` (**`lics=0.7495`**), `T55=0.61932`; `joint_modernbert_large`: `AUC=0.7589`, `T55=0.58946` (yếu).
+- **Stage 2 (Fold-Isolated Soft Pseudo-Labeling `pl_weight=0.45`, giữ `joint_specter2 + joint_bge_large + joint_e5_large`):**
+  - `joint_pl_specter2`: **`AUC=0.8055`** (`+0.0037` vs Stage 1, `kr=0.8066`, `lics=0.7427`, `lpnmr=0.9300`), `T55=0.62478`, `TestW_T55=0.61890`.
+  - `joint_pl_bge_large`: **`AUC=0.8055`** (`cav=0.7899`, `abs1=0.7722`), `T55=0.62387`, `TestW_T55=0.61746`.
+  - `joint_pl_modernbert_large`: `AUC=0.7754` (`+0.0165`), `T55=0.60171` (vẫn yếu nên loại khỏi ensemble).
+- **Phân tích rã thành phần & Keep-`ctx` (`scripts/build_exp011_submission.py`):**
+  - Giảm tỷ trọng `EXP-006 ctx` (`AUC=0.8174`) làm tụt `FixedT55`; giữ nguyên `0.32*ctx` và nâng nửa slot `0.18*abs_sp2` bằng `jpl3 = 0.4*joint_pl_specter2 + 0.4*joint_pl_bge_large + 0.2*joint_e5_large` cùng `exp012b_embed_q10_s2_iw` và `3% exp012a_s2_text_lin` (`KeepCtx_Sp9_J3_9_eq_iw_s2_03 + FixedT55`) vượt toàn bộ 4 tiêu chí kiểm định so với `EXP-007 v2`:
+    - `FixedT55 = 0.63791` (`+0.00023`), `SmoothT = 0.63747` (`+0.00077` vs `0.63670`), `TestW_T55 = 0.63327` (`+0.00006` vs `0.63321`), **`AUC = 0.8257`** (`+0.0008`, `abs1 0.7945`, `cav 0.8149`, `lics 0.7689`).
+- **File:** `submissions/exp011_v1.csv`, SHA-256 `bcfb4e5d5c40ae9fded9f1aec8352a78e6eb7d003a9c3d8f78c82590c6bf8465`, validator `VALID`, chọn `354/596` (`kr 119, cav 112, lics 87, lpnmr 36`, `0` tie), Spearman `0.99588` vs `exp007_v2` (trùng `351`, `+3 lics` / `−3`). Lưu tại `outputs/exp011_v1/report.json`.
+- **Có nộp không?** Có, lượt #8 (2026-12-04 ~16:51 UTC). **Public `0.67589`** (`+0.00100` so với `exp007_v2` `0.67489`).
+- **Bản nâng cấp `exp011_v2` (`KeepCtx_E25_Sp5_J3_18_eq_iw_s2_03 + FixedT55`):** giữ `0.32*ctx`, tăng gấp đôi `EXP-011 PL` (`jpl3` lên `0.18`), `E4 0.25 + abs_sp2 0.05 + eq_iw 0.15 + knn 0.05 + 3% s2_text_lin`. Đạt `FixedT55=0.63800` (`8/15` wins), `P0=0.63800` (`w298=72.4%`), **`AUC=0.8262`** (`cav 0.8156`). File `submissions/exp011_v2.csv`, SHA-256 `a04ef4e672ebfba046705fe71edda2828a5f2f8cb141ea81728a5835460bd742`, `VALID`, chọn `354/596` (`0` tie). **Có nộp không?** Có, lượt #9 (2026-12-04 ~16:55 UTC). **Public `0.67796`** (**Personal best, nhảy lên Hạng #2 Public LB**, `+0.00207` vs `exp011_v1`, `+0.00307` vs `exp007_v2`, chỉ còn cách #1 `Groan tube` `0.68281` đúng `0.00485`). Lưu tại `outputs/exp011_v2/report.json`.
+
+---
+
+## EXP-012 — Semantic Scholar `94%` Coverage + Importance Weighting + Zero-Shot LLM Judge / TAPE (`research/exp012a_s2_tabular_cv.py`, `research/exp012b_iw_calib_ablation.py`, `scripts/kaggle_exp012_llm_judge.py`)
+- **Dữ liệu S2 (`research/fetch_s2.py test --i-asked-q07`, Q-07 đã duyệt):** đẩy coverage `OA_abs ∪ S2_abs ∪ S2_tldr` từ **Train `71.6% → 92.3%`**, **Test `70.0% → 94.0%` (`560/596`)** (`kr 49.7% → 91.4%`, `lpnmr 5.4% → 70.3%`, `lics 99.5%`).
+- **Importance Weighting (`iclp=0.35`, `kr>=2024=0.50`):** nâng `exp012b_embed_q10_s2_iw` từ `AUC=0.8040 / T55=0.62456 / TestW=0.61831` lên **`AUC=0.8043 / T55=0.62509 / TestW=0.61901`**.
+- **Calibration (`Platt` / `PureShift` / `FixedPrior -0.14`):** tuy giảm ECE (`0.0409 → 0.0155`) nhưng kéo giảm mạnh Recall ở ngưỡng `0.55` (`T55 0.63794 → 0.63479`, `wr298=22.9%`) → giữ nguyên `pb` chưa dịch ngưỡng.
+- **Zero-shot `Qwen2.5-14B` TAPE & kNN-ICL Judge + `Qwen3-Reranker-4B` (`co3029-exp012-llm-judge-t4x2`, `147.4 phút`):**
+  - `TAPE` 8 concept hoàn tất 100% (`3,090×17`, `exp012_tape_concepts.csv`), xác nhận hướng rubric (`c_xai_interp` dương gấp `6.6×` âm), `exp012_eq_s2_iw_tape` đạt `AUC=0.8045` (`T55=0.62211`).
+  - Zero-shot `qwen14b_knn_icl` (`AUC=0.6163`, calibrated `0.6947`) và `qwen3_reranker` (`AUC=0.6428`, calibrated `0.6416`) bị Gate Check (`>=0.750`) dừng trước Phase 2 và không cải thiện ensemble `0.8250`. → Triển khai tiếp **`EXP-013`** fine-tune có giám sát trên toàn bộ `joint_text_s2` (`94%`) + Importance Weighting.

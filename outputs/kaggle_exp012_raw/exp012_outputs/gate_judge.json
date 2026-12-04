@@ -1,0 +1,7 @@
+{
+  "model": "exp012_qwen14b_knn_icl",
+  "seed0_auc": 0.61625,
+  "seed0_fixed_t55": 0.5614,
+  "min_auc": 0.75,
+  "passed": false
+}
