@@ -34,7 +34,7 @@ from src.data import ROOT, load_all, sha256
 from src.features_q10 import Q10FeatureExtractor, StaticMetaIndex
 from src.metric import score_arrays, to_priority
 from src.models import CompactQ10Residual, _compact_q10_matrix, _compact_q10_meta
-from src.validation import SEEDS
+from src.validation import SEEDS, folds, scored_mask
 
 
 def to_priority_notie(order_score: np.ndarray, selected: np.ndarray, check_notie: bool = False) -> np.ndarray:
@@ -149,7 +149,7 @@ def eval_policies_15f(df_cand: pd.DataFrame) -> dict[str, dict]:
     eg_a = df_cand["eg"].to_numpy(float)
 
     res: dict[str, dict] = {}
-    for pname in ("P0_baseline", "P3_plugin_g1", "P3_plugin_scaled"):
+    for pname in ("P0_baseline", "FixedT55", "P3_plugin_g1", "P3_plugin_scaled"):
         fold_rows = []
         chosen_params = []
         for s in SEEDS:
@@ -165,6 +165,10 @@ def eval_policies_15f(df_cand: pd.DataFrame) -> dict[str, dict]:
                     sel_va = pb_va >= t_opt
                     ord_va = eg_va
                     chosen_params.append(t_opt)
+                elif pname == "FixedT55":
+                    sel_va = pb_va >= 0.55
+                    ord_va = eg_va
+                    chosen_params.append(0.55)
                 elif pname == "P3_plugin_g1":
                     _, p_cal_va, _, e_cal_va, _ = _calibrate_fold(pb_tr, eg_tr, y_tr, pb_va, eg_va)
                     sel_va = plugin_select(p_cal_va, e_cal_va, gamma=1.0)
@@ -303,12 +307,62 @@ def _abs_block(df_or_npz) -> np.ndarray:
     return np.column_stack(_q_logits(df_or_npz) + [np.asarray(df_or_npz["eg"], dtype=np.float64)])
 
 
+def strict_nested_q10_residual(
+    tr: pd.DataFrame,
+    all_meta: pd.DataFrame,
+    idx_df: pd.DataFrame,
+    y: np.ndarray,
+    C: float = 0.05,
+    alpha: float = 100.0,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Zero-leakage nested Q-10 residual: inner 4-fold Q-10 inside outer-train only (never touches val fold)."""
+    id_meta = _compact_q10_meta(all_meta)
+    yb = (y > 1).astype(int)
+    yg = (y - 1) / 4.0
+    seeds_a = idx_df["seed"].to_numpy(int)
+    folds_a = idx_df["fold"].to_numpy(int)
+    ids_a = idx_df["id"].to_numpy(int)
+    z_cl = np.zeros(len(y), dtype=np.float64)
+    g_cl = np.zeros(len(y), dtype=np.float64)
+    for s in SEEDS:
+        s_folds = list(folds(tr, s))
+        ms = seeds_a == s
+        for k, (ia, iv) in enumerate(s_folds):
+            mv = ms & (folds_a == k)
+            mt = ms & (~mv)
+            tr_mt_all = tr.iloc[ia]
+            q10_mt_map: dict[int, np.ndarray] = {}
+            for k2, (_, iv2) in enumerate(s_folds):
+                if k2 == k:
+                    continue
+                iv2_set = set(tr.iloc[iv2]["id"].to_numpy(int))
+                ref_in = tr_mt_all[~tr_mt_all["id"].isin(iv2_set)]
+                q_in = tr.iloc[iv2]
+                q_in = q_in[scored_mask(q_in)]
+                mat_in = _compact_q10_matrix(id_meta, ref_in, q_in)
+                for pid, row in zip(q_in["id"].to_numpy(int), mat_in):
+                    q10_mt_map[int(pid)] = row
+            Xtr = np.vstack([q10_mt_map[int(pid)] for pid in ids_a[mt]])
+            v_df = tr.iloc[iv]
+            v_df = v_df[scored_mask(v_df)]
+            mat_va = _compact_q10_matrix(id_meta, tr_mt_all, v_df)
+            va_map = {int(pid): row for pid, row in zip(v_df["id"].to_numpy(int), mat_va)}
+            Xva = np.vstack([va_map[int(pid)] for pid in ids_a[mv]])
+            mu, sd = Xtr.mean(0), Xtr.std(0) + 1e-9
+            clf = LogisticRegression(C=C, max_iter=500).fit((Xtr - mu) / sd, yb[mt])
+            reg = Ridge(alpha=alpha).fit((Xtr - mu) / sd, yg[mt])
+            p_v = clf.predict_proba((Xva - mu) / sd)[:, 1]
+            z_cl[mv] = logit(np.clip(p_v, 1e-6, 1.0 - 1e-6)) - logit(float(yb[mt].mean()))
+            g_cl[mv] = reg.predict((Xva - mu) / sd) - float(yg[mt].mean())
+    return z_cl, g_cl
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--name", default="exp007_v1")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--cand", default="", help="explicit candidate key (default: best honest across candidates & policies)")
-    ap.add_argument("--policy", default="", choices=["", "P0_baseline", "P3_plugin_g1", "P3_plugin_scaled"])
+    ap.add_argument("--policy", default="", choices=["", "P0_baseline", "FixedT55", "P3_plugin_g1", "P3_plugin_scaled"])
     ap.add_argument("--min-abs-auc", type=float, default=0.75)
     ap.add_argument("--write-hedge", action="store_true", help="also write SemGraph_NoQ10 hedge CSV if CV >= 0.634")
     ap.add_argument("--sub-dir", default="submissions")
@@ -395,8 +449,30 @@ def main() -> int:
     candidates["EXP006_HybQ"] = {"df": make_df(pb_06h, eg_06h), "X": None, "C": None, "alpha": None, "kind": "exp006_hybq"}
     candidates["EXP006_StackQ"] = {"df": make_df(pb_06s, eg_06s), "X": X_exp006, "C": 0.05, "alpha": 200.0, "kind": "stack"}
 
-    # 2. Prior-scaled EXP-007 candidates (preserve EXP-006 L2 budget while fusing pure-semantic + graph signal)
+    # 2. Zero-leakage strictly non-negative EXP-007 additive blends (NO leaky StackQ / NO negative collinear weights)
+    z_q10_cl, g_q10_cl = strict_nested_q10_residual(tr, all_meta, idx_df, y)
     has_abs3 = all(k in kaggle_abs for k in ("exp007_abs_specter2", "exp007_abs_scincl", "exp007_abs_roberta_large"))
+    if has_abs3 and "exp007_oa_ref_knn" in local_007:
+        z_sp_oof = logit(np.clip(kaggle_abs["exp007_abs_specter2"][0]["pb"].to_numpy(float), 1e-6, 1.0 - 1e-6))
+        g_sp_oof = kaggle_abs["exp007_abs_specter2"][0]["eg"].to_numpy(float)
+        z_sc_oof = logit(np.clip(kaggle_abs["exp007_abs_scincl"][0]["pb"].to_numpy(float), 1e-6, 1.0 - 1e-6))
+        g_sc_oof = kaggle_abs["exp007_abs_scincl"][0]["eg"].to_numpy(float)
+        z_rl_oof = logit(np.clip(kaggle_abs["exp007_abs_roberta_large"][0]["pb"].to_numpy(float), 1e-6, 1.0 - 1e-6))
+        g_rl_oof = kaggle_abs["exp007_abs_roberta_large"][0]["eg"].to_numpy(float)
+        z_knn_oof = logit(np.clip(local_007["exp007_oa_ref_knn"][0]["pb"].to_numpy(float), 1e-6, 1.0 - 1e-6))
+        g_knn_oof = local_007["exp007_oa_ref_knn"][0]["eg"].to_numpy(float)
+
+        pb_ch_sp = _prob(0.30 * z_e4 + 0.32 * z_ctx_all + 0.18 * z_sp_oof + 0.15 * z_eq10 + 0.05 * z_knn_oof + 0.20 * z_q10_cl)
+        eg_ch_sp = 0.30 * g_e4 + 0.32 * g_ctx_all + 0.18 * g_sp_oof + 0.15 * g_eq10 + 0.05 * g_knn_oof + 0.23 * g_q10_cl
+        candidates["CleanHyb_v2_Sp"] = {"df": make_df(pb_ch_sp, eg_ch_sp), "kind": "clean_hyb_v2_sp"}
+
+        z_mx_oof = 0.65 * z_sp_oof + 0.25 * z_sc_oof + 0.10 * z_rl_oof
+        g_mx_oof = 0.65 * g_sp_oof + 0.25 * g_sc_oof + 0.10 * g_rl_oof
+        pb_ch_mx = _prob(0.30 * z_e4 + 0.32 * z_ctx_all + 0.18 * z_mx_oof + 0.15 * z_eq10 + 0.05 * z_knn_oof + 0.20 * z_q10_cl)
+        eg_ch_mx = 0.30 * g_e4 + 0.32 * g_ctx_all + 0.18 * g_mx_oof + 0.15 * g_eq10 + 0.05 * g_knn_oof + 0.23 * g_q10_cl
+        candidates["CleanHyb_v2_Mix"] = {"df": make_df(pb_ch_mx, eg_ch_mx), "kind": "clean_hyb_v2_mix"}
+
+    # 3. Prior-scaled EXP-007 candidates (logged for comparison; uses StackQ)
     if has_abs3:
         X_sp_oof = _abs_block(kaggle_abs["exp007_abs_specter2"][0])
         X_sc_oof = _abs_block(kaggle_abs["exp007_abs_scincl"][0])
@@ -672,6 +748,24 @@ def main() -> int:
         elif kind == "sem_noq10":
             X_te_m = np.column_stack([z_e4_te, g_e4_te] + abs_ft_te_cols + abs_emb_te_cols + graph_noq10_te_cols)
             pb_te, eg_te = predict_stack_test(cinfo["X"], X_te_m, cinfo["C"], cinfo["alpha"])
+        elif kind in ("clean_hyb_v2_sp", "clean_hyb_v2_mix"):
+            q10_mod = CompactQ10Residual(all_meta).fit(tr)
+            g_q10_te, z_q10_te = q10_mod.predict(te)
+            z_sp_te = logit(np.clip(np.asarray(kaggle_abs["exp007_abs_specter2"][1]["pb"], dtype=np.float64), 1e-6, 1.0 - 1e-6))
+            g_sp_te = np.asarray(kaggle_abs["exp007_abs_specter2"][1]["eg"], dtype=np.float64)
+            z_knn_te = logit(np.clip(np.asarray(local_007["exp007_oa_ref_knn"][1]["pb"], dtype=np.float64), 1e-6, 1.0 - 1e-6))
+            g_knn_te = np.asarray(local_007["exp007_oa_ref_knn"][1]["eg"], dtype=np.float64)
+            if kind == "clean_hyb_v2_sp":
+                za_te, ga_te = z_sp_te, g_sp_te
+            else:
+                z_sc_te = logit(np.clip(np.asarray(kaggle_abs["exp007_abs_scincl"][1]["pb"], dtype=np.float64), 1e-6, 1.0 - 1e-6))
+                g_sc_te = np.asarray(kaggle_abs["exp007_abs_scincl"][1]["eg"], dtype=np.float64)
+                z_rl_te = logit(np.clip(np.asarray(kaggle_abs["exp007_abs_roberta_large"][1]["pb"], dtype=np.float64), 1e-6, 1.0 - 1e-6))
+                g_rl_te = np.asarray(kaggle_abs["exp007_abs_roberta_large"][1]["eg"], dtype=np.float64)
+                za_te = 0.65 * z_sp_te + 0.25 * z_sc_te + 0.10 * z_rl_te
+                ga_te = 0.65 * g_sp_te + 0.25 * g_sc_te + 0.10 * g_rl_te
+            pb_te = _prob(0.30 * z_e4_te + 0.32 * z_ctx_te_all + 0.18 * za_te + 0.15 * z_eq10_te + 0.05 * z_knn_te + 0.20 * z_q10_te)
+            eg_te = 0.30 * g_e4_te + 0.32 * g_ctx_te_all + 0.18 * ga_te + 0.15 * g_eq10_te + 0.05 * g_knn_te + 0.23 * g_q10_te
         else:
             raise ValueError(f"Unsupported finalize kind: {kind}")
 
@@ -681,6 +775,9 @@ def main() -> int:
             _, p_cal_te, _, e_cal_te, _ = _calibrate_fold(df_oof["pb"].to_numpy(), df_oof["eg"].to_numpy(), y, pb_te, eg_te)
             sel_te = plugin_select(p_cal_te, e_cal_te, gamma=gam)
             ord_te = e_cal_te
+        elif pol_key == "FixedT55":
+            sel_te = pb_te >= 0.55
+            ord_te = eg_te
         else:
             sel_te = pb_te >= med_param
             ord_te = eg_te
@@ -698,7 +795,7 @@ def main() -> int:
         np.savez(out_dir / "test_predictions.npz", id=te["id"].to_numpy(), eg=ord_te, pb=pb_te, sel=sel_te.astype(np.int8))
 
         # Smoking-gun & Top-15 diagnostics
-        watch_ids = (885, 1013, 1208, 2296, 2501)
+        watch_ids = (885, 1013, 1208, 2296, 2501, 1723, 1908, 2854, 2265, 1032, 1931, 2052, 2900)
         te_idx_map = {int(pid): i for i, pid in enumerate(te["id"].to_numpy(int))}
         print(f"\n[{sub_name}] Smoking-gun papers check:")
         for wid in watch_ids:

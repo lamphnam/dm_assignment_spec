@@ -1,0 +1,34 @@
+{
+  "preset": "qwen7b_sem",
+  "config": {
+    "model_name": "Qwen/Qwen2.5-7B-Instruct",
+    "text_col": "sem_text",
+    "load_in_4bit": true,
+    "max_len": 384,
+    "epochs": 3,
+    "bs": 4,
+    "accum": 4,
+    "lr": 0.00012,
+    "head_lr": 0.001,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "seed0_rows": 2038,
+  "seed0_aucs": {
+    "all": 0.7551881366404084,
+    "cav": 0.7220541549953314,
+    "kr": 0.7704627165335949,
+    "lics": 0.6726936093530239,
+    "lpnmr": 0.8706766917293232
+  }
+}

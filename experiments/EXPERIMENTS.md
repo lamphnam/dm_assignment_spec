@@ -466,4 +466,22 @@ Xác nhận 15 fold (seeds 0, 1, 2):
   - So với `submissions/exp006_v1.csv` (`356` bài): chung `344`, bỏ `12`, thêm `6`, tổng khác `18` (`Jaccard 0.950`), Spearman `0.987`, Kendall tau-b `0.907`, `Top-25 overlap = 0.96`.
   - Lỗi định dạng ID ở NPZ Kaggle: file `test_pred_exp007_abs_*.npz` lưu `id` tăng dần thay vì theo thứ tự `Test.csv`; hàm `_align_test_npz` trong `scripts/blend_exp007_local.py` đã căn khớp theo `id` (kèm `assert np.array_equal`).
 - **File:** `submissions/exp007_v1.csv`, SHA-256 `ea3ae2aa4f38ee6b8a2d4ce5a44389262b3462a832df2a4a037eb2742e5f42d1`, validator `VALID`. `outputs/exp007_v1/report.json`.
-- **Có nộp không?** Chưa nộp — đã sẵn sàng để sinh viên tự nộp thủ công trên Kaggle.
+- **Có nộp không?** Có, lượt #6 (sinh viên tự nộp, 2026-12-03 ~13:48 UTC). **Public `0.67273`** (`−0.00013` so với `exp006_v1` `0.67286`, giữ hạng 5). **Phát hiện nguyên nhân gốc:** `StackQ` dùng `q10_df[mt]` bị rò rỉ nhãn ngoài `y[mv]` (`AUC +0.0034` ảo trên Seed 0) kèm đa cộng tuyến sinh hệ số âm (`z_gbdt −0.311`, `vol_b −0.409`, `nb_b_1.5 −0.260`, `nb1_b −0.192`), dẫn tới bỏ nhầm 4 bài lõi (`1723, 1908, 2854, 2265`) và thêm nhầm 4 bài nhiễu (`1032, 1931, 2052, 2900`). Xem bản sửa lỗi **`exp007_v2`** bên dưới.
+
+### EXP-007 v2 — Sửa lỗi leakage `StackQ` & hệ số âm đa cộng tuyến (`exp007_v2`, `CleanHyb_v2_Sp + FixedT55`)
+- **Kiểm chứng chẩn đoán (`q10_df` sạch vs cũ, Seed 0):** khi dựng đặc trưng Q-10 hoàn toàn bên trong 4 fold train ngoài (không chạm nhãn fold validation `y[mv]`), `StackQ` giảm từ `AUC 0.8304 → 0.8270`, và `LogisticRegression` không ràng buộc vẫn giữ nguyên hệ số âm đa cộng tuyến (`z_gbdt −0.134`, `vol_b −0.292` ngược dấu `vol_g +0.224`).
+- **Kiến trúc thuần dương, 0% leakage (`CleanHyb_v2_Sp`):** bỏ hoàn toàn `StackQ`, cộng tuyến tính thuần dương từ `strict_nested_q10_residual` (inner 4-fold sạch trên CV; `CompactQ10Residual.fit(tr)` trên Test):
+  - `pb = sigmoid(0.30*z_e4 + 0.32*z_ctx3 + 0.18*z_abs_sp + 0.15*z_eq10 + 0.05*z_oa_knn + 0.20*z_q10_clean)`
+  - `eg = 0.30*g_e4 + 0.32*g_ctx3 + 0.18*g_abs_sp + 0.15*g_eq10 + 0.05*g_oa_knn + 0.23*g_q10_clean`
+  - Chính sách quyết định **`FixedT55`** (`pb >= 0.55`) + `to_priority_notie(..., check_notie=True)`.
+- **Kết quả CV (15 fold, 100% không leakage):**
+  - **Honest CV `0.63768`** (`AUC 0.8249`: `cav 0.8130, kr 0.8180, lics 0.7685, lpnmr 0.9360`; `Q=0.5198, R=0.8261`, Recall `cav 0.7453, kr 0.9457, lics 0.6901, lpnmr 0.9856`).
+  - So với **`EXP006_HybQ + FixedT55` (`0.63607`, mô phỏng `exp006_v1`)**: **`+0.00161`**, **3/3 seed dương**, thắng **`58.8%`** trên mẫu phụ 298 bài (diagnostic `task-1330`).
+  - So với **`EXP006_HybQ + P0_baseline` (`0.63528`)**: **`+0.00240`** (`11/15` fold, **3/3 seed dương** `{0: +0.00065, 1: +0.00495, 2: +0.00159}`); nested `P0` đạt `0.63581` (`+0.00054`).
+  - So với **`EXP006_StackQ + P3_plugin_g1` (`0.63663`)**: **`+0.00105`**, **3/3 seed dương** (`{0: +0.00067, 1: +0.00056, 2: +0.00191}`).
+- **Lệnh:** `.venv-gpu\Scripts\python.exe -m scripts.blend_exp007_local --name exp007_v2 --cand CleanHyb_v2_Sp --policy FixedT55`
+- **Test (`596` bài) & Kiểm toán (`tools/submission_audit.py`):**
+  - Chọn **`354/596`** (`kr 120, cav 114, lics 84, lpnmr 36`, `share=0.594`), `mean_pb = 0.6215`, **`0` giá trị `priority > 0` trùng nhau** (`min 1.0000, max 10.0000`).
+  - So với `submissions/exp006_v1.csv` (`356` bài): chung `349`, bỏ `7` (`1013, 1042, 1581, 1992, 2460, 2501, 2514`), thêm `5` (`885, 937, 1851, 1910, 2381`), tổng khác `12` (`Jaccard 0.967`), Spearman `0.988`, Kendall tau-b `0.910`, `Top-25 overlap = 0.92`. Cứu lại toàn bộ 4 bài lõi từng bị `exp007_v1` loại oan (`1723, 1908, 2854, 2265`) và loại toàn bộ 4 bài nhiễu từng bị `exp007_v1` thêm nhầm (`1032, 1931, 2052, 2900`).
+- **File:** `submissions/exp007_v2.csv`, SHA-256 `3341aac6c0167b738b01ba69489ddafe2c09d8f1a9e7ca5fdaa0ac74418c3cf7`, validator `VALID`. `outputs/exp007_v2/report.json`.
+- **Có nộp không?** Có, lượt #7 (sinh viên tự nộp, 2026-12-03 ~14:06 UTC, dùng hết 3/3 quota ngày UTC 2026-12-03). **Public `0.67489`** (**Personal best**, **`+0.00203`** so với `exp006_v1` `0.67286` — đòn bẩy `1.26×` từ `+0.00161` clean CV; **`+0.00216`** so với `exp007_v1` `0.67273`), giữ **hạng 5** (sát #4 Nhóm 7 `0.67610`, #3 Data Hiding `0.67698`, #2 B.F.S `0.67700`). CV lệch LB `+0.0372`. Kiểm toán lỗi 15 fold: nút thắt chính nằm ở nhóm `has_abs=1` (`AUC 0.7938`, `lics 0.7685`, `cav 0.8130`), khoảng trống chọn bài `+0.1041` so với thứ tự `+0.0185`.
