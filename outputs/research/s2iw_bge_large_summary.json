@@ -1,0 +1,19 @@
+{
+  "preset": "s2iw_bge_large",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_test_seeds": 3,
+  "aucs": {
+    "all": 0.8,
+    "abs_oa_1": 0.7653,
+    "abs_oa_0": 0.8769,
+    "cav": 0.7861,
+    "kr": 0.7944,
+    "lics": 0.7217,
+    "lpnmr": 0.9038
+  },
+  "fixed_t55": 0.62231
+}

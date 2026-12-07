@@ -1,0 +1,19 @@
+{
+  "preset": "s2iw_specter2",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_test_seeds": 3,
+  "aucs": {
+    "all": 0.7731,
+    "abs_oa_1": 0.7345,
+    "abs_oa_0": 0.8607,
+    "cav": 0.7503,
+    "kr": 0.7839,
+    "lics": 0.6804,
+    "lpnmr": 0.8663
+  },
+  "fixed_t55": 0.60418
+}

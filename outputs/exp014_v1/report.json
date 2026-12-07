@@ -1,0 +1,68 @@
+{
+  "name": "exp014_v1",
+  "cand": "E25_Sp5_J18_j14_343_eq12_s3",
+  "policy": "FixedT55",
+  "created_utc": "2026-12-07T02:45:09+00:00",
+  "cv": {
+    "FixedT55": 0.63851,
+    "SmoothT": 0.63738,
+    "TestW_T55": 0.63373,
+    "delta_vs_exp011_v2": 0.00051,
+    "wins_vs_exp011_v2": 8,
+    "seed_deltas_vs_exp011_v2": {
+      "0": 0.00135,
+      "1": -0.00053,
+      "2": 0.0007
+    },
+    "aucs": {
+      "all": 0.8266,
+      "has_abs_1": 0.7952,
+      "has_abs_0": 0.8959,
+      "cav": 0.816,
+      "kr": 0.8204,
+      "lics": 0.7694,
+      "lpnmr": 0.9366
+    }
+  },
+  "test": {
+    "n_selected": 355,
+    "n_total": 596,
+    "mean_pb": 0.62291,
+    "selected_by_venue": {
+      "kr": 120,
+      "cav": 113,
+      "lics": 85,
+      "lpnmr": 37
+    },
+    "overlap_vs_exp013_v1": 353,
+    "spearman_vs_exp013_v1": 0.99783,
+    "added_count": 2,
+    "dropped_count": 1,
+    "added_vs_exp013_v1": [
+      {
+        "id": 983,
+        "venue": "kr",
+        "year": 2020,
+        "title": "Bipolar Abstract Argumentation with Dual Attacks and Supports."
+      },
+      {
+        "id": 1778,
+        "venue": "cav",
+        "year": 2021,
+        "title": "Pre-deployment Security Assessment for Cloud Services Through Semantic Reasoning."
+      }
+    ],
+    "dropped_vs_exp013_v1": [
+      {
+        "id": 2357,
+        "venue": "lics",
+        "year": 2025,
+        "title": "Flipping and Forking."
+      }
+    ]
+  },
+  "submission": {
+    "path": "submissions/exp014_v1.csv",
+    "sha256": "65572660c8d21ff542071540f84f2e05702637e8e4e6868b1ae6627dabfdb73f"
+  }
+}

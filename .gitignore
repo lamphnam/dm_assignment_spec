@@ -49,3 +49,21 @@ desktop.ini
 
 # --- Thư mục đóng gói upload lên Google Drive / Colab ---
 co3029/
+
+# --- Dữ liệu tải về & file trung gian / embedding nặng ---
+data/raw/
+data/interim/
+data/external/
+
+# --- Kaggle staging, raw outputs, logs & cache dự đoán nặng ---
+outputs/kaggle_staging/
+outputs/kaggle_*_raw/
+outputs/kaggle_*_err_log/
+outputs/logs/
+outputs/research/*.pkl
+outputs/research/*.csv
+outputs/research/*.npz
+outputs/research/*.npy
+outputs/exp*/test_predictions.npz
+*.log
+*.tfevents

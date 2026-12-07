@@ -512,3 +512,36 @@ Xác nhận 15 fold (seeds 0, 1, 2):
 - **Zero-shot `Qwen2.5-14B` TAPE & kNN-ICL Judge + `Qwen3-Reranker-4B` (`co3029-exp012-llm-judge-t4x2`, `147.4 phút`):**
   - `TAPE` 8 concept hoàn tất 100% (`3,090×17`, `exp012_tape_concepts.csv`), xác nhận hướng rubric (`c_xai_interp` dương gấp `6.6×` âm), `exp012_eq_s2_iw_tape` đạt `AUC=0.8045` (`T55=0.62211`).
   - Zero-shot `qwen14b_knn_icl` (`AUC=0.6163`, calibrated `0.6947`) và `qwen3_reranker` (`AUC=0.6428`, calibrated `0.6416`) bị Gate Check (`>=0.750`) dừng trước Phase 2 và không cải thiện ensemble `0.8250`. → Triển khai tiếp **`EXP-013`** fine-tune có giám sát trên toàn bộ `joint_text_s2` (`94%`) + Importance Weighting.
+
+## EXP-013 — Suite `joint_text_s2` (`94%`) + Importance Weighting + `Qwen2.5-3B` LoRA (`exp013_v1`, `Kaggle T4 x2`)
+- **Kernel:** `namphmhong1/co3029-exp013-s2-iw-suite-t4x2` (`496.5 phút`, dừng sạch ở mốc `DEADLINE_EPOCH` 7.5h trước Seed 2 của Qwen 3B và Stage-2 PL).
+- **3 S2 embeddings (`94%` coverage → `data/interim/emb_exp013_*.npz`):** `qwen3_4b_s2`, `bge_m3_s2`, `specter2_s2`. Fit local `exp013_embed_q10_s2_v2_iw` đạt `AUC=0.8041, T55=0.62478, TestW=0.61881` (vs `exp012b_embed_q10_s2_iw` `0.8043 / 0.62509 / 0.61901`).
+- **4 fine-tuned models trên `joint_text_s2` + IW (`research/exp013_audit_local.py`, `outputs/research/exp013_local_audit.json`):**
+  - `s2iw_bge_large` (`seeds=[0,1,2]`): `AUC=0.8000` (`cav=0.7861`), `T55=0.62231`; `s2iw_qwen25_3b_lora` (`seeds=[0,1]`, `1` test seed): `AUC=0.7884`, `T55=0.61548`; `s2iw_specter2`: `AUC=0.7731`, `T55=0.60418`; `s2iw_scincl`: `AUC=0.7531`, `T55=0.59408`.
+  - **Nguyên nhân tụt:** `joint_text_s2` đặt dòng `Proceedings: ... | Prev: ... | Next: ...` **trước** `Title:` của chính bài, phá cấu trúc title-first của `SPECTER2`/`SciNCL`.
+- **Submission `exp013_v1`** (`scripts/build_exp013_submission.py`, giữ nguyên `exp011_v2`, chỉ đổi slot `embed_q10` từ `exp012b_embed_q10_s2_iw` sang `exp013_embed_q10_s2_v2_iw`):
+  - Local CV `FixedT55=0.63784`, `SmoothT=0.63719`, `TestW_T55=0.63316`, `AUC=0.8261`. File `submissions/exp013_v1.csv` (SHA-256 `12e4bb22058225882760d64b406db626aebfc099e0797c736da0a69cee9f38c4`, `VALID`), chọn `354/596` (`0` tie), trùng `354/354` so với `exp011_v2` (Spearman `1.00000`).
+  - **Có nộp không?** Có, lượt **#10** (`2026-12-05 12:24 UTC`, Kaggle submission ID `59390655`). **Public `0.67799`** (`+0.00003` so với `exp011_v2` `0.67796` — **New Personal Best, giữ hạng #2**, còn cách `#1 Groan tube` `0.68281` đúng `0.00482`) nhờ tinh chỉnh nhẹ thứ tự `eg` bên trong tập chọn.
+
+---
+
+## EXP-014 — EXP-011 recipe + Semantic Scholar fill-in cuối chuỗi (`co3029-exp014-s2fill-t4x2`)
+- **Kernel:** `namphmhong1/co3029-exp014-s2fill-t4x2` (private) | dataset: `namphmhong1/co3029-exp014-s2fill-data` (private).
+- **Thiết kế (chỉ đổi 1 biến so với EXP-011):** giữ nguyên `exp008_texts.csv` cho mọi bài đã có OpenAlex abstract (`has_abs=1`); chỉ những bài thiếu OA abstract (`has_abs=0`) mới nối thêm `TLDR:`/`Abstract:` (Semantic Scholar) ở **cuối** `joint_text` (`scripts/pack_exp014_kaggle.py` → `data/interim/exp014_texts.csv`, `659/3,090` dòng đổi, coverage Train `71.6% → 92.3%`, Test `70.0% → 94.0%`). Trainer (`scripts/kaggle_exp014_joint_s2.py`), hyper-param, seed và fold giữ y nguyên EXP-011.
+- **Hoàn thành & cài đặt:** cả 5 preset (`joint_specter2`, `joint_bge_large`, `joint_e5_large`, `joint_pl_specter2`, `joint_pl_bge_large`) hoàn tất **100%** (`6,114` OOF + `596` Test, `n_test_seeds=3`), cài với tiền tố `s2fill_` vào `outputs/research/` (không ghi đè EXP-011 `joint_*`).
+- **Đối chứng sinh đôi 15-fold (`EXP-014 s2fill_*` vs `EXP-011 joint_*`, `research/exp014_audit_local.py`):**
+  - `joint_e5_large`: `AUC 0.8021 → 0.8062 (+0.0041)`, `has_abs_0 0.8731 → 0.8812 (+0.0081)`, `T55 0.61932 → 0.62158 (+0.00226)`.
+  - `joint_pl_bge_large`: `AUC 0.8055 → 0.8055`, `has_abs_0 +0.0018`, **`T55 0.62387 → 0.62619 (+0.00231)`** (encoder đơn lẻ đạt T55 cao nhất từ trước đến nay).
+  - `joint_pl_specter2`: `AUC 0.8055 → 0.8061 (+0.0006, kr 0.8090)`, `T55 0.62478 → 0.62357 (−0.00121)`.
+  - `joint_bge_large`: `AUC 0.8016 → 0.8025 (+0.0009)`, `T55 0.62251 → 0.62265 (+0.00014)`.
+  - `joint_specter2`: `AUC 0.8018 → 0.8008 (−0.0010)`, `T55 0.62144 → 0.62168 (+0.00024)`.
+- **Kết quả ghép ensemble 15-fold (`outputs/research/exp014_local_audit.json`):**
+  - **`E25_Sp5_J18_J3_14_eq_eq12_s3`** (giữ nguyên khung `exp011_v2`, thay `J3` bằng trung bình đều `1/3` của `s2fill_joint_pl_specter2`, `s2fill_joint_pl_bge_large`, `s2fill_joint_e5_large`): **`FixedT55 = 0.63834`** (`+0.00033` vs `exp011_v2` `0.63800`, **`+0.00077`** vs đối chứng `j11_eq 0.63757`), **`SmoothT = 0.63744`** (`+0.00016` vs `0.63728`), **`TestW_T55 = 0.63361`** (`+0.00027` vs `0.63334`), **`AUC = 0.8266`** (`+0.0004`, `a0 0.8951 → 0.8959`, cả `cav 0.8160 / kr 0.8205 / lics 0.7693` đều vượt `exp011_v2`), `w298_007 = 55.2%`, `w298_011v2 = 51.4%`.
+  - Biến thể **`j14_343`** (`0.30*pl_sp2 + 0.35*pl_bge + 0.35*e5`, `eq12`): `T55 = 0.63851 (+0.00051, 8/15)`, `SmoothT = 0.63738`, `TestW = 0.63373`, `AUC = 0.8266`.
+  - **Diff trên Test (`596` bài) & Nộp Kaggle (`scripts/build_exp014_submission.py`):** tạo & validate 3 bản (`VALID`, `0` tie), nộp lượt **#11–#13** (`2026-12-07 02:45–02:46 UTC`):
+    - `exp014_v1.csv` (`E25_Sp5_J18_j14_343_eq12_s3`, CV `0.63851`, ID `59470808`): chọn `355/596` (`+[983, 1778] −[2357]` vs `exp013_v1`, Spearman `0.99783`) → **Public `0.67632`** (`−0.00167` vs `exp013_v1` `0.67799`, vượt `exp011_v1` `0.67589`).
+    - `exp014_v2.csv` (`E23_Sp2_J23_j14eq_eq1213_s3`, CV `0.63802`, ID `59470831`): chọn `356/596` (`+[1208, 884, 1778] −[2357]` vs `exp013_v1`) → **Public `0.67487`** (`−0.00312` vs `exp013_v1`, `−0.00145` vs `v1`).
+    - `exp014_v3.csv` (`E22_Sp0_J26_j14eq_eq1213_s3`, CV `0.63763`, ID `59470851`): chọn `356/596` (`+[1581, 1208, 884, 1778] −[1910, 2357]` vs `exp013_v1`) → **Public `0.67485`** (`−0.00314` vs `exp013_v1`).
+  - **Chẩn đoán hậu kiểm (Post-mortem):**
+    1. Độ lệch `exp014_v1` (`0.67632`) → `exp014_v2` (`0.67487`, `−0.00145`) chứng minh việc nối S2 `TLDR:` lên các bài `doi=semanticscholar.org` thiếu abstract OpenAlex (`has_abs_oa=0`, như `id=884` Invited Talk, `id=1208`, `id=1581`) đã đẩy nhầm các bài `s2_url` / Invited Talk vượt ngưỡng `0.55`, đồng thời việc `v1` bỏ `id=2357` làm rơi ngay `−0.00167` trên 298 bài Public.
+    2. Với chỉ `298` bài trên Public LB, đổi 1 bài biên làm điểm dao động `±0.0015–0.0021`; vi chỉnh tỷ trọng quanh `Spearman > 0.995` không thể tạo bước nhảy `+0.00482` vượt `#1 (0.68281)`. Ngoài ra kiểm tra đường ngưỡng xác nhận `t=0.55` đã nằm đúng đỉnh trên 15-fold (`0.54: 0.63777`, `0.55: 0.63800`, `0.56: 0.63763`). → **Đóng nhánh S2-TLDR fill-in**; giữ **`exp013_v1` (`0.67799`)** làm mốc tốt nhất.

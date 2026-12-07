@@ -36,6 +36,7 @@ Các skill hướng dẫn **cách** điều tra, kiểm chứng và đánh giá,
 | [experiment-comparison](../../.claude/skills/experiment-comparison/SKILL.md) | So sánh **các thí nghiệm của chính sinh viên** để chọn ứng viên nộp bài hoặc final |
 | [submission-management](../../.claude/skills/submission-management/SKILL.md) | Chuẩn bị, validate, ghi log submission (**không tự nộp**) |
 | [kaggle-research](../../.claude/skills/kaggle-research/SKILL.md) | Xác minh luật, quota, deadline; tải dữ liệu; xem discussion (chỉ đọc) |
+| [kaggle-gpu-deploy](../../.claude/skills/kaggle-gpu-deploy/SKILL.md) | Đóng gói, pre-flight check, CPU self-test và push dataset/kernel Private lên Kaggle `GPU T4 x2` |
 | [session-handoff](../../.claude/skills/session-handoff/SKILL.md) | Kết thúc phiên agent hoặc tiếp tục từ phiên trước |
 
 Luồng điển hình: `assignment-onboarding` → `kaggle-research` → `dataset-integrity` → `validation-and-scoring`

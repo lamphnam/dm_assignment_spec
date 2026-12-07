@@ -1,0 +1,18 @@
+{
+  "preset": "s2iw_qwen25_3b_lora",
+  "seeds": [
+    0,
+    1
+  ],
+  "n_test_seeds": 1,
+  "aucs": {
+    "all": 0.7884,
+    "abs_oa_1": 0.7546,
+    "abs_oa_0": 0.8674,
+    "cav": 0.7729,
+    "kr": 0.7867,
+    "lics": 0.7093,
+    "lpnmr": 0.8915
+  },
+  "fixed_t55": 0.61548
+}
