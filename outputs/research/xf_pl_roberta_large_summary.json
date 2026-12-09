@@ -1,0 +1,14 @@
+{
+  "preset": "xf_pl_roberta_large",
+  "aucs": {
+    "all": 0.7651,
+    "has_abs_1": 0.7215,
+    "has_abs_0": 0.855,
+    "cav": 0.7379,
+    "kr": 0.7686,
+    "lics": 0.6759,
+    "lpnmr": 0.8295
+  },
+  "fixed_t55": 0.60235,
+  "n_test_seeds": 3
+}

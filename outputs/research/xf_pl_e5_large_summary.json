@@ -1,0 +1,14 @@
+{
+  "preset": "xf_pl_e5_large",
+  "aucs": {
+    "all": 0.8086,
+    "has_abs_1": 0.7773,
+    "has_abs_0": 0.8779,
+    "cav": 0.788,
+    "kr": 0.8,
+    "lics": 0.7573,
+    "lpnmr": 0.8892
+  },
+  "fixed_t55": 0.62409,
+  "n_test_seeds": 3
+}

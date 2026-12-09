@@ -545,3 +545,52 @@ Xác nhận 15 fold (seeds 0, 1, 2):
   - **Chẩn đoán hậu kiểm (Post-mortem):**
     1. Độ lệch `exp014_v1` (`0.67632`) → `exp014_v2` (`0.67487`, `−0.00145`) chứng minh việc nối S2 `TLDR:` lên các bài `doi=semanticscholar.org` thiếu abstract OpenAlex (`has_abs_oa=0`, như `id=884` Invited Talk, `id=1208`, `id=1581`) đã đẩy nhầm các bài `s2_url` / Invited Talk vượt ngưỡng `0.55`, đồng thời việc `v1` bỏ `id=2357` làm rơi ngay `−0.00167` trên 298 bài Public.
     2. Với chỉ `298` bài trên Public LB, đổi 1 bài biên làm điểm dao động `±0.0015–0.0021`; vi chỉnh tỷ trọng quanh `Spearman > 0.995` không thể tạo bước nhảy `+0.00482` vượt `#1 (0.68281)`. Ngoài ra kiểm tra đường ngưỡng xác nhận `t=0.55` đã nằm đúng đỉnh trên 15-fold (`0.54: 0.63777`, `0.55: 0.63800`, `0.56: 0.63763`). → **Đóng nhánh S2-TLDR fill-in**; giữ **`exp013_v1` (`0.67799`)** làm mốc tốt nhất.
+
+---
+
+## EXP-015 — Cross-Family Teacher Distillation (`exp008_texts` sạch) + Multi-Hop Graph C&S + Tách nhánh `eg` (`Kaggle T4 x2` + CPU)
+- **Ngày:** 2026-12-07   **Kernel:** `namphmhong1/co3029-exp015-xfpl-t4x2` (private, `441.8 phút`) | **Dataset:** `namphmhong1/co3029-exp015-xfpl-data` (private).
+- **Teacher Cross-Family strictly fold-isolated (`scripts/build_exp015_teacher_pseudo.py` → `data/interim/exp015_pseudo/`):**
+  - Tổ hợp 0% leakage trên `exp008_texts.csv` sạch: `0.45*j3 + 0.20*eq05 + 0.15*eq08 + 0.15*A + 0.05*oa_knn + 0.25*dz_q10`.
+  - 15-fold OOF Teacher đạt **`AUC = 0.82039`**, **`FixedT55 = 0.63123`** (vượt xa teacher EXP-011 cũ `0.81300 / 0.62773`), `min_corr = 0.97753` với `pseudo_full.npy`.
+- **Stage-2 PL trên Kaggle `GPU T4 x2` (`scripts/kaggle_exp015_xf_pl.py`, `pl_weight=0.45`):**
+  - `xf_pl_e5_large`: **`AUC = 0.8086`** (`abs1=0.7773, lics=0.7573`), **`T55 = 0.62409`** (`+0.0065` AUC và `+0.00477` T55 vs `joint_e5_large` `0.8021 / 0.61932`).
+  - `xf_pl_specter2`: `AUC = 0.8053` (`abs0=0.8807, lpnmr=0.9298`), **`T55 = 0.62511`** (nhỉnh hơn `joint_pl_specter2` `0.62478`).
+  - `xf_pl_bge_large`: `AUC = 0.8055` (`cav=0.7901`), `T55 = 0.62341`, `Sp(eg, y|y>1) = 0.5585`.
+  - `xf_pl_scibert`: `AUC = 0.8025` (`kr=0.8096`), `T55 = 0.62341` (vượt `joint_scincl` `0.7881 / 0.61603`).
+  - `xf_pl_roberta_large`: `AUC = 0.7651`, `T55 = 0.60235` (yếu trên `joint_text`, loại khỏi ensemble).
+  - `xf_pl_deberta_v3_large`: pass `fp16` smoke test, dừng gọn ở Seed-0 Gate (`seed0_auc = 0.75477 < 0.785`), tiết kiệm ~2.5h GPU.
+- **Nhánh CPU Multi-Hop Graph & Tách tối ưu xếp hạng `eg` (`research/exp015_multihop_graph.py`, `research/exp015_audit_local.py`):**
+  - `exp015_multihop_oa` đạt `AUC = 0.6798`, `T55 = 0.56112`; `exp015_multihop_full` đạt `AUC = 0.7125`, `T55 = 0.56720` (vượt `exp007_oa_ref_knn` `0.6781 / 0.55965`).
+  - **C&S Residual Graph Propagation (`W_full_OA_Proc`, `lam=0.08`):** nâng `A2` (`0.4*xf_pl_specter2 + 0.4*joint_pl_bge_large + 0.2*xf_pl_e5_large`, `0.075*eq12_iw + 0.075*eq13_iw`) từ `T55=0.63819` lên `0.63830–0.63831`.
+  - **Tách riêng nhánh xếp hạng `eg` (`dH/dQ = 2.54 × dH/dR`):** dựng `exp015_eg_meta` (nested Ridge + LightGBM L2/Ranker trên ordinal `q2..q5` + TAPE + `venue`) kết hợp `0.5*exp010_tabicl_meta + 0.5*exp010_tabpfn_meta` (`25% + 25%` vào riêng `eg`, giữ nguyên `pb` sạch).
+- **2 bản ứng viên đã build, validate & nộp Kaggle (`scripts/build_exp015_submission.py`, lượt #14–#15 ngày `2026-12-08 02:41 UTC`):**
+  - **`submissions/exp015_v1.csv`** (`C3_A2+CS08+eg_B4`, SHA-256 `80964b32fb329145ca81e19daa99f9568fd4cb1604b2c39a4112bde1adf4b32a`, `VALID`, `0` tie, ID `59522616`): **`FixedT55 = 0.63859`** (`Q=0.52032, R=0.82761`, `+0.00075` vs `exp013_v1`, `10/15` wins, **3/3 seeds dương** `{+0.00141, +0.00001, +0.00084}`), `SmoothT = 0.63739`, **`TestW_T55 = 0.63407`**, **`NoKR24_T55 = 0.63605`**, `AUC = 0.8262`, **`win298 = 68.7%`**; Test chọn `353/596` (`−[1910]`, `Sp = 0.99816 / 0.99374`) → **Public `0.67628`** (`−0.00171` vs `exp013_v1`).
+  - **`submissions/exp015_v2.csv`** (`C1_exp013_pb+eg_B4`, SHA-256 `2ac0776429bf92be301394f472019c9d23834e40ab4081d3e5d3c225da1a1c3f`, `VALID`, `0` tie, ID `59522636`): giữ nguyên tập chọn `exp013_v1` (`354/596`, `+0/−0`), chỉ nâng cấp `eg` → **`FixedT55 = 0.63820`** (`+0.00036` vs `exp013_v1`, **`13/15` wins**, **3/3 seeds dương** `{+0.00022, +0.00058, +0.00029}`), `SmoothT = 0.63756`, `TestW_T55 = 0.63359`, `NoKR24_T55 = 0.63555`, **`win298_013 = 75.0%`** → **Public `0.67787`** (`−0.00012` vs `exp013_v1`, đứng #3 cá nhân).
+- **Chẩn đoán hậu kiểm (Post-mortem EXP-015):**
+  1. `exp015_v1` tụt đúng `−0.00171` chỉ vì C&S (`W_full_OA_Proc`) + `0.075*eq12` loại đúng **1 bài** `id=1910` (*Must Fault Localization for Program Repair*, `cav 2020` — trùng với độ rơi `−0.00167` khi `exp014_v1` mất `id=2357`).
+  2. `exp015_v2` giữ nguyên tập chọn và chỉ trộn `eg_meta` + `tab010` (`Sp_overlap = 0.9939`) đi ngang (`−0.00012`), xác nhận vi chỉnh quanh lưu vực `exp011_v2` (`Spearman > 0.998`) không thể tạo bước nhảy `+0.00482`.
+  3. Phân tích nền cho thấy nút thắt kẹt ở trụ cột **`0.32*ctx3`** (chỉ có 3 encoder EXP-006 cũ, `AUC ~0.8174`, chưa từng được nâng cấp lên `e5-large`/`bge-large`/`bge-m3` hoặc Pseudo-Labeling) và khoảng `test_sel` ở `t=0.54` (`TestW_NoKR24 = 0.63620` vs `0.63598` tại `t=0.55`).
+
+---
+
+## EXP-016 — Nâng cấp cụm `ctx` (`ctx_iw_*`) + Fine-tune `BAAI/bge-m3` (`567M`) với Importance Weighting (`Kaggle T4 x2` + CPU)
+- **Ngày:** 2026-12-08 | **Kernel:** `namphmhong1/co3029-exp016-ctx-bge-t4x2` (private, `KernelWorkerStatus.COMPLETE`) | **Dataset:** `namphmhong1/co3029-exp016-ctx-bge-data` (private, clean `data/interim/exp016_texts.csv` với `ctx_text` + `joint_text`, 0% S2-TLDR).
+- **Thiết kế huấn luyện (`scripts/kaggle_exp016_ctx_bge.py`, `pl_weight=0.40`, Importance Weighting `iclp=0.35`, `kr>=2024=0.50`):**
+  - 6/7 preset hoàn thành 100% (`6,114` dòng OOF, `3` test seeds, `0` NaN/Inf); `ctx_iw_roberta_large` dừng gọn ở Seed-0 Gate (`0.77972 < 0.790`).
+  - `ctx_iw_e5_large`: **`AUC = 0.8151`** (`abs1=0.7829, lics=0.7696, cav=0.7887`), `T55 = 0.62876`.
+  - `ctx_iw_specter2`: `AUC = 0.8126` (`abs1=0.7798, lpnmr=0.9265`), **`T55 = 0.62923`**.
+  - `ctx_iw_bge_m3` (`567M`, `ctx_text`): `AUC = 0.8128` (`abs0=0.8908, lics=0.7625`), `T55 = 0.62843`.
+  - `ctx_iw_scibert`: `AUC = 0.8094`, `T55 = 0.62786`; `ctx_iw_bge_large`: `AUC = 0.8087`, `T55 = 0.62608`.
+  - `joint_iw_bge_m3` (`567M`, `joint_text`, `max_len=448`): `AUC = 0.8039` (`abs1=0.7678`), `T55 = 0.62250`.
+  - Tổ hợp riêng 5 model `ctx_iw_w5` (`25/25/25/12.5/12.5`) đạt **`AUC = 0.8263`** (`lics=0.7768`), **`T55 = 0.63507`** (`TestW = 0.62979`), vượt xa `ctx3_old` (`AUC = 0.8174`, `lics=0.7523`, `T55 = 0.63119`, `TestW = 0.62564`).
+- **Kiểm toán 15-fold & Chẩn đoán đồng tuyến (`research/exp016_audit_local.py`, `outputs/research/exp016_local_audit.json`):**
+  - Khi thay trực tiếp `ctx3_old` bằng `ctx_iw_w5` bên trong `exp013_v1`, `AUC` tăng nhưng `FixedT55` giảm (`0.63784 → 0.63541`): nguyên nhân do `ctx_iw_*` dùng cùng bộ Pseudo-Labeling `EXP-015` và LLRD+MSD+RankNet nên tương quan logit với `j11` tăng từ `0.926 → 0.966`, làm mất đa dạng khi thay thế hoàn toàn `ctx3_old` (`0% PL`).
+  - Cách ghép cộng hưởng giữ nguyên `ctx3_old` trong `exp013_v1` và cộng thêm trụ mới `BAAI/bge-m3` (`ctx_iw_bge_m3` + `joint_iw_bge_m3`) cùng nâng cấp `eg` bằng `0.35 * (0.70*g_ciw_w5 + 0.30*joint_iw_bge_m3)` tại ngưỡng `t=0.54` (`S10_m3dual15_eg35@54`) tăng đồng đều cả 15-fold, TestW_NoKR24 lẫn AUC.
+- **Submission đã dựng, validate & nộp Kaggle (`scripts/build_exp016_submission.py`, lượt #16 ngày `2026-12-08 12:21 UTC`):**
+  - **`submissions/exp016_v1.csv`** (`S10_m3dual15_eg35@54`, SHA-256 `32932d5455ff443a74f434291f45c2824f512b77d26395bf133b13e4a7c88ada`, `VALID`, `0` tie, ID `59544847`) → **Public `0.68012`** (**New Personal Best, lần đầu vượt `0.680`**, `+0.00213` vs `exp013_v1` `0.67799`, còn cách `#1 Groan tube` `0.68281` đúng **`0.00269`**, bỏ xa `#3 B.F.S` `+0.00312`):
+    - **`FixedT@0.54 = 0.63808`** (`Q=0.51626, R=0.83639`, `+0.00024` vs `exp013_v1`, `2/3` seeds / `8/15` folds thắng).
+    - **`SmoothT = 0.63739`** (`+0.00020` vs `exp013_v1` `0.63719`), **`NoKR24 = 0.63608`** (`+0.00094`), **`TestW_NoKR24 = 0.63723`** (`+0.00106` vs `exp013_v1` `0.63617`), **`win298 = 53.8%`**.
+    - **`AUC = 0.8278`** (`+0.0017`), **`NoKR24_AUC = 0.8338`** (`+0.0017`), **`lics = 0.7725`** (`+0.0042`).
+    - Test chọn `358/596` (`60.1%`), `+6 / -2` vs `exp013_v1` (`+[884, 937, 983, 1851, 2514, 2987]` — 0 Invited Talk, `-[1989, 2848]`), `Sp = 0.99291 / 0.99154`.
+    - **Khám phá kiểm chứng:** `TestW_NoKR24` (`+0.00106`) + `AUC` (`+0.0017`) phản ánh trung thực đà tăng Public LB (`+0.00213`) hơn `FixedT55` thô (vốn bị kéo xuống bởi 187 bài `kr >= 2024` không có trong Test); `BAAI/bge-m3` + `ctx_iw` `eg` + `t=0.54` đi đúng hướng.

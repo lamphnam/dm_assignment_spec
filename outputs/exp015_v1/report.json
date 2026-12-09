@@ -1,0 +1,21 @@
+{
+  "name": "exp015_v1",
+  "sha256": "80964b32fb329145ca81e19daa99f9568fd4cb1604b2c39a4112bde1adf4b32a",
+  "cv_fixed_t55": 0.63859,
+  "cv_q": 0.52032,
+  "cv_r": 0.82761,
+  "cv_smooth_t": 0.63739,
+  "cv_test_weighted_t55": 0.63407,
+  "cv_nokr24_t55": 0.63605,
+  "cv_auc": 0.82623,
+  "win298_vs_exp013_v1": 0.6867,
+  "win298_vs_exp011_v2": 0.6867,
+  "test_selected": 353,
+  "added_vs_exp013_v1": [],
+  "dropped_vs_exp013_v1": [
+    1910
+  ],
+  "spearman_all_vs_exp013_v1": 0.99816,
+  "spearman_overlap_vs_exp013_v1": 0.99374,
+  "n_ties": 0
+}

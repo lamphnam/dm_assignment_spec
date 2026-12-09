@@ -1,0 +1,35 @@
+{
+  "name": "exp016_v1",
+  "formula": "S10_m3dual15_eg35@54",
+  "sha256": "32932d5455ff443a74f434291f45c2824f512b77d26395bf133b13e4a7c88ada",
+  "threshold": 0.54,
+  "cv_fixed_t54": 0.63808,
+  "cv_q": 0.51626,
+  "cv_r": 0.83639,
+  "cv_smooth_t": 0.63739,
+  "cv_nokr24_t54": 0.63608,
+  "cv_testw_nokr24_t54": 0.63723,
+  "cv_auc": 0.82784,
+  "cv_nokr24_auc": 0.8338,
+  "cv_lics_auc": 0.77253,
+  "delta_vs_exp013_v1": 0.00024,
+  "seed_wins_vs_exp013_v1": 2,
+  "fold_wins_vs_exp013_v1": 8,
+  "win298_vs_exp013_v1": 0.538,
+  "test_selected": 358,
+  "added_vs_exp013_v1": [
+    884,
+    937,
+    983,
+    1851,
+    2514,
+    2987
+  ],
+  "dropped_vs_exp013_v1": [
+    1989,
+    2848
+  ],
+  "spearman_all_vs_exp013_v1": 0.99291,
+  "spearman_overlap_vs_exp013_v1": 0.99154,
+  "n_ties": 0
+}

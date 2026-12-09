@@ -1,0 +1,14 @@
+{
+  "preset": "ctx_iw_specter2",
+  "aucs": {
+    "all": 0.8126,
+    "has_abs_1": 0.7798,
+    "has_abs_0": 0.8855,
+    "cav": 0.7866,
+    "kr": 0.8139,
+    "lics": 0.7575,
+    "lpnmr": 0.9265
+  },
+  "fixed_t55": 0.62923,
+  "n_test_seeds": 3
+}

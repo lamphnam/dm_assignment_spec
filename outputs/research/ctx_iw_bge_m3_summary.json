@@ -1,0 +1,14 @@
+{
+  "preset": "ctx_iw_bge_m3",
+  "aucs": {
+    "all": 0.8128,
+    "has_abs_1": 0.7785,
+    "has_abs_0": 0.8908,
+    "cav": 0.7849,
+    "kr": 0.8136,
+    "lics": 0.7625,
+    "lpnmr": 0.9215
+  },
+  "fixed_t55": 0.62843,
+  "n_test_seeds": 3
+}

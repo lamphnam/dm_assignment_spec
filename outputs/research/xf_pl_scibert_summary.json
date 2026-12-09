@@ -1,0 +1,14 @@
+{
+  "preset": "xf_pl_scibert",
+  "aucs": {
+    "all": 0.8025,
+    "has_abs_1": 0.7672,
+    "has_abs_0": 0.8786,
+    "cav": 0.7797,
+    "kr": 0.8096,
+    "lics": 0.7306,
+    "lpnmr": 0.9155
+  },
+  "fixed_t55": 0.62341,
+  "n_test_seeds": 3
+}
