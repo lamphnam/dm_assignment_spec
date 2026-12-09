@@ -1,13 +1,16 @@
 # =====================================================================
-# .gitignore — repo nội bộ nhóm CO3029 (Kaggle assignment-data-mining-261)
-# Nguyên tắc: không commit dữ liệu competition, credentials, môi trường ảo,
-# file nặng sinh ra khi chạy. Kiểm tra trước khi push: git status --ignored
+# .gitignore — CO3029 Data Mining (Kaggle: assignment-data-mining-261)
+# Never commit raw competition data, credentials, virtualenvs, or
+# heavy intermediate caches/checkpoints generated during training.
 # =====================================================================
 
-# --- Dữ liệu competition (CC BY-NC-SA 4.0; mỗi người tự tải bằng tài khoản Kaggle của mình) ---
+# --- Raw competition data & packaging archives ---
 *.zip
+data/raw/
+data/interim/
+data/external/
 
-# --- Credentials ---
+# --- Credentials & tokens ---
 .env
 .env.*
 kaggle.json
@@ -16,7 +19,7 @@ access_token
 *.token
 .mcp.json
 
-# --- Môi trường Python / cache ---
+# --- Python environments & caches ---
 .venv/
 .venv-gpu/
 venv/
@@ -28,7 +31,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# --- Cache model và checkpoint (tải lại tự động từ HuggingFace; có thể nặng hàng trăm MB) ---
+# --- Model checkpoints & HuggingFace caches ---
 .cache/
 huggingface/
 *.pt
@@ -38,28 +41,26 @@ huggingface/
 *.ckpt
 checkpoints/
 
-# --- Cấu hình cục bộ của máy / editor / agent ---
-.claude/settings.local.json
-.agents/skills
+# --- Editor, OS & local workspace folders ---
+.agents/
+.claude/
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# --- Thư mục đóng gói upload lên Google Drive / Colab ---
+handoff/
+log/
+leader_csv_file/
 co3029/
 
-# --- Dữ liệu tải về & file trung gian / embedding nặng ---
-data/raw/
-data/interim/
-data/external/
-
-# --- Kaggle staging, raw outputs, logs & cache dự đoán nặng ---
+# --- Heavy outputs, raw Kaggle artifacts & reproduced files ---
 outputs/kaggle_staging/
 outputs/kaggle_*_raw/
 outputs/kaggle_*_err_log/
 outputs/logs/
+outputs/reproduced/
+outputs/research/folds/
 outputs/research/*.pkl
 outputs/research/*.csv
 outputs/research/*.npz

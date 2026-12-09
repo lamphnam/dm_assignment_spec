@@ -1,0 +1,284 @@
+{
+  "competition": "assignment-data-mining-261",
+  "team": "3 Người 2 Tuất",
+  "final_selected_submissions": [
+    "submissions/exp018_v3.csv",
+    "submissions/exp017_v1.csv",
+    "submissions/exp016_v1.csv"
+  ],
+  "submissions": [
+    {
+      "experiment_id": "EXP-001",
+      "file": "submissions/exp001_venue_mean.csv",
+      "sha256": "420f1412f4109edf0aa03f642f35761107ea38cb9ce38838cfbeedb8a62624fd",
+      "command": "python -m scripts.run_experiment --model venue_mean --name exp001_venue_mean",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.52466,
+        "score_std": 0.01248,
+        "q_mean": 0.35571,
+        "r_mean": 1.0
+      },
+      "selected": 596,
+      "kaggle_submission_id": null,
+      "public_score": null,
+      "selected_as_final": false,
+      "notes": "Baseline: per-venue training label mean"
+    },
+    {
+      "experiment_id": "EXP-002",
+      "file": "submissions/exp002_logreg_text.csv",
+      "sha256": "84a1f29f739b6c65006c003a2c0447dc292816663a65fc123918742afd0bf545",
+      "command": "python -m scripts.run_experiment --model logreg_text --name exp002_logreg_text",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.57677,
+        "score_std": 0.01107,
+        "q_mean": 0.45076,
+        "r_mean": 0.80213
+      },
+      "selected": 416,
+      "kaggle_submission_id": 58316339,
+      "public_score": 0.59467,
+      "selected_as_final": false,
+      "notes": "TF-IDF + metadata + multinomial/binary logistic regression"
+    },
+    {
+      "experiment_id": "EXP-003",
+      "file": "submissions/exp003_embed_v1.csv",
+      "sha256": "11645f1f4e2efd7070fe60f617d4c9b768a58409752e2848c503797cfb87d046",
+      "command": "python -m scripts.run_experiment --model embed_v1 --name exp003_embed_v1",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.61785,
+        "score_std": 0.00972,
+        "q_mean": 0.51529,
+        "r_mean": 0.77287
+      },
+      "selected": 363,
+      "kaggle_submission_id": 58318548,
+      "public_score": 0.64656,
+      "selected_as_final": false,
+      "notes": "Frozen title embeddings (MiniLM + MPNet + SPECTER) + kNN + TF-IDF + logistic regression"
+    },
+    {
+      "experiment_id": "EXP-004",
+      "file": "submissions/exp004_ft_ens_v1.csv",
+      "sha256": "a89e78ee4b4facd1df0709d8b4c71692e8b18ef335032ad2c8040877dee8878a",
+      "command": "python -m scripts.finalize_from_oof --model ft_ens_v1 --name exp004_ft_ens_v1",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.63017,
+        "score_std": 0.00906,
+        "q_mean": 0.52256,
+        "r_mean": 0.79547
+      },
+      "selected": 353,
+      "kaggle_submission_id": 58322632,
+      "public_score": 0.66918,
+      "selected_as_final": false,
+      "notes": "EXP-003 + 4 in-fold fine-tuned title encoders (MiniLM, MPNet, SPECTER, SciNCL)"
+    },
+    {
+      "experiment_id": "EXP-005",
+      "file": "submissions/exp005_v1.csv",
+      "sha256": "a2f2394899702151e1e054bc1cc59fb5b2705fecaf1a969898e63e091279b730",
+      "command": "python -m research.exp005_ensemble",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.63553,
+        "score_std": 0.00769,
+        "q_mean": 0.51776,
+        "r_mean": 0.82412
+      },
+      "selected": 353,
+      "kaggle_submission_id": null,
+      "public_score": 0.67214,
+      "selected_as_final": false,
+      "notes": "EXP-004 + context ordinal encoders (specter2, roberta_base) + CompactQ10Residual"
+    },
+    {
+      "experiment_id": "EXP-006",
+      "file": "submissions/exp006_v1.csv",
+      "sha256": "8e8fdd675d2439b57435721ffeb3b7f33a0ff2fec65a498f8c31b0991af2018a",
+      "command": "python -m scripts.blend_exp006_local --name exp006_v1",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.63607,
+        "score_std": 0.00811,
+        "q_mean": 0.52327,
+        "r_mean": 0.81243
+      },
+      "selected": 356,
+      "kaggle_submission_id": 59278737,
+      "public_score": 0.67286,
+      "selected_as_final": false,
+      "notes": "HybQ(C=0.05) + context ordinal top-3 (specter2, roberta_base, roberta_large)"
+    },
+    {
+      "experiment_id": "EXP-007",
+      "file": "submissions/exp007_v2.csv",
+      "sha256": "3341aac6c0167b738b01ba69489ddafe2c09d8f1a9e7ca5fdaa0ac74418c3cf7",
+      "command": "python -m scripts.blend_exp007_local --name exp007_v2",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.63768,
+        "q_mean": 0.51978,
+        "r_mean": 0.82606
+      },
+      "selected": 354,
+      "kaggle_submission_id": 59305386,
+      "public_score": 0.67489,
+      "selected_as_final": false,
+      "notes": "CleanHyb_v2_Sp: OpenAlex abstract SPECTER2 + OpenAlex reference-graph kNN"
+    },
+    {
+      "experiment_id": "EXP-011",
+      "file": "submissions/exp011_v2.csv",
+      "sha256": "a04ef4e672ebfba046705fe71edda2828a5f2f8cb141ea81728a5835460bd742",
+      "command": "python -m scripts.build_exp011_submission --name exp011_v2",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.63800,
+        "q_mean": 0.51920,
+        "r_mean": 0.82840
+      },
+      "selected": 354,
+      "kaggle_submission_id": 59356071,
+      "public_score": 0.67796,
+      "selected_as_final": false,
+      "notes": "Joint Q-10 + OpenAlex abstract pseudo-labeled encoders + S2 linear text + IW embeddings"
+    },
+    {
+      "experiment_id": "EXP-013",
+      "file": "submissions/exp013_v1.csv",
+      "sha256": "12e4bb22058225882760d64b406db626aebfc099e0797c736da0a69cee9f38c4",
+      "command": "python -m scripts.build_exp013_submission --name exp013_v1",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp)",
+        "score_mean": 0.63784
+      },
+      "selected": 354,
+      "kaggle_submission_id": 59390655,
+      "public_score": 0.67799,
+      "selected_as_final": false,
+      "notes": "EXP-011 v2 with S2 94%-coverage IW embedding logistic regression (exp013_embed_q10_s2_v2_iw)"
+    },
+    {
+      "experiment_id": "EXP-016",
+      "file": "submissions/exp016_v1.csv",
+      "sha256": "32932d5455ff443a74f434291f45c2824f512b77d26395bf133b13e4a7c88ada",
+      "command": "python -m scripts.build_exp016_submission",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.540)",
+        "score_mean": 0.63808,
+        "score_std": 0.00785,
+        "q_mean": 0.51626,
+        "q_std": 0.01590,
+        "r_mean": 0.83639,
+        "r_std": 0.01866,
+        "auc": 0.82784
+      },
+      "selected": 358,
+      "kaggle_submission_id": 59544847,
+      "public_score": 0.68012,
+      "selected_as_final": true,
+      "notes": "S10_m3dual15_eg35@54: BAAI/bge-m3 dual ctx+joint IW + ctx_iw 5-encoder ranking upgrade"
+    },
+    {
+      "experiment_id": "EXP-017",
+      "file": "submissions/exp017_v1.csv",
+      "sha256": "32a3186c5e752355ecf2092b4d57fdba280787054dbddea93a697f777a3de95a",
+      "command": "python -m scripts.build_exp017_submission",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.540)",
+        "score_mean": 0.63829,
+        "score_std": 0.00799,
+        "q_mean": 0.51654,
+        "q_std": 0.01604,
+        "r_mean": 0.83639,
+        "r_std": 0.01866,
+        "auc": 0.82784
+      },
+      "selected": 358,
+      "kaggle_submission_id": 59575930,
+      "public_score": 0.68027,
+      "selected_as_final": true,
+      "notes": "D3_eg35_rich5_pb0@54: preserves exp016_v1 selection + 5-architecture EXP-017 ranking blend"
+    },
+    {
+      "experiment_id": "EXP-018-v1",
+      "file": "submissions/exp018_v1.csv",
+      "sha256": "cbd33c6fbe5a1ca2b479cc17aea9ee28a6e279116a80cd49cb8bd0650955834f",
+      "command": "python -m scripts.build_exp018_submission",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.542)",
+        "score_mean": 0.63909,
+        "q_mean": 0.51824,
+        "r_mean": 0.83453,
+        "auc": 0.82800
+      },
+      "selected": 361,
+      "kaggle_submission_id": 59608297,
+      "public_score": 0.67997,
+      "selected_as_final": false,
+      "notes": "E4_a1_10e5_eg10gte@542"
+    },
+    {
+      "experiment_id": "EXP-018-v2",
+      "file": "submissions/exp018_v2.csv",
+      "sha256": "aa19c8115ae2f6a76a9c49a2e14d3c3d3929261c6483e116559bb445a33729cb",
+      "command": "python -m scripts.build_exp018_submission",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.540)",
+        "score_mean": 0.63835,
+        "q_mean": 0.51662,
+        "r_mean": 0.83639,
+        "auc": 0.82784
+      },
+      "selected": 358,
+      "kaggle_submission_id": 59608304,
+      "public_score": 0.68000,
+      "selected_as_final": false,
+      "notes": "E0b_pb0_eg15_gte@54"
+    },
+    {
+      "experiment_id": "EXP-018-v3",
+      "file": "submissions/exp018_v3.csv",
+      "sha256": "602772a2d39b991f9154b51680b3a9b595148081166bc0e70841331905205552",
+      "command": "python -m scripts.reproduce_final",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.540)",
+        "score_mean": 0.63859,
+        "score_std": 0.00702,
+        "q_mean": 0.51747,
+        "q_std": 0.01484,
+        "r_mean": 0.83483,
+        "r_std": 0.01717,
+        "smooth_t": 0.63788,
+        "nokr24": 0.63667,
+        "testw_nokr24": 0.63782,
+        "auc": 0.82775
+      },
+      "selected": 363,
+      "kaggle_submission_id": 59608315,
+      "public_score": 0.68086,
+      "selected_as_final": true,
+      "notes": "Final Best Submission (#2 Public LB): E8_a1_10e5_05sp2_eg10gte@54 (has_abs-gated logit blend + snapshot)"
+    }
+  ]
+}
