@@ -619,3 +619,29 @@ Xác nhận 15 fold (seeds 0, 1, 2):
   1. Vì `ctx_rich_text` cắt bỏ `Abstract:`, tất cả model `EXP-017` bị mất khả năng phân biệt `has_abs=0` vs `has_abs=1` trên tập Test (`Test mean_pb`: `has_abs=0` nhảy lên **`0.675–0.705`** trong khi `has_abs=1` chỉ **`0.602–0.642`**, đảo ngược so với OOF `a0=0.621–0.654 < a1=0.622–0.668`).
   2. Hệ quả là ở `v2` (`+8/−1` vs `exp016_v1`), `5/8` bài thêm vào là FP `has_abs=0` (`1032 Introduction.`, `1135`, `1208`, `1736`, `2848`) + `1581` Invited Talk (được đẩy lên rank `266–358/365` làm tụt mạnh cả `Q` lẫn `R`), đồng thời loại nhầm `2987`; `v3` lặp lại y hệt trên `20` bài (`+20/−4`).
   3. Ngược lại, `v1` chứng minh: giữ tập chọn sạch `358/596` và nâng xếp hạng `eg` đa kiến trúc giúp tăng thật trên Public LB (`0.68012 → 0.68027`). Hướng tiếp theo sạch nhất: (a) thử CPU ghép `EXP-017` vào `pb` **chỉ trên nhóm `has_abs=1`** (khóa `has_abs=0` theo `exp016_v1`), hoặc (b) chạy `EXP-018` train các kiến trúc mới (`multilingual-e5-large`, `arctic-embed-l-v2`, `gte-large`) trên **`joint_text` đầy đủ CÓ `Abstract:`** (`0% S2-TLDR`, `0% PL`, IW).
+
+---
+
+## EXP-018 — Multi-Arch Retrieval trên `joint_abs_text` (`0% PL` + IW + Snapshot `0.35*ep3+0.65*ep4`, `Kaggle T4 x2`)
+- **Ngày:** 2026-12-09 | **Kernel:** `namphmhong1/co3029-exp018-joint-multiarch-t4x2` (private, `KernelWorkerStatus.COMPLETE`, `567.88 phút / 9.46h`) | **Dataset:** `namphmhong1/co3029-exp018-joint-multiarch-data` (private).
+- **Văn bản (`scripts/build_exp018_texts.py` → `data/interim/exp018_texts.csv`):** giữ nguyên `joint_text` sạch (`0% S2-TLDR`, FULL `Abstract:` cho 2,203 bài `has_abs=1`) và gắn nhãn tường minh `| Abs: yes` / `| Abs: no` ngay cuối Line 1 (`Venue: ... | Pos: ... | Source: ... | Abs: yes/no`, max 312 từ).
+- **Thiết kế huấn luyện (`scripts/kaggle_exp018_joint_multiarch.py`, `max_len=448`, `epochs=4`, Snapshot `0.35*ep3 + 0.65*ep4`, `0% PL`, `iclp=0.35`, `kr>=2024=0.50`):** cả **7/7 preset hoàn tất 100%** (`6,114` OOF + `596` Test, `ts=3`, `0` NaN/Inf):
+  - `j18_arctic_l_v2` (`Snowflake/snowflake-arctic-embed-l-v2.0`, `cls`): **`AUC = 0.8077`** (`abs1=0.7720, abs0=0.8855, lics=0.7563`), **`T55 = 0.62539`**, `TWN54 = 0.62379`.
+  - `j18_e5_large` (`intfloat/e5-large-v2`, `passage:`, `mean`): **`AUC = 0.8059`** (**`abs1=0.7741`**, `lics=0.7543, cav=0.7842`), `T55 = 0.62292`.
+  - `j18_gte_large` (`Alibaba-NLP/gte-large-en-v1.5`, `cls`): `AUC = 0.8043` (`cav=0.7844`), `T55 = 0.62345` (nền `oof_pb=0.670/0.652` lệch dương `+0.025`).
+  - `j18_specter2` (`allenai/specter2_base`, `mean`): `AUC = 0.8039`, `T55 = 0.62395` (`te_pb=0.586/0.666`).
+  - `j18_me5_large` (`intfloat/multilingual-e5-large`, `passage:`, `mean`): `AUC = 0.8029` (`cav=0.7844`), `T55 = 0.62254`.
+  - `j18_bge_m3` (`BAAI/bge-m3`, `mean`): `AUC = 0.8009`, `T55 = 0.62000`; `j18_scibert`: `AUC = 0.7911`, `T55 = 0.61670`.
+  - Sub-ensemble `exp018_archW`: **`AUC = 0.8182`** (`NoKR24_AUC = 0.8234`), `T54 = 0.63012`, `TWN54 = 0.62899`.
+- **Kiểm toán 15-fold & Căn chuẩn OOF logit (`research/exp018_audit_local.py`, `outputs/research/exp018_local_audit.json`):**
+  - Dù đã gắn `| Abs: yes/no`, vì `iclp=0.35` giảm trọng số mẫu âm không có abstract trong Train, `te_pb(a0)` (`0.661–0.711`) vẫn cao hơn `oof_pb(a0)` (`0.622–0.652`).
+  - Khóa `has_abs=0` theo `z17` (`exp017_v1`), chỉ trộn `j18_e5_large` / `j18_specter2` đã căn mean trên nhóm `has_abs=1` giúp tăng đồng thời `FixedT`, `SmoothT`, `NoKR24` và `TestW_NoKR24` (`3/3` seeds).
+- **3 bản đã build, validate & nộp Kaggle (`scripts/build_exp018_submission.py`, lượt #20–#22 ngày `2026-12-09 15:21 UTC`):**
+  - **`submissions/exp018_v1.csv`** (`E4_a1_10e5_eg10gte@542`, SHA-256 `cbd33c6fbe5a...`, `VALID`, ID `59608297`): `FixedT542 = 0.63909`, `SmT = 0.63781`, `NoKR24 = 0.63721`, `TWN = 0.63834`, `AUC = 0.8280`, `Te = 361/596` (`+[1989, 1581, 1993, 1778] −[983]` vs `exp017_v1`) → **Public `0.67997`** (`−0.00030` vs `exp017_v1`).
+  - **`submissions/exp018_v2.csv`** (`E0b_pb0_eg15_gte@54`, SHA-256 `aa19c8115ae2...`, `VALID`, ID `59608304`): giữ nguyên `358/596` của `exp017_v1` (`+0/−0`), chỉ thêm `15% j18_gte_large` vào `eg` (`FixedT54 = 0.63835`, `w17 = 59.2%`) → **Public `0.68000`** (`−0.00027` vs `exp017_v1`).
+  - **`submissions/exp018_v3.csv`** (`E8_a1_10e5_05sp2_eg10gte@54`, SHA-256 `602772a2d39b...`, `VALID`, ID `59608315`): `FixedT54 = 0.63859`, **`SmT = 0.63788`**, `NoKR24 = 0.63667`, `TWN = 0.63782`, `3/3s`, `9/15f`, `Te = 363/596` (`+7/−2` vs `exp017_v1`, `0` thêm `a0`) → **Public `0.68086`** (**New Personal Best #2**, `+0.00059` vs `exp017_v1`, **`+0.00089` vs `exp018_v1`**, chỉ còn cách `#1 Groan tube` `0.00195`).
+- **Chẩn đoán hậu kiểm (Post-mortem EXP-018):**
+  1. Đối chứng `exp018_v2 (0.68000)` vs `exp017_v1 (0.68027)` trên **cùng 358 bài** chứng minh `j18_gte_large` làm tụt thứ hạng `Q` (`−0.00027`); `exp018_v3` cũng bị kéo tụt `~−0.00018` do dính `10% j18_gte_large` trong `eg`.
+  2. Khác biệt duy nhất giữa `v3 (0.68086)` và `v1 (0.67997)` (dùng chung `eg`) là 4 bài `has_abs=1` nhờ `5% j18_specter2` + `t=0.540` (`+[1894, 2346, 2292] −[2514]`, trong đó `j18_specter2` chấm `2514` rất thấp `0.239` và `1894` rất cao `0.774`), đem về ngay **`+0.00089`**.
+  3. Khác biệt với cú sập của `exp017_v2/v3` xác nhận: vùng `has_abs=1` ở `0.50–0.54` đang bị thiếu recall (`R`), trong khi `has_abs=0` đã chạm trần precision; đồng thời `SmoothT` dự đoán đúng thứ tự `v3 > v1/v2`.
+  4. **Nút thắt tiếp theo (Bước 0 CPU + 30h GPU trên tài khoản đồng đội):** (a) Bước 0 trên CPU: gỡ `j18_gte_large` khỏi `eg`, chuẩn hóa lồng ghép `(mean, std)` theo từng nhóm `has_abs` trên OOF để giải phóng `j18_specter2 + j18_arctic_l_v2 + j18_e5_large + EXP-017 rich5`, tối ưu riêng `(thr_a1, thr_a0)`; (b) Run 1 (`EXP-019`, T4×2): Retrieval-Augmented Cross-Encoder (`kNN-In-Context`) phá thế chấm cô lập từng bài.
