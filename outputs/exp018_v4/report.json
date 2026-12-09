@@ -1,0 +1,23 @@
+{
+  "name": "exp018_v4",
+  "formula": "EG0_pure_g17",
+  "sha256": "76dac4223cabc727633248253c44c0d88b3d3315b2d367bff741a16f07392a69",
+  "thr": 0.54,
+  "fixed_t": 0.63855,
+  "q": 0.51742,
+  "r": 0.83483,
+  "smooth_t": 0.63784,
+  "nokr24": 0.63659,
+  "testw_nokr24": 0.63772,
+  "auc": 0.82775,
+  "nokr24_auc": 0.83367,
+  "lics": 0.77259,
+  "dv3": -4e-05,
+  "seed_wins_v3": 1,
+  "fold_wins_v3": 6,
+  "w298_v3": 0.406,
+  "te_sel": 363,
+  "added_v3": [],
+  "dropped_v3": [],
+  "sp_v3": 0.99968
+}
