@@ -1,0 +1,18 @@
+{
+  "preset": "j18_gte_large",
+  "aucs": {
+    "all": 0.8043,
+    "has_abs_1": 0.7703,
+    "has_abs_0": 0.8814,
+    "cav": 0.7844,
+    "kr": 0.7963,
+    "lics": 0.7482,
+    "lpnmr": 0.9077
+  },
+  "fixed_t55": 0.62345,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6702,
+  "oof_pb_abs0": 0.6523,
+  "te_pb_abs1": 0.6518,
+  "te_pb_abs0": 0.7114
+}

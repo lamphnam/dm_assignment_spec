@@ -1,0 +1,36 @@
+{
+  "name": "exp017_v2",
+  "formula": "E1_B2@535_eg_all6",
+  "sha256": "e2a81fdbc8d2611dfb4571d1d2a6f7fcaeefe3fcc4496550577cb93f510e26d2",
+  "threshold": 0.535,
+  "cv_fixed_t": 0.63842,
+  "cv_q": 0.51632,
+  "cv_r": 0.83715,
+  "cv_smooth_t": 0.63769,
+  "cv_nokr24_t": 0.63633,
+  "cv_testw_nokr24_t": 0.63753,
+  "cv_auc": 0.82795,
+  "cv_nokr24_auc": 0.83398,
+  "cv_lics_auc": 0.7715,
+  "delta_vs_exp016_v1": 0.00034,
+  "seed_wins_vs_exp016_v1": 2,
+  "fold_wins_vs_exp016_v1": 9,
+  "win298_vs_exp016_v1": 0.564,
+  "test_selected": 365,
+  "added_vs_exp016_v1": [
+    1032,
+    1135,
+    1208,
+    1581,
+    1736,
+    1989,
+    1993,
+    2848
+  ],
+  "dropped_vs_exp016_v1": [
+    2987
+  ],
+  "spearman_all_vs_exp016_v1": 0.99182,
+  "spearman_overlap_vs_exp016_v1": 0.9945,
+  "n_ties": 0
+}

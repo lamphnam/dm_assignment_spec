@@ -1,0 +1,18 @@
+{
+  "preset": "j18_arctic_l_v2",
+  "aucs": {
+    "all": 0.8077,
+    "has_abs_1": 0.772,
+    "has_abs_0": 0.8855,
+    "cav": 0.7785,
+    "kr": 0.8094,
+    "lics": 0.7563,
+    "lpnmr": 0.904
+  },
+  "fixed_t55": 0.62539,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6301,
+  "oof_pb_abs0": 0.6314,
+  "te_pb_abs1": 0.6165,
+  "te_pb_abs0": 0.6907
+}

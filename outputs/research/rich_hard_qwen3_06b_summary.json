@@ -1,0 +1,14 @@
+{
+  "preset": "rich_hard_qwen3_06b",
+  "aucs": {
+    "all": 0.8012,
+    "has_abs_1": 0.7636,
+    "has_abs_0": 0.8859,
+    "cav": 0.7809,
+    "kr": 0.7943,
+    "lics": 0.7439,
+    "lpnmr": 0.9128
+  },
+  "fixed_t55": 0.62117,
+  "n_test_seeds": 3
+}

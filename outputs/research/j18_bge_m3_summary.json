@@ -1,0 +1,18 @@
+{
+  "preset": "j18_bge_m3",
+  "aucs": {
+    "all": 0.8009,
+    "has_abs_1": 0.7655,
+    "has_abs_0": 0.8808,
+    "cav": 0.7629,
+    "kr": 0.8084,
+    "lics": 0.747,
+    "lpnmr": 0.903
+  },
+  "fixed_t55": 0.62,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6507,
+  "oof_pb_abs0": 0.6331,
+  "te_pb_abs1": 0.6369,
+  "te_pb_abs0": 0.6875
+}

@@ -1,0 +1,14 @@
+{
+  "preset": "rich_hard_me5_large",
+  "aucs": {
+    "all": 0.812,
+    "has_abs_1": 0.7822,
+    "has_abs_0": 0.8784,
+    "cav": 0.7902,
+    "kr": 0.7971,
+    "lics": 0.7703,
+    "lpnmr": 0.8937
+  },
+  "fixed_t55": 0.62584,
+  "n_test_seeds": 3
+}

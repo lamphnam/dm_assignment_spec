@@ -1,0 +1,18 @@
+{
+  "preset": "j18_e5_large",
+  "aucs": {
+    "all": 0.8059,
+    "has_abs_1": 0.7741,
+    "has_abs_0": 0.8762,
+    "cav": 0.7842,
+    "kr": 0.7997,
+    "lics": 0.7543,
+    "lpnmr": 0.8746
+  },
+  "fixed_t55": 0.62292,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6393,
+  "oof_pb_abs0": 0.6355,
+  "te_pb_abs1": 0.6158,
+  "te_pb_abs0": 0.6978
+}

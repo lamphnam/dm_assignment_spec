@@ -1,0 +1,14 @@
+{
+  "preset": "rich_hard_bge_m3",
+  "aucs": {
+    "all": 0.8091,
+    "has_abs_1": 0.7739,
+    "has_abs_0": 0.8892,
+    "cav": 0.7809,
+    "kr": 0.8062,
+    "lics": 0.756,
+    "lpnmr": 0.9241
+  },
+  "fixed_t55": 0.62398,
+  "n_test_seeds": 3
+}

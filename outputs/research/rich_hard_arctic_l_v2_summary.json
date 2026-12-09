@@ -1,0 +1,14 @@
+{
+  "preset": "rich_hard_arctic_l_v2",
+  "aucs": {
+    "all": 0.811,
+    "has_abs_1": 0.7763,
+    "has_abs_0": 0.8882,
+    "cav": 0.7815,
+    "kr": 0.8056,
+    "lics": 0.7668,
+    "lpnmr": 0.918
+  },
+  "fixed_t55": 0.62577,
+  "n_test_seeds": 3
+}

@@ -594,3 +594,28 @@ Xác nhận 15 fold (seeds 0, 1, 2):
     - **`AUC = 0.8278`** (`+0.0017`), **`NoKR24_AUC = 0.8338`** (`+0.0017`), **`lics = 0.7725`** (`+0.0042`).
     - Test chọn `358/596` (`60.1%`), `+6 / -2` vs `exp013_v1` (`+[884, 937, 983, 1851, 2514, 2987]` — 0 Invited Talk, `-[1989, 2848]`), `Sp = 0.99291 / 0.99154`.
     - **Khám phá kiểm chứng:** `TestW_NoKR24` (`+0.00106`) + `AUC` (`+0.0017`) phản ánh trung thực đà tăng Public LB (`+0.00213`) hơn `FixedT55` thô (vốn bị kéo xuống bởi 187 bài `kr >= 2024` không có trong Test); `BAAI/bge-m3` + `ctx_iw` `eg` + `t=0.54` đi đúng hướng.
+
+---
+
+## EXP-017 — Multi-Architecture Retrieval + `ctx_rich_text` + `0% PL` + Importance Weighting (`Kaggle T4 x2` + CPU)
+- **Ngày:** 2026-12-09 | **Kernel:** `namphmhong1/co3029-exp017-multiarch-t4x2` (private, `KernelWorkerStatus.COMPLETE`) | **Dataset:** `namphmhong1/co3029-exp017-multiarch-data` (private, `data/interim/exp017_texts.csv` gồm `ctx_text` + `ctx_rich_text`, 0% abstract, 0% S2-TLDR).
+- **Thiết kế huấn luyện (`scripts/kaggle_exp017_multiarch.py`, `0% PL` pure hard-label, `iclp=0.35`, `kr>=2024=0.50`):**
+  - Cả **6/6 preset hoàn thành 100%** (`6,114` dòng OOF, `3` test seeds, `0` NaN/Inf, không model nào rớt GPU smoke test hay Seed-0 Gate `0.785`):
+    - `rich_hard_me5_large` (`intfloat/multilingual-e5-large`, XLM-R, `mean`): **`AUC = 0.8120`** (`abs1=0.7822, lics=0.7703, cav=0.7902`), `T55 = 0.62584`.
+    - `rich_hard_arctic_l_v2` (`Snowflake/snowflake-arctic-embed-l-v2.0`, XLM-R, `cls`): **`AUC = 0.8110`** (`lics=0.7668`), `T55 = 0.62577`.
+    - `rich_hard_bge_m3` (`BAAI/bge-m3`, `mean`): `AUC = 0.8091` (`lpnmr=0.9241`), `T55 = 0.62398`.
+    - `rich_hard_gte_large` (`Alibaba-NLP/gte-large-en-v1.5`, RoPE + SwiGLU `GteModel`, `cls`): `AUC = 0.8087` (**`cav=0.7925`**), **`T55 = 0.62622`**.
+    - `ctx_hard_bge_m3` (`BAAI/bge-m3` trên `ctx_text`, `max_len=160`): `AUC = 0.8084` (`kr=0.8121`), `T55 = 0.62293`.
+    - `rich_hard_qwen3_06b` (`Qwen/Qwen3-Embedding-0.6B`, `Qwen3ForCausalLM`, `last` + EOS): `AUC = 0.8012`, `T55 = 0.62117`.
+  - Cụm `exp017_all_6` (trung bình đều `0% PL`) đạt **`AUC = 0.8242`** (`NoKR24_AUC = 0.8306`, `lics = 0.7768`), **`FixedT55 = 0.63507`**, **`TestW_NoKR24@54 = 0.63322`**.
+- **Kiểm toán 15-fold & Chẩn đoán (`research/exp017_audit_local.py`, `outputs/research/exp017_local_audit.json`):**
+  - Độ tương quan logit thấp đúng kỳ vọng: `17_qwn` (`0.832–0.864`), `17_gte` (`0.861–0.886` với `ctx3`/`eq13`), `17_m3` (`0.827` với `eq13`).
+  - Trộn `EXP-017` vào `pb` kéo `AUC` lên kỷ lục **`0.8289`** (`NoKR24_AUC = 0.8352`, `lics = 0.7763`), nhưng vì `ctx_rich_text` bỏ `Abstract:` nên các model mới đánh cao 3 bài `s2` thiếu abstract (`1032, 1208, 1581`). Ngược lại, dùng `EXP-017` nâng hạng `eg` trên nền tập chọn sạch của `exp016_v1` thắng **3/3 seeds (`w298 = 67.2%`)**.
+- **3 bản đã dựng, validate & nộp Kaggle (`scripts/build_exp017_submission.py`, lượt #17–#19 ngày `2026-12-09 01:32–01:33 UTC`):**
+  - **`submissions/exp017_v1.csv`** (`D3_eg35_rich5_pb0@54`, SHA-256 `32a3186c5e752355ecf2092b4d57fdba280787054dbddea93a697f777a3de95a`, `VALID`, `0` tie, ID `59575930`) → **Public `0.68027`** (**New Personal Best, giữ Hạng #2**, `+0.00015` vs `exp016_v1`, rút khoảng cách tới `#1` còn **`0.00254`**, bỏ xa `#3 +0.00327`): giữ nguyên `358/596` tập chọn `exp016_v1` (`+0/−0`, 0 bẫy), nâng `eg` bằng `0.35 * mean(EXP017_RICH)` → **`FixedT54 = 0.63829`** (`+0.00021` vs `exp016_v1`, **`3/3` seeds, `11/15` folds**), `SmoothT = 0.63760`, `NoKR24 = 0.63635`, `TestW_NoKR24 = 0.63752`, `win298 = 67.2%`.
+  - **`submissions/exp017_v2.csv`** (`E1_B2@535_eg_all6`, SHA-256 `e2a81fdbc8d2611dfb4571d1d2a6f7fcaeefe3fcc4496550577cb93f510e26d2`, `VALID`, `0` tie, ID `59575940`) → **Public `0.67142`** (`−0.00885` vs `v1`): giảm `E4` (`0.25 → 0.15`), giữ `ctx3_0PL (0.25) + ctx_iw (0.05) + EXP017_w (0.12)` + nâng `eg` (`t=0.535`, `365/596`, `+8/−1` vs `exp016_v1`) → `FixedT535 = 0.63842`, `SmoothT = 0.63769`, `NoKR24 = 0.63633`, `TestW_NoKR24 = 0.63753`, `AUC = 0.8279`.
+  - **`submissions/exp017_v3.csv`** (`A3_16+25pct_rich5@t535`, SHA-256 `25853563ac9f63c5673ab2410be4c6945b1e5e3f60b5760c6bb0d4fdcc5f7414`, `VALID`, `0` tie, ID `59575955`) → **Public `0.66760`** (`−0.01267` vs `v1`): `0.75 * exp016_v1 + 0.25 * EXP017_rich5` (`t=0.535`, `374/596`, `+20/−4` vs `exp016_v1`) → `NoKR24 = 0.63642`, `TestW_NoKR24 = 0.63766`, `AUC = 0.8289` (`NoKR24_AUC = 0.8352`, `lics = 0.7763`).
+- **Chẩn đoán hậu kiểm (Post-mortem EXP-017):**
+  1. Vì `ctx_rich_text` cắt bỏ `Abstract:`, tất cả model `EXP-017` bị mất khả năng phân biệt `has_abs=0` vs `has_abs=1` trên tập Test (`Test mean_pb`: `has_abs=0` nhảy lên **`0.675–0.705`** trong khi `has_abs=1` chỉ **`0.602–0.642`**, đảo ngược so với OOF `a0=0.621–0.654 < a1=0.622–0.668`).
+  2. Hệ quả là ở `v2` (`+8/−1` vs `exp016_v1`), `5/8` bài thêm vào là FP `has_abs=0` (`1032 Introduction.`, `1135`, `1208`, `1736`, `2848`) + `1581` Invited Talk (được đẩy lên rank `266–358/365` làm tụt mạnh cả `Q` lẫn `R`), đồng thời loại nhầm `2987`; `v3` lặp lại y hệt trên `20` bài (`+20/−4`).
+  3. Ngược lại, `v1` chứng minh: giữ tập chọn sạch `358/596` và nâng xếp hạng `eg` đa kiến trúc giúp tăng thật trên Public LB (`0.68012 → 0.68027`). Hướng tiếp theo sạch nhất: (a) thử CPU ghép `EXP-017` vào `pb` **chỉ trên nhóm `has_abs=1`** (khóa `has_abs=0` theo `exp016_v1`), hoặc (b) chạy `EXP-018` train các kiến trúc mới (`multilingual-e5-large`, `arctic-embed-l-v2`, `gte-large`) trên **`joint_text` đầy đủ CÓ `Abstract:`** (`0% S2-TLDR`, `0% PL`, IW).
