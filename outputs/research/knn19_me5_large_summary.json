@@ -1,0 +1,18 @@
+{
+  "preset": "knn19_me5_large",
+  "aucs": {
+    "all": 0.7967,
+    "has_abs_1": 0.7628,
+    "has_abs_0": 0.8743,
+    "cav": 0.7785,
+    "kr": 0.7915,
+    "lics": 0.7337,
+    "lpnmr": 0.872
+  },
+  "fixed_t55": 0.61891,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.654,
+  "oof_pb_abs0": 0.6356,
+  "te_pb_abs1": 0.618,
+  "te_pb_abs0": 0.6761
+}

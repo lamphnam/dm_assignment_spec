@@ -1,0 +1,20 @@
+{
+  "preset": "sem20_arctic_l_v2",
+  "abs1_only": false,
+  "use_lora": false,
+  "aucs": {
+    "all": 0.8072,
+    "has_abs_1": 0.7729,
+    "has_abs_0": 0.8837,
+    "cav": 0.7759,
+    "kr": 0.812,
+    "lics": 0.7544,
+    "lpnmr": 0.9088
+  },
+  "fixed_t55": 0.6247,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6331,
+  "oof_pb_abs0": 0.6343,
+  "te_pb_abs1": 0.6183,
+  "te_pb_abs0": 0.6833
+}

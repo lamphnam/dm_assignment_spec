@@ -1,0 +1,371 @@
+{
+  "name": "exp020_v1",
+  "formula": "EG5c+L8_05",
+  "sha256": "9a1d89bb435af8ac0138ae8eb9e321aecc8d3584a4a73b9a6009dc84d9eba646",
+  "thr": 0.54,
+  "fixed_t": 0.63897,
+  "q": 0.51689,
+  "r": 0.83775,
+  "smooth_t": 0.63815,
+  "nokr24": 0.63695,
+  "testw_nokr24": 0.63818,
+  "auc": 0.82775,
+  "nokr24_auc": 0.83361,
+  "abs1_auc": 0.7963,
+  "abs0_auc": 0.89692,
+  "lics": 0.77223,
+  "cav": 0.81408,
+  "d19": 0.00036,
+  "seed_wins_19v1": 3,
+  "fold_wins_19v1": 7,
+  "w298_500_19v1": 0.528,
+  "te_sel": 368,
+  "te_sel_a1": 242,
+  "te_sel_a0": 126,
+  "added_19v1": [
+    1701,
+    1963,
+    2400,
+    2420,
+    2501,
+    2709,
+    2814
+  ],
+  "dropped_19v1": [
+    1894,
+    2292
+  ],
+  "has1032": false,
+  "has1581": true,
+  "zero_ties": true,
+  "sp_prio_19v1": 0.99457,
+  "sp_gt_19v1": 0.99829,
+  "venue_breakdown": {
+    "cav": {
+      "total": 221,
+      "selected": 118,
+      "selected_exp019_v1": 118
+    },
+    "kr": {
+      "total": 151,
+      "selected": 121,
+      "selected_exp019_v1": 121
+    },
+    "lics": {
+      "total": 187,
+      "selected": 92,
+      "selected_exp019_v1": 87
+    },
+    "lpnmr": {
+      "total": 37,
+      "selected": 37,
+      "selected_exp019_v1": 37
+    }
+  },
+  "added_details": [
+    {
+      "id": 1701,
+      "venue": "cav",
+      "year": 2022,
+      "has_abs": 1,
+      "pb_19v1": 0.5202,
+      "pb_20v1": 0.5425,
+      "pb_l8": 0.8668,
+      "pb_eq20": 0.4755,
+      "pb_qw06": 0.5314,
+      "pb_arc": 0.303,
+      "title": "Playing Against Fair Adversaries in Stochastic Games with Total Rewards."
+    },
+    {
+      "id": 1963,
+      "venue": "cav",
+      "year": 2019,
+      "has_abs": 1,
+      "pb_19v1": 0.5328,
+      "pb_20v1": 0.54,
+      "pb_l8": 0.6711,
+      "pb_eq20": 0.317,
+      "pb_qw06": 0.7523,
+      "pb_arc": 0.5971,
+      "title": "Run-Time Optimization for Learned Controllers Through Quantitative Games."
+    },
+    {
+      "id": 2400,
+      "venue": "lics",
+      "year": 2024,
+      "has_abs": 1,
+      "pb_19v1": 0.5294,
+      "pb_20v1": 0.5534,
+      "pb_l8": 0.886,
+      "pb_eq20": 0.5149,
+      "pb_qw06": 0.8171,
+      "pb_arc": 0.4547,
+      "title": "A proof theory of right-linear (\u03c9-)grammars via cyclic proofs."
+    },
+    {
+      "id": 2420,
+      "venue": "lics",
+      "year": 2024,
+      "has_abs": 1,
+      "pb_19v1": 0.5311,
+      "pb_20v1": 0.5517,
+      "pb_l8": 0.8563,
+      "pb_eq20": 0.5318,
+      "pb_qw06": 0.796,
+      "pb_arc": 0.7984,
+      "title": "Relevant S is Undecidable."
+    },
+    {
+      "id": 2501,
+      "venue": "lics",
+      "year": 2023,
+      "has_abs": 1,
+      "pb_19v1": 0.5195,
+      "pb_20v1": 0.5418,
+      "pb_l8": 0.8671,
+      "pb_eq20": 0.8158,
+      "pb_qw06": 0.9159,
+      "pb_arc": 0.4949,
+      "title": "Distal Combinatorial Tools for Graphs of Bounded Twin-Width."
+    },
+    {
+      "id": 2709,
+      "venue": "lics",
+      "year": 2020,
+      "has_abs": 1,
+      "pb_19v1": 0.5299,
+      "pb_20v1": 0.542,
+      "pb_l8": 0.7477,
+      "pb_eq20": 0.5384,
+      "pb_qw06": 0.4161,
+      "pb_arc": 0.4801,
+      "title": "Successor-Invariant First-Order Logic on Classes of Bounded Degree."
+    },
+    {
+      "id": 2814,
+      "venue": "lics",
+      "year": 2018,
+      "has_abs": 1,
+      "pb_19v1": 0.5253,
+      "pb_20v1": 0.5475,
+      "pb_l8": 0.869,
+      "pb_eq20": 0.4503,
+      "pb_qw06": 0.4413,
+      "pb_arc": 0.794,
+      "title": "Wreath Products of Distributive Forest Algebras."
+    }
+  ],
+  "dropped_details": [
+    {
+      "id": 1894,
+      "venue": "cav",
+      "year": 2020,
+      "has_abs": 1,
+      "pb_19v1": 0.54,
+      "pb_20v1": 0.5392,
+      "pb_l8": 0.5232,
+      "pb_eq20": 0.4627,
+      "pb_qw06": 0.6534,
+      "pb_arc": 0.4957,
+      "title": "Refinement for Structured Concurrent Programs."
+    },
+    {
+      "id": 2292,
+      "venue": "cav",
+      "year": 2016,
+      "has_abs": 1,
+      "pb_19v1": 0.5429,
+      "pb_20v1": 0.5353,
+      "pb_l8": 0.391,
+      "pb_eq20": 0.5723,
+      "pb_qw06": 0.698,
+      "pb_arc": 0.4408,
+      "title": "Approaching Symbolic Parallelization by Synthesis of Recurrence Decompositions."
+    }
+  ],
+  "top10_eg_promoted": [
+    {
+      "id": 2730,
+      "venue": "lics",
+      "year": 2020,
+      "rank_19": 184,
+      "rank_20": 141,
+      "delta": 43,
+      "title": "Contextual Types, Explained: Invited Tutorial."
+    },
+    {
+      "id": 2501,
+      "venue": "lics",
+      "year": 2023,
+      "rank_19": 394,
+      "rank_20": 355,
+      "delta": 39,
+      "title": "Distal Combinatorial Tools for Graphs of Bounded Twin-Width."
+    },
+    {
+      "id": 1400,
+      "venue": "lpnmr",
+      "year": 2017,
+      "rank_19": 189,
+      "rank_20": 158,
+      "delta": 31,
+      "title": "NoHR: Integrating XSB Prolog with the OWL 2 Profiles and Beyond."
+    },
+    {
+      "id": 1107,
+      "venue": "kr",
+      "year": 2018,
+      "rank_19": 237,
+      "rank_20": 208,
+      "delta": 29,
+      "title": "Preference Aggregation with Incomplete CP-Nets."
+    },
+    {
+      "id": 2420,
+      "venue": "lics",
+      "year": 2024,
+      "rank_19": 354,
+      "rank_20": 331,
+      "delta": 23,
+      "title": "Relevant S is Undecidable."
+    },
+    {
+      "id": 2144,
+      "venue": "cav",
+      "year": 2017,
+      "rank_19": 312,
+      "rank_20": 291,
+      "delta": 21,
+      "title": "Quantitative Assume Guarantee Synthesis."
+    },
+    {
+      "id": 1456,
+      "venue": "cav",
+      "year": 2025,
+      "rank_19": 197,
+      "rank_20": 176,
+      "delta": 21,
+      "title": "Decision Heuristics in MCSat."
+    },
+    {
+      "id": 2573,
+      "venue": "lics",
+      "year": 2022,
+      "rank_19": 295,
+      "rank_20": 275,
+      "delta": 20,
+      "title": "Linear-Algebraic Models of Linear Logic as Categories of Modules over \u03a3-Semirings\u2731."
+    },
+    {
+      "id": 2450,
+      "venue": "lics",
+      "year": 2023,
+      "rank_19": 429,
+      "rank_20": 409,
+      "delta": 20,
+      "title": "Computing the linear hull: Deciding Deterministic? and Unambiguous? for weighted automata over fields."
+    },
+    {
+      "id": 2470,
+      "venue": "lics",
+      "year": 2023,
+      "rank_19": 270,
+      "rank_20": 251,
+      "delta": 19,
+      "title": "Pseudorandom Finite Models."
+    }
+  ],
+  "top10_eg_demoted": [
+    {
+      "id": 2987,
+      "venue": "lics",
+      "year": 2017,
+      "rank_19": 353,
+      "rank_20": 394,
+      "delta": -41,
+      "title": "An effectful way to eliminate addiction to dependence."
+    },
+    {
+      "id": 1299,
+      "venue": "lpnmr",
+      "year": 2024,
+      "rank_19": 210,
+      "rank_20": 243,
+      "delta": -33,
+      "title": "Policies, Penalties, and Autonomous Agents."
+    },
+    {
+      "id": 1972,
+      "venue": "cav",
+      "year": 2019,
+      "rank_19": 281,
+      "rank_20": 311,
+      "delta": -30,
+      "title": "Semi-quantitative Abstraction and Analysis of Chemical Reaction Networks."
+    },
+    {
+      "id": 2381,
+      "venue": "lics",
+      "year": 2024,
+      "rank_19": 374,
+      "rank_20": 404,
+      "delta": -30,
+      "title": "On the Decidability of Monadic Second-Order Logic with Arithmetic Predicates."
+    },
+    {
+      "id": 3080,
+      "venue": "lics",
+      "year": 2016,
+      "rank_19": 367,
+      "rank_20": 396,
+      "delta": -29,
+      "title": "Solvability of Matrix-Exponential Equations."
+    },
+    {
+      "id": 1265,
+      "venue": "kr",
+      "year": 2016,
+      "rank_19": 132,
+      "rank_20": 157,
+      "delta": -25,
+      "title": "A Public Health Surveillance Platform Exploiting Free-Text Sources via Natural Language Processing and Linked Data: Application in Adverse Drug Reaction Signal Detection Using PubMed and Twitter."
+    },
+    {
+      "id": 1368,
+      "venue": "lpnmr",
+      "year": 2019,
+      "rank_19": 319,
+      "rank_20": 343,
+      "delta": -24,
+      "title": "A Sequent-Type Calculus for Three-Valued Default Logic, Or: Tweety Meets Quartum Non Datur."
+    },
+    {
+      "id": 1701,
+      "venue": "cav",
+      "year": 2022,
+      "rank_19": 372,
+      "rank_20": 395,
+      "delta": -23,
+      "title": "Playing Against Fair Adversaries in Stochastic Games with Total Rewards."
+    },
+    {
+      "id": 1320,
+      "venue": "lpnmr",
+      "year": 2022,
+      "rank_19": 222,
+      "rank_20": 244,
+      "delta": -22,
+      "title": "Care Robots Learning Rules of Ethical Behavior Under the Supervision of an Ethical Teacher (Short paper)."
+    },
+    {
+      "id": 729,
+      "venue": "kr",
+      "year": 2023,
+      "rank_19": 193,
+      "rank_20": 215,
+      "delta": -22,
+      "title": "Eliminating Redundant Actions from Plans Using Classical Planning."
+    }
+  ],
+  "kaggle_description": "EXP-020 v1 (EG5c+L8_05) | 0.95*z19 + 0.05*nested_off(llm8b_3) on abs1 @ 0.540 (368/596: 242 abs1 + 126 abs0), 0.62*g17 + 0.07*k19_sp2 + 0.06*j18_gte + 0.12*eq20_8b + 0.07*qw06_lora + 0.06*sem20_arctic | FixedT54=0.63897 SmT=0.63815 TWN=0.63818"
+}

@@ -1,0 +1,18 @@
+{
+  "preset": "knn19_arctic_l_v2",
+  "aucs": {
+    "all": 0.8082,
+    "has_abs_1": 0.7721,
+    "has_abs_0": 0.889,
+    "cav": 0.7803,
+    "kr": 0.8113,
+    "lics": 0.7556,
+    "lpnmr": 0.9026
+  },
+  "fixed_t55": 0.62624,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6365,
+  "oof_pb_abs0": 0.632,
+  "te_pb_abs1": 0.6151,
+  "te_pb_abs0": 0.693
+}
