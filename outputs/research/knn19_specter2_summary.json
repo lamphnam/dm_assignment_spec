@@ -1,0 +1,18 @@
+{
+  "preset": "knn19_specter2",
+  "aucs": {
+    "all": 0.8031,
+    "has_abs_1": 0.7706,
+    "has_abs_0": 0.8761,
+    "cav": 0.7791,
+    "kr": 0.8119,
+    "lics": 0.7393,
+    "lpnmr": 0.9036
+  },
+  "fixed_t55": 0.62253,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.629,
+  "oof_pb_abs0": 0.6323,
+  "te_pb_abs1": 0.6174,
+  "te_pb_abs0": 0.6779
+}

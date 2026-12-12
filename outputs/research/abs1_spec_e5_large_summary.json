@@ -1,0 +1,20 @@
+{
+  "preset": "abs1_spec_e5_large",
+  "abs1_only": true,
+  "use_lora": false,
+  "aucs": {
+    "all": 0.7663,
+    "has_abs_1": 0.7597,
+    "has_abs_0": 0.8065,
+    "cav": 0.7346,
+    "kr": 0.7593,
+    "lics": 0.7185,
+    "lpnmr": 0.7441
+  },
+  "fixed_t55": 0.60808,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6027,
+  "oof_pb_abs0": 0.7149,
+  "te_pb_abs1": 0.5955,
+  "te_pb_abs0": 0.7571
+}

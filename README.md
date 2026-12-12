@@ -8,18 +8,21 @@ Solution repository for the **CO3029 Data Mining** course competition ([`assignm
 
 - **Competition:** [`assignment-data-mining-261`](https://www.kaggle.com/competitions/assignment-data-mining-261)
 - **Kaggle Team Name:** `3 Người 2 Tuất`
-- **Best / Primary Final Submission:** [`submissions/exp018_v3.csv`](submissions/exp018_v3.csv)
-  - **Public Leaderboard Score:** `0.68086` (Rank **#2**)
-  - **Kaggle Submission ID:** `59608315`
-  - **Local 15-fold CV (FixedT=0.540):** `0.63859 ± 0.00702` (`Q = 0.51747 ± 0.01484`, `R = 0.83483 ± 0.01717`, `SmoothT = 0.63788`, `TestW_NoKR24 = 0.63782`, `AUC = 0.82775`)
-  - **Recommended Papers:** `363 / 596` (`60.9%`), `0` priority ties
-  - **SHA-256:** `602772a2d39b991f9154b51680b3a9b595148081166bc0e70841331905205552`
-- **Top-3 Selected Final Submissions on Kaggle:**
-  1. `submissions/exp018_v3.csv` — Public `0.68086`, ID `59608315`
-  2. `submissions/exp017_v1.csv` — Public `0.68027`, ID `59575930`
-  3. `submissions/exp016_v1.csv` — Public `0.68012`, ID `59544847`
+- **Best / Primary Final Submission:** [`submissions/exp019_v1.csv`](submissions/exp019_v1.csv) (`EXP-019 v1`, formula `G17_k19sp2_10`)
+  - **Public Leaderboard Score:** `0.68095` (Rank **#2**, observed 2026-12-10)
+  - **Kaggle Submission ID:** `59631600`
+  - **Local 15-fold CV (FixedT=0.540):** `0.63861 ± 0.00704` (`Q = 0.51750 ± 0.01488`, `R = 0.83483 ± 0.01717`, `SmoothT = 0.63791`, `NoKR24 = 0.63666`, `TestW_NoKR24 = 0.63782`, `AUC = 0.82775`)
+  - **Recommended Papers:** `363 / 596` (`60.9%`: 237 with abstract + 126 without), `0` priority ties
+  - **SHA-256:** `425852384ea38810314510b7656bb752bcf6168251fee5f57ffda67170b249ef`
+- **Top-3 Final Submissions** (no manual selection was made on Kaggle; with fewer than 3 selected, Kaggle auto-selects the best-scoring submissions, which are these three):
 
-> Complete submission metadata and SHA-256 hashes are tracked in [`submissions/manifest.json`](submissions/manifest.json).
+| # | File | Public LB | Kaggle ID | Local CV (`Score ± std`) | `Q ± std` | `R ± std` | SHA-256 (first 16) |
+|---|---|---:|---|---:|---:|---:|---|
+| 1 | [`submissions/exp019_v1.csv`](submissions/exp019_v1.csv) | `0.68095` | `59631600` | `0.63861 ± 0.00704` | `0.51750 ± 0.01488` | `0.83483 ± 0.01717` | `425852384ea38810` |
+| 2 | [`submissions/exp020_v2.csv`](submissions/exp020_v2.csv) | `0.68087` | not recorded | `0.63878 ± 0.00701` | `0.51773 ± 0.01485` | `0.83483 ± 0.01717` | `8a2ad2e38a4d9bd1` |
+| 3 | [`submissions/exp018_v3.csv`](submissions/exp018_v3.csv) | `0.68086` | `59608315` | `0.63859 ± 0.00702` | `0.51747 ± 0.01484` | `0.83483 ± 0.01717` | `602772a2d39b991f` |
+
+> All three share the exact same 363 recommended papers and differ only in reading order (`eg`). The Kaggle submission ID of `exp020_v2` (submitted 2026-12-10 ~13:57 UTC) was not recorded; read it from the Kaggle Submissions page. Complete metadata and full SHA-256 hashes are in [`submissions/manifest.json`](submissions/manifest.json).
 
 ### Team Members
 
@@ -40,7 +43,7 @@ Solution repository for the **CO3029 Data Mining** course competition ([`assignm
 ```text
 .
 ├── README.md                  # Project overview, methodology, data/models, validation & quickstart
-├── REPRODUCE.md               # End-to-end Stage 0 -> Stage 9 training & reproduction runbook
+├── REPRODUCE.md               # End-to-end Stage 0 -> Stage 11 training & reproduction runbook
 ├── requirements.txt           # Pinned CPU Python dependencies (Python 3.14.5)
 ├── requirements-gpu.txt       # Pinned CUDA 13.2 Python dependencies
 ├── src/                       # Core production modules
@@ -58,9 +61,14 @@ Solution repository for the **CO3029 Data Mining** course competition ([`assignm
 │   ├── run_experiment.py      # End-to-end CPU/local experiment runner (EXP-001..003)
 │   ├── finalize_from_oof.py   # Build EXP-004 from 15-fold research OOFs
 │   ├── fetch_openalex.py      # Fetch & cache OpenAlex + Crossref metadata (3,090 papers)
-│   ├── reproduce_final.py     # Byte-exact verification & reproduction of exp018_v3.csv
-│   └── build_exp018_submission.py  # Final ensemble builder & 15-fold local auditor
-├── notebooks/                 # Kaggle GPU T4 x2 training notebooks (EXP-006..018)
+│   ├── reproduce_final.py     # Byte-exact reproduction of the Top-3 finals (exp019_v1, exp020_v2, exp018_v3) + milestones
+│   ├── build_exp019_knn_pack.py    # Label-free multi-view kNN neighbor index for EXP-019
+│   ├── kaggle_exp019_knn_ctx.py    # EXP-019 kNN-in-context cross-encoder trainer (Kaggle T4 x2)
+│   ├── build_exp019_submission.py  # Final best builder (exp019_v1) with 15-fold audit
+│   ├── build_exp020_texts.py       # Untruncated full-abstract texts for EXP-020
+│   ├── kaggle_exp020_final_boss.py # EXP-020 4B-8B LLM embeddings + fine-tuned encoders (Kaggle T4 x2)
+│   └── build_exp020_v2_submission.py  # Top-3 #2 builder (exp020_v2) with 15-fold audit
+├── notebooks/                 # Kaggle GPU T4 x2 training notebooks (EXP-006..020)
 ├── research/                  # Supporting research trainers, tabular CV & audit modules
 ├── tools/                     # Standalone verification tools (inspect_data, score, validate_submission)
 ├── submissions/               # Exact shipped CSVs + manifest.json
@@ -80,15 +88,34 @@ Solution repository for the **CO3029 Data Mining** course competition ([`assignm
 2. **k-Nearest Neighbors & Citation/Co-author Graph Similarity:**
    - **Embedding kNN** inside `EmbedLogReg` and `Q10FeatureExtractor` (cosine similarity in embedding space to in-fold labeled neighbors).
    - **OpenAlex Reference-Graph kNN** (`research/exp007_graph_cv.py::exp007_oa_ref_knn`, `src/features_openalex.py`): similarity over bibliographic reference vectors (`referenced_works`) and shared co-authorship/venue structure strictly computed within each training fold.
+   - **kNN-in-Context Retrieval** (`scripts/build_exp019_knn_pack.py`, `EXP-019`): for every paper, the top-24 most similar *training* papers under a label-free multi-view cosine similarity (`0.45 * Qwen3-4B + 0.35 * BGE-M3 + 0.20 * OpenAlex SPECTER2` embeddings). During training and inference, only neighbors inside the current fold's training split are used (at most 4, with their labels), so no validation or test label ever leaks into the input.
 
-### 3.2 Complementary Techniques & Final Ensemble (`exp018_v3`)
+### 3.2 Complementary Techniques & Final Ensemble (`exp019_v1`)
 - **Ordinal & Pairwise Fine-Tuning of Pretrained Encoders:**
   - Title-only encoders (`EXP-004`: `MiniLM`, `MPNet`, `SPECTER`, `SciNCL`), context-aware ordinal encoders (`EXP-006`: `roberta-base`, `roberta-large`, `specter2_base`), OpenAlex abstract ordinal encoders (`EXP-007`), joint proceedings+abstract encoders (`EXP-011`, `EXP-016`, `EXP-018`), and rich context encoders (`EXP-017`).
   - Trained with 4 ordinal binary heads $P(y \ge k)$ for $k \in \{2, 3, 4, 5\}$ (loss weights `(1.5, 1.0, 1.0, 1.0)`), RankNet pairwise ranking loss, Layer-wise Learning Rate Decay (LLRD), and snapshot averaging (`0.35 * epoch3 + 0.65 * epoch4` in `EXP-018`).
 - **Test-Aligned Importance Weighting:** Down-weights out-of-distribution training groups (`iclp = 0.35`, `kr >= 2024 = 0.50`) during training because `Test.csv` contains zero `iclp` papers and a different `kr` year distribution.
 - **Decoupled Selection (`pb`) vs. Ranking (`eg`) Ensemble & `has_abs`-Gated Blending:**
   - Selection probability `pb = sigmoid(z)` decides *which* papers are recommended (`pb >= 0.540`), while expected gain `eg` determines the *reading order* (mapped monotonically with zero rounding ties into `[1.0, 10.0]` via `to_priority_notie`).
-  - Because `has_abs = 0` (papers missing OpenAlex abstracts) exhibits a systematic base-rate shift between OOF and Test under importance weighting, `exp018_v3` (`E8_a1_10e5_05sp2_eg10gte@54`) keeps `has_abs = 0` selection locked to the clean `exp017_v1` logit `z17` and applies mean-aligned logit blending (`0.85 * z17 + 0.10 * z_j18_e5 + 0.05 * z_j18_specter2`) strictly on `has_abs = 1`, while upgrading ordering via `0.90 * g17 + 0.10 * g_j18_gte_large`.
+  - Because `has_abs = 0` (papers missing OpenAlex abstracts) exhibits a systematic base-rate shift between OOF and Test under importance weighting, the selection logit keeps `has_abs = 0` locked to the clean `exp017_v1` logit `z17` and applies mean-aligned logit blending strictly on `has_abs = 1`.
+- **Retrieval-Augmented Cross-Encoder (`EXP-019`, `knn19_specter2`):** `allenai/specter2_base` fine-tuned on `joint_abs_text` with a `Similar Labeled Papers:` block (top-4 in-fold neighbors from §3.1), 0% pseudo-labels, test-aligned importance weighting and snapshot averaging (`0.35 * epoch3 + 0.65 * epoch4`).
+
+**Final ensemble formula** (all three Top-3 finals share the same selection; reproduced by `scripts/reproduce_final.py`):
+
+```text
+z17      = EXP-017 v1 selection logit (EXP-013 base blend + 15% BGE-M3 ctx/joint IW)
+g17      = EXP-017 v1 expected gain (0.65 * g16 + 0.35 * mean of 5 EXP-017 rich encoders)
+z_final  = 0.85*z17 + 0.10*(z_j18_e5_large - off_e5) + 0.05*(z_j18_specter2 - off_sp2)   if has_abs = 1
+         = z17                                                                          if has_abs = 0
+recommend  <=>  sigmoid(z_final) >= 0.540          (363 / 596 test papers)
+
+exp018_v3 (#3):  eg = 0.90*g17 + 0.10*eg_j18_gte_large
+exp019_v1 (#1):  eg = 0.90*g17 + 0.10*eg_knn19_specter2                       = g19   (FINAL BEST)
+exp020_v2 (#2):  eg = 0.75*g19 + 0.12*eg_exp020_embed_q10_8b_iw + 0.07*eg_j20_qwen3_06b_lora + 0.06*eg_sem20_arctic_l_v2
+priority   = to_priority_notie(eg, recommend)   (monotone map to [1, 10], 0 for non-recommended, no 6-decimal ties)
+```
+
+`off_e5` and `off_sp2` are the label-free mean logit differences to `z17` over all OOF rows. Replacing `j18_gte_large` with `knn19_specter2` in `eg` (`exp018_v3` → `exp019_v1`) improved Public LB by `+0.00009` on an identical recommended set; `exp018_v2` had already shown that `j18_gte_large` hurts ranking quality on Test (`−0.00027`).
 
 ---
 
@@ -119,6 +146,9 @@ All pretrained weights are downloaded automatically from HuggingFace Hub during 
 | Joint & pseudo-labeled encoders (`EXP-007`, `EXP-011`, `EXP-016`) | `allenai/specter2_base`, `allenai/scibert_scivocab_uncased`, `BAAI/bge-large-en-v1.5`, `intfloat/e5-large-v2`, `BAAI/bge-m3` |
 | LLM & S2 embeddings (`EXP-008`, `EXP-013`) | `Qwen/Qwen3-Embedding-4B`, `BAAI/bge-m3`, `allenai/specter2_base` |
 | Multi-architecture retrieval encoders (`EXP-017`, `EXP-018`) | `BAAI/bge-m3`, `Alibaba-NLP/gte-large-en-v1.5`, `Snowflake/snowflake-arctic-embed-l-v2.0`, `intfloat/multilingual-e5-large`, `Qwen/Qwen3-Embedding-0.6B`, `intfloat/e5-large-v2`, `allenai/specter2_base` |
+| kNN-in-context cross-encoder used in the final (`EXP-019`, `knn19_specter2`) | `allenai/specter2_base` (other presets trained but not used in the final: `Snowflake/snowflake-arctic-embed-l-v2.0`, `intfloat/e5-large-v2`, `BAAI/bge-m3`, `intfloat/multilingual-e5-large`, `allenai/scibert_scivocab_uncased`) |
+| Frozen 4B–8B LLM retrieval embeddings (`EXP-020`, input to `exp020_embed_q10_8b_iw`) | `Qwen/Qwen3-Embedding-8B`, `intfloat/e5-mistral-7b-instruct`, `BAAI/bge-en-icl`, `Qwen/Qwen3-Embedding-4B` |
+| Full-abstract fine-tuned encoders used in `exp020_v2` (`EXP-020`) | `Snowflake/snowflake-arctic-embed-l-v2.0` (`sem20_arctic_l_v2`), `Qwen/Qwen3-Embedding-0.6B` + LoRA (`j20_qwen3_06b_lora`) |
 
 ### 4.4 Unsupervised Test Metadata Disclosure
 Certain structural features use **unlabeled** metadata (`id`, `venue`, `year`, `title`, `authors`, `doi`) jointly across train and test papers:
@@ -176,7 +206,13 @@ python -m venv .venv-gpu
 | `EXP-013` (`v1`) | `+` S2 94%-coverage IW embedding LogReg (`eq13`) | `0.55` | `0.63784` | — | — | `354/596` | `0.67799` |
 | `EXP-016` (`v1`) | `+` `BAAI/bge-m3` dual IW + `ctx_iw` 5-enc `eg` | `0.54` | `0.63808 ± 0.00785` | `0.51626` | `0.83639` | `358/596` | `0.68012` |
 | `EXP-017` (`v1`) | `+` 5-arch `EXP-017` `eg` ranking upgrade | `0.54` | `0.63829 ± 0.00799` | `0.51654` | `0.83639` | `358/596` | `0.68027` |
-| **`EXP-018` (`v3`)** | **`+` `has_abs=1` logit blend (`e5`, `specter2`) + `gte` `eg`** | **`0.54`** | **`0.63859 ± 0.00702`** | **`0.51747`** | **`0.83483`** | **`363/596`** | **`0.68086`** |
+| `EXP-018` (`v3`) | `+` `has_abs=1` logit blend (`e5`, `specter2`) + `gte` `eg` (Top-3 #3) | `0.54` | `0.63859 ± 0.00702` | `0.51747` | `0.83483` | `363/596` | `0.68086` |
+| `EXP-018` (`v4`) | Ablation: `exp018_v3` selection, pure `g17` `eg` (never submitted) | `0.54` | `0.63855 ± 0.00705` | `0.51742` | `0.83483` | `363/596` | — |
+| **`EXP-019` (`v1`)** | **`exp018_v3` selection, `eg = 0.90*g17 + 0.10*knn19_specter2` (FINAL BEST)** | **`0.54`** | **`0.63861 ± 0.00704`** | **`0.51750`** | **`0.83483`** | **`363/596`** | **`0.68095`** |
+| `EXP-020` (`v1`) | `+5%` 4B–8B LLM-embedding models in selection (submitted; not shipped) | `0.54` | `0.63897` | `0.51689` | `0.83775` | `368/596` | `0.67818` |
+| `EXP-020` (`v2`) | `exp019_v1` selection, `eg` + 4B–8B LLM-emb LogReg + Qwen3-0.6B LoRA + arctic (Top-3 #2) | `0.54` | `0.63878 ± 0.00701` | `0.51773` | `0.83483` | `363/596` | `0.68087` |
+
+**Local CV vs Public LB.** Public LB is computed on roughly 298 test papers, so differences below ~`0.001` are within noise. `EXP-020 v1` is the cautionary case: its local CV was the highest (`0.63897`), but it changed the recommended set (`+7 / −2` papers versus `exp019_v1`) and lost `−0.00277` on Public LB. For this reason, every Top-3 final keeps the same audited 363-paper selection and changes only the ranking.
 
 ---
 
@@ -186,7 +222,7 @@ python -m venv .venv-gpu
 ```powershell
 python -m scripts.check_data
 python tools/score.py selftest
-python tools/validate_submission.py submissions/exp018_v3.csv --test data/raw/Test.csv
+python tools/validate_submission.py submissions/exp019_v1.csv --test data/raw/Test.csv
 ```
 
 ### 7.2 Run CPU Baselines (`EXP-001` through `EXP-003`)
@@ -196,11 +232,11 @@ python -m scripts.run_experiment --model logreg_text --name exp002_logreg_text
 python -m scripts.run_experiment --model embed_v1 --name exp003_embed_v1
 ```
 
-### 7.3 Reproduce Final Submission (`exp018_v3.csv`)
+### 7.3 Reproduce the Final Submissions (`exp019_v1`, `exp020_v2`, `exp018_v3`)
 ```powershell
 python -m scripts.reproduce_final
 ```
-When all 15-fold OOF and test prediction artifacts are present in `outputs/research/` and `data/interim/exp018_texts.csv`, `scripts/reproduce_final.py` runs in ~10 seconds on CPU, prints the 15-fold CV metrics, writes `outputs/reproduced/exp018_v3.csv` (without touching `submissions/`), validates the CSV format, and confirms an exact SHA-256 match (`602772a2...`).
+When all 68 15-fold OOF and test prediction artifacts are present in `outputs/research/` (plus `data/interim/exp018_texts.csv` and `outputs/exp004_ft_ens_v1/test_predictions.npz`), `scripts/reproduce_final.py` runs in about a minute on CPU. It prints the 15-fold CV metrics for 6 checkpoints (`exp016_v1`, `exp017_v1`, `exp018_v3`, `exp018_v4`, `exp019_v1`, `exp020_v2`), writes them to `outputs/reproduced/` (never to `submissions/`), validates each CSV, and confirms a byte-exact SHA-256 match with the shipped file (`SHA256_MATCH=OK`). Use `--check-only` to verify data, scorer and artifacts without recomputing.
 
 To regenerate every intermediate OOF, embedding, and Kaggle GPU artifact from raw data (`data/raw/` only), follow the full end-to-end runbook in **[`REPRODUCE.md`](REPRODUCE.md)**.
 
@@ -208,8 +244,8 @@ To regenerate every intermediate OOF, embedding, and Kaggle GPU artifact from ra
 
 ## 8. Hardware, Runtime & Reproducibility Notes
 
-- **CPU Verification & Ensembling:** Any modern multi-core CPU with 16 GB RAM reproduces `EXP-001..003` (~3 minutes total) and `scripts/reproduce_final.py` (~10 seconds).
-- **Full GPU Training from Scratch (`EXP-004` through `EXP-018`):** Trained on Kaggle **NVIDIA Tesla T4 × 2** (16 GB VRAM each) across modular stages (`EXP-006`, `007`, `008`, `011`, `013`, `016`, `017`, `018`), totaling ~35–40 GPU-hours.
+- **CPU Verification & Ensembling:** Any modern multi-core CPU with 16 GB RAM reproduces `EXP-001..003` (~3 minutes total) and `scripts/reproduce_final.py` (~1 minute).
+- **Full GPU Training from Scratch (`EXP-004` through `EXP-020`):** Trained on Kaggle **NVIDIA Tesla T4 × 2** (16 GB VRAM each) across modular stages (`EXP-006`, `007`, `008`, `011`, `013`, `016`, `017`, `018`, `019`, `020`), totaling ~55–60 GPU-hours (`EXP-019` ≈ 9.3 h, `EXP-020` ≈ 9.9 h).
 - **Practical Reproducibility Caveats:**
   - Deep Transformer fine-tuning across CUDA driver/hardware revisions can exhibit minor floating-point non-determinism (~`±1e-4` in fold AUC/logits) even with fixed seeds.
   - External API calls (`fetch_openalex.py`, `fetch_s2.py`) reflect live public OpenAlex/Semantic Scholar snapshots at acquisition time; minor metadata updates on upstream servers can slightly change backfill counts if re-fetched later.

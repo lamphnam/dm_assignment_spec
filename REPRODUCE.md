@@ -1,8 +1,16 @@
-# Full End-to-End Reproduction Guide (`EXP-001` → `EXP-018 v3`)
+# Full End-to-End Reproduction Guide (`EXP-001` → `EXP-020 v2`)
 
-This runbook describes how to reproduce the final submission **`submissions/exp018_v3.csv`** (`Public LB 0.68086`, SHA-256 `602772a2d39b991f9154b51680b3a9b595148081166bc0e70841331905205552`) starting from a clean clone and raw Kaggle competition files.
+This runbook describes how to reproduce the final submissions starting from a clean clone and the raw Kaggle competition files:
 
-> **Fast check:** If you already have the trained 15-fold OOF/test artifacts under `outputs/research/` and `data/interim/exp018_texts.csv`, skip directly to **Stage 9** (`python -m scripts.reproduce_final`).
+| Role | File | Public LB | SHA-256 |
+|---|---|---:|---|
+| **Final best** | `submissions/exp019_v1.csv` | `0.68095` | `425852384ea38810314510b7656bb752bcf6168251fee5f57ffda67170b249ef` |
+| Top-3 #2 | `submissions/exp020_v2.csv` | `0.68087` | `8a2ad2e38a4d9bd11a5b5c15179b29fa2b3a569e16cc55df3b3d5b921c78752e` |
+| Top-3 #3 | `submissions/exp018_v3.csv` | `0.68086` | `602772a2d39b991f9154b51680b3a9b595148081166bc0e70841331905205552` |
+
+> **Fast check:** If you already have the trained 15-fold OOF/test artifacts under `outputs/research/` and `data/interim/exp018_texts.csv`, skip directly to **Stage 11** (`python -m scripts.reproduce_final`).
+>
+> **Kaggle stages:** each Kaggle notebook expects a private Kaggle dataset containing the repository's `scripts/` and `tools/` folders plus the `data/interim/` files listed for that stage. Notebooks run on the default Kaggle GPU image (it provides `accelerate`, needed for `device_map="auto"` in Stage 10). Download the kernel outputs and copy the listed OOF CSVs and `test_pred_*.npz` files into `outputs/research/`.
 
 ---
 
@@ -10,7 +18,7 @@ This runbook describes how to reproduce the final submission **`submissions/exp0
 
 1. **Create virtual environment & install pinned dependencies:**
    ```powershell
-   # CPU environment (sufficient for Stage 0, 1, 3, and Stage 9 ensembling)
+   # CPU environment (sufficient for Stage 0, 1, 3, and Stage 11 ensembling)
    python -m venv .venv
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 
@@ -115,6 +123,12 @@ python -m scripts.pack_exp007_kaggle
 
 python -m research.exp007_graph_cv --save-oof
 python -m scripts.blend_exp007_local --dry-run
+
+# OpenAlex abstract embedding caches data/interim/emb_oa_{specter2,scincl,bge_large}.npz
+# (needed by Stage 6 pack_exp012_kaggle and Stage 9 build_exp019_knn_pack). The caches are written
+# first; you can stop the script once "cached -> emb_oa_bge_large.npz" is printed. The rest of the
+# script is the EXP-007 abstract ablation and is not needed for the final.
+python -m research.exp007_abstract_cv
 ```
 
 ---
@@ -185,16 +199,72 @@ python -m scripts.build_exp018_texts
 
 ---
 
-## Stage 9 — Final Ensemble, Local CV Audit & Byte-Exact SHA-256 Verification
+## Stage 9 — kNN-in-Context Retrieval-Augmented Cross-Encoder (`EXP-019`)
 
-- **Hardware:** CPU only (~10 seconds).
-- **Produces:** `outputs/reproduced/{exp016_v1,exp017_v1,exp018_v3}.csv` and `outputs/reproduced/reproduction_summary.json`.
+- **Hardware:** CPU (~1 minute) + Kaggle T4 × 2 (~9.3 hours for all 6 presets; only `knn19_specter2` is used in the final).
+- **Inputs:** `data/interim/exp018_texts.csv`, `data/interim/folds_15.csv`, `data/interim/emb_exp008_qwen3_4b.npz`, `data/interim/emb_exp008_bge_m3.npz` (Stage 6), `data/interim/emb_oa_specter2.npz` (Stage 5).
+- **Produces:**
+  - `data/interim/exp019_meta.csv`, `data/interim/exp019_knn_sim.npz` (top-24 label-free training neighbors per paper, `0.45 * Qwen3-4B + 0.35 * BGE-M3 + 0.20 * OpenAlex SPECTER2` cosine)
+  - `outputs/research/knn19_specter2_oof.csv` + `test_pred_knn19_specter2.npz`
 
 ```powershell
-python -m scripts.reproduce_final
+python -m scripts.build_exp019_knn_pack
+# Package scripts/, tools/ and data/interim/{exp019_meta.csv,exp019_knn_sim.npz,folds_15.csv} as a private
+# Kaggle dataset and run notebooks/kaggle_exp019_knn_ctx.ipynb (scripts/kaggle_exp019_knn_ctx.py).
+# Copy knn19_specter2_oof.csv + test_pred_knn19_specter2.npz into outputs/research/
+
+# Optional: rebuild the final-best CSV directly (refuses to overwrite an existing submissions/exp019_v1.csv)
+python -m scripts.build_exp019_submission
 ```
 
-Expected verification output for the primary final submission:
-```text
-[exp018_v3] FixedT=0.63859±0.00702 (Q=0.51747±0.01484, R=0.83483±0.01717) | SmoothT=0.63788 | NoKR24=0.63667 | TestW_NoKR24=0.63782 | AUC=0.8278 | selected=363/596 | SHA256_MATCH=OK (602772a2d39b991f...)
+At training and inference time, `kaggle_exp019_knn_ctx.py` only inserts neighbors that belong to the current fold's training split (at most 4, `min_valid = 10/24`), so validation and test labels never enter the input text.
+
+---
+
+## Stage 10 — 4B–8B LLM Embeddings & Full-Abstract Encoders (`EXP-020`)
+
+- **Hardware:** CPU (~1 minute) + Kaggle T4 × 2 (~9.9 hours) + CPU.
+- **Inputs:** `data/external/openalex_all.jsonl` (Stage 3), `data/interim/exp008_texts.csv` (Stage 6), `data/interim/folds_15.csv`.
+- **Produces:**
+  - `data/interim/exp020_texts.csv` (untruncated OpenAlex abstracts, 0% S2-TLDR)
+  - `data/interim/emb20_{qwen3_8b_sem,qwen3_8b_joint,e5_mistral_7b_sem,e5_mistral_7b_joint,bge_en_icl_7b_sem,qwen3_4b_sem,qwen3_4b_joint}.npz`
+  - `outputs/research/{sem20_arctic_l_v2,j20_qwen3_06b_lora}_oof.csv` + `test_pred_*.npz`
+  - `outputs/research/exp020_embed_q10_8b_iw_oof.pkl` + `test_pred_exp020_embed_q10_8b_iw.npz`
+
+```powershell
+python -m scripts.build_exp020_texts
+# Package scripts/, tools/ and data/interim/{exp020_texts.csv,folds_15.csv} as a private Kaggle dataset and run
+# notebooks/kaggle_exp020_final_boss.ipynb (scripts/kaggle_exp020_final_boss.py).
+# Copy the 7 emb20_*.npz files into data/interim/ and the sem20_arctic_l_v2 / j20_qwen3_06b_lora
+# OOF CSVs + test_pred_*.npz into outputs/research/
+
+# Fold-isolated, importance-weighted LogReg on the 4B-8B embeddings (CPU). It also trains the
+# exp020_llm8b_* models used only by the non-final exp020_v1.
+python -m research.exp020_llm_emb_cv
+
+# Optional: rebuild the Top-3 #2 CSV directly (refuses to overwrite an existing submissions/exp020_v2.csv)
+python -m scripts.build_exp020_v2_submission
 ```
+
+---
+
+## Stage 11 — Final Ensemble, Local CV Audit & Byte-Exact SHA-256 Verification
+
+- **Hardware:** CPU only (~1 minute).
+- **Produces:** `outputs/reproduced/{exp016_v1,exp017_v1,exp018_v3,exp018_v4,exp019_v1,exp020_v2}.csv` and `outputs/reproduced/reproduction_summary.json`. `submissions/` is never written.
+
+```powershell
+python -m scripts.reproduce_final              # full reproduction
+python -m scripts.reproduce_final --check-only # data checksums + scorer self-test + artifact check only
+```
+
+The script verifies the raw-data checksums, runs `tools/score.py selftest` (T1–T9), checks all 68 required OOF/test artifacts, recomputes every checkpoint, runs `tools/validate_submission.py` on each reproduced CSV and asserts a byte-exact SHA-256 match with the shipped file in `submissions/`. Expected output for the Top-3 finals (one line per checkpoint is printed; `exp016_v1`, `exp017_v1` and `exp018_v4` lines are omitted here):
+
+```text
+[exp018_v3] [TOP-3 FINAL] Score=0.63859+/-0.00702 (Q=0.51747+/-0.01484, R=0.83483+/-0.01717) | SmoothT=0.63788 | NoKR24=0.63667 | TestW_NoKR24=0.63782 | AUC=0.82775 | selected=363/596 | SHA256_MATCH=OK (602772a2d39b991f...)
+[exp019_v1] [FINAL BEST] Score=0.63861+/-0.00704 (Q=0.51750+/-0.01488, R=0.83483+/-0.01717) | SmoothT=0.63791 | NoKR24=0.63666 | TestW_NoKR24=0.63782 | AUC=0.82775 | selected=363/596 | SHA256_MATCH=OK (425852384ea38810...)
+[exp020_v2] [TOP-3 FINAL] Score=0.63878+/-0.00701 (Q=0.51773+/-0.01485, R=0.83483+/-0.01717) | SmoothT=0.63808 | NoKR24=0.63682 | TestW_NoKR24=0.63802 | AUC=0.82775 | selected=363/596 | SHA256_MATCH=OK (8a2ad2e38a4d9bd1...)
+All 6 checkpoints reproduced byte-for-byte into outputs\reproduced/ (final best: exp019_v1).
+```
+
+Metric definitions: `Score`, `Q`, `R` are mean ± std over the 15 folds at the fixed threshold `0.540`. `SmoothT` averages the 15-fold score over the six thresholds `0.51–0.56` around `0.540`. `NoKR24` excludes validation `kr` papers from 2024 onward. `TestW_NoKR24` additionally resamples each validation fold to a test-like venue mix of 298 papers (`cav 110, lics 94, kr 76, lpnmr 18`, 20 draws per fold). `AUC` is the OOF ROC-AUC of `P(label > 1)`.

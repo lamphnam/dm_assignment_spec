@@ -1,0 +1,20 @@
+{
+  "preset": "sem20_e5_large",
+  "abs1_only": false,
+  "use_lora": false,
+  "aucs": {
+    "all": 0.7996,
+    "has_abs_1": 0.766,
+    "has_abs_0": 0.8743,
+    "cav": 0.7781,
+    "kr": 0.7973,
+    "lics": 0.7396,
+    "lpnmr": 0.8734
+  },
+  "fixed_t55": 0.62059,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6305,
+  "oof_pb_abs0": 0.6333,
+  "te_pb_abs1": 0.6158,
+  "te_pb_abs0": 0.6857
+}

@@ -1,11 +1,14 @@
 {
   "competition": "assignment-data-mining-261",
   "team": "3 Người 2 Tuất",
+  "final_best_submission": "submissions/exp019_v1.csv",
   "final_selected_submissions": [
-    "submissions/exp018_v3.csv",
-    "submissions/exp017_v1.csv",
-    "submissions/exp016_v1.csv"
+    "submissions/exp019_v1.csv",
+    "submissions/exp020_v2.csv",
+    "submissions/exp018_v3.csv"
   ],
+  "final_selection_note": "Top-3 by Public LB among submissions backed by a clean 15-fold local audit. No manual selection was made on Kaggle; when fewer than 3 are selected, Kaggle auto-selects the best-scoring submissions, which are these three.",
+  "reproduce_command": "python -m scripts.reproduce_final",
   "submissions": [
     {
       "experiment_id": "EXP-001",
@@ -192,7 +195,7 @@
       "selected": 358,
       "kaggle_submission_id": 59544847,
       "public_score": 0.68012,
-      "selected_as_final": true,
+      "selected_as_final": false,
       "notes": "S10_m3dual15_eg35@54: BAAI/bge-m3 dual ctx+joint IW + ctx_iw 5-encoder ranking upgrade"
     },
     {
@@ -214,7 +217,7 @@
       "selected": 358,
       "kaggle_submission_id": 59575930,
       "public_score": 0.68027,
-      "selected_as_final": true,
+      "selected_as_final": false,
       "notes": "D3_eg35_rich5_pb0@54: preserves exp016_v1 selection + 5-architecture EXP-017 ranking blend"
     },
     {
@@ -278,7 +281,82 @@
       "kaggle_submission_id": 59608315,
       "public_score": 0.68086,
       "selected_as_final": true,
-      "notes": "Final Best Submission (#2 Public LB): E8_a1_10e5_05sp2_eg10gte@54 (has_abs-gated logit blend + snapshot)"
+      "notes": "Top-3 final #3: E8_a1_10e5_05sp2_eg10gte@54 (has_abs-gated logit blend of j18_e5_large + j18_specter2; eg carries 10% j18_gte_large)"
+    },
+    {
+      "experiment_id": "EXP-018-v4",
+      "file": "submissions/exp018_v4.csv",
+      "sha256": "76dac4223cabc727633248253c44c0d88b3d3315b2d367bff741a16f07392a69",
+      "command": "python -m scripts.reproduce_final",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.540)",
+        "score_mean": 0.63855,
+        "score_std": 0.00705,
+        "q_mean": 0.51742,
+        "q_std": 0.01489,
+        "r_mean": 0.83483,
+        "r_std": 0.01717,
+        "smooth_t": 0.63784,
+        "nokr24": 0.63659,
+        "testw_nokr24": 0.63772,
+        "auc": 0.82775
+      },
+      "selected": 363,
+      "kaggle_submission_id": null,
+      "public_score": null,
+      "selected_as_final": false,
+      "notes": "Never submitted. Ablation milestone EG0_pure_g17 (exp018_v3 selection with 0% j18_gte_large in eg); kept because research/exp019_audit_local.py sanity-checks against it"
+    },
+    {
+      "experiment_id": "EXP-019-v1",
+      "file": "submissions/exp019_v1.csv",
+      "sha256": "425852384ea38810314510b7656bb752bcf6168251fee5f57ffda67170b249ef",
+      "command": "python -m scripts.build_exp019_submission (verified by python -m scripts.reproduce_final)",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.540)",
+        "score_mean": 0.63861,
+        "score_std": 0.00704,
+        "q_mean": 0.5175,
+        "q_std": 0.01488,
+        "r_mean": 0.83483,
+        "r_std": 0.01717,
+        "smooth_t": 0.63791,
+        "nokr24": 0.63666,
+        "testw_nokr24": 0.63782,
+        "auc": 0.82775
+      },
+      "selected": 363,
+      "kaggle_submission_id": 59631600,
+      "public_score": 0.68095,
+      "selected_as_final": true,
+      "notes": "FINAL BEST (#2 Public LB). G17_k19sp2_10: exact exp018_v3 selection (363/596), eg = 0.90*g17 + 0.10*knn19_specter2 (kNN-in-context cross-encoder), 0% j18_gte_large"
+    },
+    {
+      "experiment_id": "EXP-020-v2",
+      "file": "submissions/exp020_v2.csv",
+      "sha256": "8a2ad2e38a4d9bd11a5b5c15179b29fa2b3a569e16cc55df3b3d5b921c78752e",
+      "command": "python -m scripts.build_exp020_v2_submission (verified by python -m scripts.reproduce_final)",
+      "seed": 0,
+      "local_validation": {
+        "protocol": "StratifiedGroupKFold 5x3 (15 folds, non-iclp, FixedT=0.540)",
+        "score_mean": 0.63878,
+        "score_std": 0.00701,
+        "q_mean": 0.51773,
+        "q_std": 0.01485,
+        "r_mean": 0.83483,
+        "r_std": 0.01717,
+        "smooth_t": 0.63808,
+        "nokr24": 0.63682,
+        "testw_nokr24": 0.63802,
+        "auc": 0.82775
+      },
+      "selected": 363,
+      "kaggle_submission_id": null,
+      "public_score": 0.68087,
+      "selected_as_final": true,
+      "notes": "Top-3 final #2. EG1_75g19_12eq_07qw_06ar: exact exp019_v1 selection, eg = 0.75*g19 + 0.12*exp020_embed_q10_8b_iw + 0.07*j20_qwen3_06b_lora + 0.06*sem20_arctic_l_v2. Kaggle submission ID was not recorded (submitted 2026-12-10 ~13:57 UTC); read it from the Kaggle Submissions page"
     }
   ]
 }

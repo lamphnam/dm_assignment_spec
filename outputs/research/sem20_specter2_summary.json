@@ -1,0 +1,20 @@
+{
+  "preset": "sem20_specter2",
+  "abs1_only": false,
+  "use_lora": false,
+  "aucs": {
+    "all": 0.7987,
+    "has_abs_1": 0.7672,
+    "has_abs_0": 0.8695,
+    "cav": 0.7759,
+    "kr": 0.7985,
+    "lics": 0.7331,
+    "lpnmr": 0.9102
+  },
+  "fixed_t55": 0.62437,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6279,
+  "oof_pb_abs0": 0.6175,
+  "te_pb_abs1": 0.5967,
+  "te_pb_abs0": 0.6778
+}

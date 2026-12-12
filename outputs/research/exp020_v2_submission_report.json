@@ -1,0 +1,217 @@
+{
+  "name": "exp020_v2",
+  "formula": "EG1_75g19_12eq_07qw_06ar",
+  "sha256": "8a2ad2e38a4d9bd11a5b5c15179b29fa2b3a569e16cc55df3b3d5b921c78752e",
+  "thr": 0.54,
+  "fixed_t": 0.63878,
+  "q": 0.51773,
+  "r": 0.83483,
+  "smooth_t": 0.63808,
+  "nokr24": 0.63682,
+  "testw_nokr24": 0.63802,
+  "auc": 0.82775,
+  "nokr24_auc": 0.83367,
+  "abs1_auc": 0.7963,
+  "abs0_auc": 0.89692,
+  "lics": 0.77259,
+  "cav": 0.81402,
+  "d19": 0.00017,
+  "seed_wins_19v1": 3,
+  "fold_wins_19v1": 11,
+  "w298_500_19v1": 0.724,
+  "te_sel": 363,
+  "te_sel_a1": 237,
+  "te_sel_a0": 126,
+  "added_19v1": [],
+  "dropped_19v1": [],
+  "has1032": false,
+  "has1581": true,
+  "zero_ties": true,
+  "sp_prio_19v1": 0.99925,
+  "sp_gt_19v1": 0.99852,
+  "top10_eg_promoted": [
+    {
+      "id": 2730,
+      "venue": "lics",
+      "year": 2020,
+      "rank_19": 184,
+      "rank_20": 145,
+      "delta": 39,
+      "title": "Contextual Types, Explained: Invited Tutorial."
+    },
+    {
+      "id": 1400,
+      "venue": "lpnmr",
+      "year": 2017,
+      "rank_19": 189,
+      "rank_20": 161,
+      "delta": 28,
+      "title": "NoHR: Integrating XSB Prolog with the OWL 2 Profiles and Beyond."
+    },
+    {
+      "id": 1107,
+      "venue": "kr",
+      "year": 2018,
+      "rank_19": 237,
+      "rank_20": 212,
+      "delta": 25,
+      "title": "Preference Aggregation with Incomplete CP-Nets."
+    },
+    {
+      "id": 2450,
+      "venue": "lics",
+      "year": 2023,
+      "rank_19": 429,
+      "rank_20": 405,
+      "delta": 24,
+      "title": "Computing the linear hull: Deciding Deterministic? and Unambiguous? for weighted automata over fields."
+    },
+    {
+      "id": 2144,
+      "venue": "cav",
+      "year": 2017,
+      "rank_19": 312,
+      "rank_20": 291,
+      "delta": 21,
+      "title": "Quantitative Assume Guarantee Synthesis."
+    },
+    {
+      "id": 3063,
+      "venue": "lics",
+      "year": 2016,
+      "rank_19": 328,
+      "rank_20": 307,
+      "delta": 21,
+      "title": "How unprovable is Rabin's decidability theorem?"
+    },
+    {
+      "id": 1673,
+      "venue": "cav",
+      "year": 2023,
+      "rank_19": 320,
+      "rank_20": 299,
+      "delta": 21,
+      "title": "Searching for i-Good Lemmas to Accelerate Safety Model Checking."
+    },
+    {
+      "id": 1937,
+      "venue": "cav",
+      "year": 2020,
+      "rank_19": 148,
+      "rank_20": 127,
+      "delta": 21,
+      "title": "CORR: Collaborative On-Road Reputation."
+    },
+    {
+      "id": 1586,
+      "venue": "cav",
+      "year": 2024,
+      "rank_19": 306,
+      "rank_20": 286,
+      "delta": 20,
+      "title": "Formalizing Automated Market Makers in the Lean 4 Theorem Prover."
+    },
+    {
+      "id": 1534,
+      "venue": "cav",
+      "year": 2024,
+      "rank_19": 377,
+      "rank_20": 358,
+      "delta": 19,
+      "title": "Efficient Implementation of an Abstract Domain of Quantified First-Order Formulas."
+    }
+  ],
+  "top10_eg_demoted": [
+    {
+      "id": 1299,
+      "venue": "lpnmr",
+      "year": 2024,
+      "rank_19": 210,
+      "rank_20": 246,
+      "delta": -36,
+      "title": "Policies, Penalties, and Autonomous Agents."
+    },
+    {
+      "id": 1972,
+      "venue": "cav",
+      "year": 2019,
+      "rank_19": 281,
+      "rank_20": 311,
+      "delta": -30,
+      "title": "Semi-quantitative Abstraction and Analysis of Chemical Reaction Networks."
+    },
+    {
+      "id": 1368,
+      "venue": "lpnmr",
+      "year": 2019,
+      "rank_19": 319,
+      "rank_20": 347,
+      "delta": -28,
+      "title": "A Sequent-Type Calculus for Three-Valued Default Logic, Or: Tweety Meets Quartum Non Datur."
+    },
+    {
+      "id": 1298,
+      "venue": "lpnmr",
+      "year": 2024,
+      "rank_19": 215,
+      "rank_20": 243,
+      "delta": -28,
+      "title": "A Simulation for Supply Chains Contract Execution."
+    },
+    {
+      "id": 3080,
+      "venue": "lics",
+      "year": 2016,
+      "rank_19": 367,
+      "rank_20": 395,
+      "delta": -28,
+      "title": "Solvability of Matrix-Exponential Equations."
+    },
+    {
+      "id": 2987,
+      "venue": "lics",
+      "year": 2017,
+      "rank_19": 353,
+      "rank_20": 380,
+      "delta": -27,
+      "title": "An effectful way to eliminate addiction to dependence."
+    },
+    {
+      "id": 1265,
+      "venue": "kr",
+      "year": 2016,
+      "rank_19": 132,
+      "rank_20": 157,
+      "delta": -25,
+      "title": "A Public Health Surveillance Platform Exploiting Free-Text Sources via Natural Language Processing and Linked Data: Application in Adverse Drug Reaction Signal Detection Using PubMed and Twitter."
+    },
+    {
+      "id": 2381,
+      "venue": "lics",
+      "year": 2024,
+      "rank_19": 374,
+      "rank_20": 397,
+      "delta": -23,
+      "title": "On the Decidability of Monadic Second-Order Logic with Arithmetic Predicates."
+    },
+    {
+      "id": 820,
+      "venue": "kr",
+      "year": 2021,
+      "rank_19": 262,
+      "rank_20": 282,
+      "delta": -20,
+      "title": "Second-Order Specifications and Quantifier Elimination for Consistent Query Answering in Databases (Abstract)."
+    },
+    {
+      "id": 2933,
+      "venue": "lics",
+      "year": 2017,
+      "rank_19": 293,
+      "rank_20": 312,
+      "delta": -19,
+      "title": "Foundation for a series of efficient simulation algorithms."
+    }
+  ],
+  "kaggle_description": "EXP-020 v2 (EG1_75g19_12eq_07qw_06ar) | exact exp019_v1 sel (363/596: 237 abs1 + 126 abs0, 0% llm8b_3, 0% j18_gte), eg = 0.75*g19 + 0.12*eq20_8b + 0.07*qw06_lora + 0.06*sem20_arctic | FixedT54=0.63878 SmT=0.63808 TWN=0.63802 w298=72.4%"
+}

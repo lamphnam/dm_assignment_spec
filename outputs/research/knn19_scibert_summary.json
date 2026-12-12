@@ -1,0 +1,18 @@
+{
+  "preset": "knn19_scibert",
+  "aucs": {
+    "all": 0.7871,
+    "has_abs_1": 0.7506,
+    "has_abs_0": 0.867,
+    "cav": 0.7548,
+    "kr": 0.7986,
+    "lics": 0.7172,
+    "lpnmr": 0.8625
+  },
+  "fixed_t55": 0.61242,
+  "n_test_seeds": 3,
+  "oof_pb_abs1": 0.6187,
+  "oof_pb_abs0": 0.6336,
+  "te_pb_abs1": 0.6097,
+  "te_pb_abs0": 0.6761
+}
